@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FANTASTICS from EXILE TRIBE | 公开日程聚合</title>
+  <style>
+    :root {
+      --bg: #f6f4fa;
+      --surface: #ffffff;
+      --surface-soft: #faf9fd;
+      --text: #1f2333;
+      --text-muted: #6b7280;
+      --border: #ebe7f3;
+      --accent: #9333ea;
+      --accent-hover: #7e22ce;
+      --accent-soft: #f3e8ff;
+      --shadow: 0 4px 20px rgba(76, 29, 149, 0.05);
+
+      --cat-LIVE: #ef4444;
+      --cat-EVENT: #f97316;
+      --cat-TV: #3b82f6;
+      --cat-RADIO: #8b5cf6;
+      --cat-MAGAZINE: #eab308;
+      --cat-GOODS: #ec4899;
+      --cat-RELEASE: #10b981;
+      --cat-WEB: #dc2626;
+      --cat-SNS: #6366f1;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "PingFang SC", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+
+    .topbar {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .topbar-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 12px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+    .topbar-brand { display: flex; align-items: center; gap: 8px; color: var(--accent); }
+    .topbar-meta { font-size: 0.76rem; font-weight: 500; color: var(--text-muted); }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 20px 16px 64px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .section-label {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    /* Profile Card */
+    .profile-head { display: flex; gap: 16px; align-items: center; margin-bottom: 12px; }
+    .avatar {
+      width: 68px; height: 68px; border-radius: 50%;
+      background: linear-gradient(135deg, #4f46e5, #9333ea);
+      color: #fff; font-weight: 900; font-size: 1.05rem; letter-spacing: 0.04em;
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+      border: 3px solid var(--accent-soft);
+    }
+    .profile-title h1 { font-size: 1.35rem; font-weight: 800; letter-spacing: -0.02em; }
+    .profile-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; align-items: center; }
+    .handle { font-size: 0.82rem; color: var(--text-muted); margin-right: 4px; }
+    .tag-pill {
+      font-size: 0.72rem; color: var(--accent); background: var(--accent-soft);
+      padding: 2px 8px; border-radius: 999px; font-weight: 600;
+    }
+    .sns-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+    .sns-btn {
+      font-size: 0.76rem; font-weight: 700; padding: 5px 11px; border-radius: 999px;
+      text-decoration: none; border: 1px solid var(--border); color: var(--text);
+      background: var(--surface-soft); transition: 0.15s;
+    }
+    .sns-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .bio { font-size: 0.82rem; color: var(--text-muted); }
+
+    .demo-banner {
+      background: #fef3c7; color: #92400e; border: 1px solid #fde68a;
+      border-radius: 10px; padding: 8px 12px; font-size: 0.78rem; margin-top: 12px;
+      display: none;
+    }
+
+    /* Filter Card */
+    .filter-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .filter-search-row {
+      display: flex;
+      gap: 8px;
+    }
+    select, input[type="text"] {
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text);
+      font-size: 0.84rem;
+      outline: none;
+    }
+    select:focus, input[type="text"]:focus { border-color: var(--accent); background: #fff; }
+    .btn-primary {
+      background: var(--accent); color: #fff; border: none; border-radius: 10px;
+      padding: 9px 18px; font-size: 0.84rem; font-weight: 700; cursor: pointer;
+      white-space: nowrap; transition: 0.15s;
+    }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-ghost {
+      background: var(--surface-soft); color: var(--text-muted); border: 1px solid var(--border);
+      border-radius: 8px; padding: 4px 10px; font-size: 0.74rem; font-weight: 600; cursor: pointer;
+      text-decoration: none; display: inline-flex; align-items: center; gap: 4px;
+    }
+    .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+
+    /* Calendar Card */
+    .cal-header {
+      display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;
+    }
+    .cal-nav-btn {
+      width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--border);
+      background: var(--surface); cursor: pointer; font-weight: 700; color: var(--text-muted);
+    }
+    .cal-nav-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .cal-month-title { font-size: 1rem; font-weight: 800; }
+
+    .cal-grid {
+      display: grid; grid-template-columns: repeat(7, minmax(0, 1fr));
+      border-top: 1px solid var(--border); border-left: 1px solid var(--border);
+      border-radius: 12px; overflow: hidden;
+    }
+    .cal-weekday {
+      text-align: center; font-size: 0.74rem; font-weight: 700; padding: 8px 4px;
+      background: var(--surface-soft); color: var(--text-muted);
+      border-right: 1px solid var(--border); border-bottom: 1px solid var(--border);
+    }
+    .cal-weekday.sun { color: #ef4444; }
+    .cal-weekday.sat { color: #3b82f6; }
+
+    .cal-cell {
+      min-height: 62px; padding: 6px 4px; text-align: center; cursor: pointer;
+      border-right: 1px solid var(--border); border-bottom: 1px solid var(--border);
+      background: var(--surface); transition: 0.12s;
+      display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 4px;
+    }
+    .cal-cell:hover { background: var(--surface-soft); }
+    .cal-cell.selected { background: var(--accent-soft); }
+    .cal-cell.other-month { opacity: 0.35; cursor: default; }
+    .cal-day-num {
+      font-size: 0.78rem; font-weight: 700; width: 24px; height: 24px;
+      display: inline-flex; align-items: center; justify-content: center; border-radius: 50%;
+    }
+    .cal-cell.today .cal-day-num { background: var(--accent); color: #fff; }
+    .cal-stars {
+      display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2px;
+      font-size: 0.7rem; line-height: 1;
+    }
+    .cal-more { font-size: 0.65rem; color: var(--text-muted); font-weight: 700; }
+
+    /* Timeline */
+    .ongoing-box {
+      background: var(--surface-soft); border: 1px solid var(--border);
+      border-radius: 14px; padding: 12px 14px; margin-bottom: 16px;
+    }
+    .ongoing-title { font-size: 0.78rem; font-weight: 800; color: var(--text-muted); margin-bottom: 8px; }
+    .ongoing-row {
+      display: grid; grid-template-columns: 74px 1fr auto; gap: 10px; align-items: center;
+      padding: 8px 0; border-top: 1px dashed var(--border);
+    }
+    .ongoing-row:first-of-type { border-top: none; }
+    .ongoing-dates { font-size: 0.74rem; font-weight: 700; color: var(--text-muted); text-align: center; line-height: 1.3; }
+
+    .tabs { display: flex; gap: 8px; margin-bottom: 14px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+    .tab-group { display: flex; gap: 6px; }
+    .tab-btn {
+      padding: 6px 14px; border-radius: 999px; font-size: 0.8rem; font-weight: 700;
+      border: 1px solid var(--border); background: var(--surface-soft); color: var(--text-muted); cursor: pointer;
+    }
+    .tab-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+    .date-group { margin-bottom: 18px; }
+    .date-group-header {
+      font-size: 0.86rem; font-weight: 800; padding-bottom: 6px; margin-bottom: 8px;
+      border-bottom: 1px solid var(--border); color: var(--text);
+    }
+    .timeline-row {
+      display: grid; grid-template-columns: 74px 1fr auto; gap: 12px; align-items: flex-start;
+      padding: 10px 4px; border-bottom: 1px solid var(--surface-soft);
+    }
+    .timeline-time {
+      font-size: 0.76rem; font-weight: 700; color: var(--text-muted); text-align: center;
+      padding-top: 2px; line-height: 1.35;
+    }
+    .cat-pill {
+      display: inline-block; font-size: 0.68rem; font-weight: 800; color: #fff;
+      padding: 2px 8px; border-radius: 999px; margin-right: 6px; vertical-align: middle;
+    }
+    .ev-title { font-size: 0.9rem; font-weight: 700; color: var(--text); margin-bottom: 3px; }
+    .ev-sub { font-size: 0.76rem; color: var(--text-muted); display: flex; flex-wrap: wrap; gap: 8px; }
+    .ev-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+
+    .empty-state {
+      text-align: center; padding: 36px 16px; color: var(--text-muted); font-size: 0.86rem;
+    }
+
+    footer { text-align: center; font-size: 0.76rem; color: var(--text-muted); margin-top: 8px; }
+
+    @media (max-width: 600px) {
+      .filter-grid { grid-template-columns: 1fr; }
+      .timeline-row, .ongoing-row { grid-template-columns: 60px 1fr; }
+      .ev-actions { grid-column: 2; margin-top: 4px; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-brand">📅 FANTASTICS Schedule</div>
+      <div class="topbar-meta">最近更新：<span id="lastUpdated">-</span> (JST)</div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- Artist Profile Card -->
+    <section class="card">
+      <div class="profile-head">
+        <div class="avatar">FNT</div>
+        <div class="profile-title">
+          <h1>FANTASTICS from EXILE TRIBE</h1>
+          <div class="profile-tags">
+            <span class="handle">@fantastics_fext</span>
+            <span class="tag-pill">#LDH</span>
+            <span class="tag-pill">#ダンス&amp;ボーカル</span>
+            <span class="tag-pill">#公开日程聚合</span>
+          </div>
+        </div>
+      </div>
+      <div class="sns-links">
+        <a class="sns-btn" href="https://x.com/fantastics_fext" target="_blank" rel="noopener">𝕏 @fantastics_fext</a>
+        <a class="sns-btn" href="https://x.com/fantastics_live" target="_blank" rel="noopener">𝕏 LIVE info</a>
+        <a class="sns-btn" href="https://www.instagram.com/fantastics_fext/" target="_blank" rel="noopener">📷 Instagram</a>
+        <a class="sns-btn" href="https://www.youtube.com/@fantastics_fext" target="_blank" rel="noopener">▶ YouTube</a>
+        <a class="sns-btn" href="https://www.ldh.co.jp/management/fantastics/" target="_blank" rel="noopener">🌐 公式サイト</a>
+      </div>
+      <p class="bio">自动汇总 LDH 官网、YouTube 及 7 个指定官方/成员 X 账号与出演 Tag 公开日程。所有时间均以日本标准时间 (JST) 显示，支持一键导出至手机日历。</p>
+      <div class="demo-banner" id="demoBanner">
+        当前显示的是界面预览用【示例日程】。在本地运行一次抓取脚本后，此处会自动替换为真实公开日程。
+      </div>
+    </section>
+
+    <!-- Filter Card -->
+    <section class="card">
+      <div class="section-label"><span>🔍 筛选日程</span></div>
+      <div class="filter-grid">
+        <select id="categorySelect">
+          <option value="全部">全部分类</option>
+          <option value="LIVE">LIVE / 演唱会</option>
+          <option value="EVENT">EVENT / 线下活动</option>
+          <option value="TV">TV / 电视节目</option>
+          <option value="RADIO">RADIO / 广播</option>
+          <option value="RELEASE">RELEASE / 发行</option>
+          <option value="MAGAZINE">MAGAZINE / 杂志书籍</option>
+          <option value="GOODS">GOODS / 周边抽选</option>
+          <option value="WEB">WEB / 线上配信</option>
+          <option value="SNS">SNS / 社交媒体</option>
+        </select>
+        <select id="memberSelect">
+          <option value="全部">全部成员</option>
+          <option value="全員">全員</option>
+          <option value="世界">世界</option>
+          <option value="佐藤大樹">佐藤大樹</option>
+          <option value="澤本夏輝">澤本夏輝</option>
+          <option value="瀬口黎弥">瀬口黎弥</option>
+          <option value="堀夏喜">堀夏喜</option>
+          <option value="木村慧人">木村慧人</option>
+          <option value="八木勇征">八木勇征</option>
+          <option value="中島颯太">中島颯太</option>
+        </select>
+        <select id="sourceSelect">
+          <option value="全部">全部渠道</option>
+          <option value="x">X (Twitter)</option>
+          <option value="instagram">Instagram</option>
+          <option value="youtube">YouTube</option>
+          <option value="official">官网 / LDH</option>
+        </select>
+      </div>
+      <div class="filter-search-row">
+        <input type="text" id="searchInput" placeholder="输入活动名、节目名、地点或账号关键词..." />
+        <button class="btn-primary" id="searchBtn">搜索</button>
+      </div>
+    </section>
+
+    <!-- Calendar Card -->
+    <section class="card">
+      <div class="section-label">
+        <span>🗓️ 月历视图</span>
+        <button class="btn-ghost" id="clearDateBtn" style="display:none;">清除选中日期</button>
+      </div>
+      <div class="cal-header">
+        <button class="cal-nav-btn" id="prevMonthBtn">‹</button>
+        <div class="cal-month-title" id="monthTitle">2026年12月</div>
+        <button class="cal-nav-btn" id="nextMonthBtn">›</button>
+      </div>
+      <div id="calendarContainer"></div>
+    </section>
+
+    <!-- Timeline Card -->
+    <section class="card">
+      <div class="section-label"><span>⏱️ 时间轴</span></div>
+      <div id="ongoingContainer"></div>
+
+      <div class="tabs">
+        <div class="tab-group">
+          <button class="tab-btn active" id="tabUpcoming">即将开始 / 当月</button>
+          <button class="tab-btn" id="tabPast">已结束</button>
+        </div>
+        <span style="font-size:0.78rem;color:var(--text-muted);">共 <strong id="countLabel">0</strong> 条</span>
+      </div>
+
+      <div id="timelineContainer"></div>
+    </section>
+
+    <footer>
+      非官方公开信息聚合页 · 信息版权归 LDH JAPAN 及各官方发布渠道所有
+    </footer>
+  </main>
+
+  <!-- EMBEDDED_DATA_START -->
+  <script id="embedded-data">window.FANTASTICS_SCHEDULES = {
+  "group": "FANTASTICS from EXILE TRIBE",
+  "last_updated": "2026-12-24T15:08:13+09:00",
+  "is_demo_data": false,
+  "events": [
+    {
+      "id": "663c709ae929",
+      "title": "「 Echoes 」",
+      "date": "2026-12-02",
+      "end_date": "",
+      "start_time": "09:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "x",
+      "source_handle": "@fantastics_fext",
+      "venue": "",
+      "members": [
+        "全員"
+      ],
+      "details": "❄ 18:30~ #FNS歌謡祭 出演",
+      "description": "2026.12.2 Release\nFANTASTICS New Single\n「 Echoes 」\n#Echoes いよいよ本日リリース!!\nFANTASTICS初のクリスマスソング Wish you\nともにたくさん聴いてください\nFANTASTICS.lnk.to/echoesWE\nそして本日は...\n❄ 9:00~ #DayDay にて #Echoes 披露!!\n❄ 18:30~ #FNS歌謡祭 出演\n🎥【Live Video】Echoes\nyoutu.be/Ne1vrtDwNs8?si...\nLIVE 映像もぜひチェックしてください🎶\n#FANTASTICS\n#Echoes\n#ファンタとメリクリ 🎄",
+      "url": "https://x.com/fantastics_fext/status/2127779765406867656"
+    },
+    {
+      "id": "09c8a898c2fe",
+      "title": "DVD/Blu-ray/NeSTREAM FANTASTICS LIVE TOUR 2026 \"SUNFLOWER\"",
+      "date": "2026-12-09",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "RELEASE",
+      "source": "x",
+      "source_handle": "@fantastics_live",
+      "venue": "",
+      "members": [
+        "全員"
+      ],
+      "details": "",
+      "description": "DVD/Blu-ray/NeSTREAM\nFANTASTICS LIVE TOUR 2026 \"SUNFLOWER\"\nソロティザー公開 🎥\n#堀夏喜\n2026年12月9日(水)リリース!\n#FANTASTICS\n#SUNFLOWER\n#SF_FNT",
+      "url": "https://x.com/fantastics_live/status/2129025466430574895"
+    },
+    {
+      "id": "8e301a80010b",
+      "title": "1st EP「Puzzle」収録曲",
+      "date": "2026-12-19",
+      "end_date": "",
+      "start_time": "22:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "WEB",
+      "source": "x",
+      "source_handle": "@yuseiyagi_YY",
+      "venue": "YouTube",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "",
+      "description": "\\Lyric Video公開📱 /\n#八木勇征 1st EP「Puzzle」収録曲\n「未来」\n本日12/19(土)22:00\nLyric VideoをYouTubeにて公開🎶\nぜひご覧ください☔\nyoutu.be/92E2epcfyfI\n#YY_Puzzle",
+      "url": "https://x.com/yuseiyagi_YY/status/2134272539316863389"
+    },
+    {
+      "id": "8d9c7c9ef166",
+      "title": "日本テレビ「DayDay.」",
+      "date": "2026-12-24",
+      "end_date": "",
+      "start_time": "09:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "x",
+      "source_handle": "X Tag检索",
+      "venue": "日本テレビ",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "12/24(木) 出演情報 / 📺9:00~ #佐藤大樹 ゲスト出演 / 📺23:59~ #佐藤大樹 出演",
+      "description": "12/24(木) 出演情報\n[TV]\n📺9:00~ #佐藤大樹 ゲスト出演\n日本テレビ「DayDay.」\n@ntv_DayDay #DayDay\n📺23:59~ #佐藤大樹 出演\n読売テレビ「ダウト〜15年目の復讐〜」\n@doubt_ytv #木ドラダウト\n[配信]\n📱23:00~\nStationhead「Echoesリスニングパーティ」\n#Echoes\n#FANTASTICS",
+      "url": "https://x.com/fantastics_fext/status/2135742305583968675"
+    },
+    {
+      "id": "853a1f398fea",
+      "title": "1st EP「Puzzle」発売記念 スペシャルリリースイベント",
+      "date": "2026-12-24",
+      "end_date": "",
+      "start_time": "15:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "EVENT",
+      "source": "x",
+      "source_handle": "@yuseiyagi_YY",
+      "venue": "三井ショッピングパーク ららぽーと名古屋みなとアクルス屋外イベントスペース「デカゴン」",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "",
+      "description": "\\本日開催 /\n#八木勇征 1st EP「Puzzle」発売記念\nスペシャルリリースイベント\n日時:12/24(木)15:00開始\n会場:三井ショッピングパーク ららぽーと名古屋みなとアクルス屋外イベントスペース「デカゴン」\n素敵な時間を一緒に過ごしましょう!🎄\n#YY_Puzzle",
+      "url": "https://x.com/yuseiyagi_YY/status/2135922110082232441"
+    },
+    {
+      "id": "5d375a433fa7",
+      "title": "『ダウト -15年目の復讐-』最終話は",
+      "date": "2026-12-24",
+      "end_date": "",
+      "start_time": "23:59",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "x",
+      "source_handle": "X Tag检索",
+      "venue": "日本テレビ",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "ゲスト🌟 / 本日よる11時59分より放送です🦇",
+      "description": "\\12月24日(木)の #DayDay./\nゲスト🌟\n̅ ̅ ̅ ̅ ̅ ̅\n🕺#佐藤大樹 さん(#FANTASTICS)\n@fantastics_fext @taiki__official\n『ダウト -15年目の復讐-』最終話は\n本日よる11時59分より放送です🦇\n#木ドラダウト@doubt_ytv",
+      "url": "https://x.com/ntv_DayDay/status/2135918070166434075"
+    },
+    {
+      "id": "b763a6441b43",
+      "title": "GL-9 FANTASTICS MUSEUM グッズEC販売決定!! 12/25(金)10...",
+      "date": "2026-12-25",
+      "end_date": "2027-01-11",
+      "start_time": "10:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "RELEASE",
+      "source": "x",
+      "source_handle": "@GL9_FB",
+      "venue": "HMV&BOOKS online",
+      "members": [
+        "全員"
+      ],
+      "details": "12/25(金)10時から、HMV&BOOKS onlineにて、",
+      "description": "/\nGL-9 FANTASTICS MUSEUM\nグッズEC販売決定!!\n\\\n12/25(金)10時から、HMV&BOOKS onlineにて、\n開催記念グッズの事後販売が決定いたしました\n販売期間\n12/25(金)10:00~1/11(月・祝)23:59\n先着順の販売となります。\n▼詳細はこちら\nhmv.co.jp/news/article/2...\n#FANTASTICS\n@fantastics_fext",
+      "url": "https://x.com/GL9_FB/status/2135571230506021239"
+    },
+    {
+      "id": "a576f424da0b",
+      "title": "TBS「4.5時間SP」",
+      "date": "2026-12-26",
+      "end_date": "",
+      "start_time": "17:21",
+      "end_time": "21:56",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "x",
+      "source_handle": "@taiki__official",
+      "venue": "TBS",
+      "members": [
+        "全員"
+      ],
+      "details": "12月26日(土)17:21〜21:56放送 / ※17:21〜17:30は一部地域のみ放送 / ゲスト出演します!",
+      "description": "12月26日(土)17:21〜21:56放送\n※17:21〜17:30は一部地域のみ放送\nTBS「#ジョブチューン 4.5時間SP」\nゲスト出演します!\n4.5時間SP!ぜひご覧ください!\n@jobtune_TBS #FANTASTICS",
+      "url": "https://x.com/taiki__official/status/2134284333456453634"
+    },
+    {
+      "id": "5d6877a302b8",
+      "title": "Spotify屋外広告 1st EP『Puzzle』",
+      "date": "2026-12-27",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "SNS",
+      "source": "x",
+      "source_handle": "@yuseiyagi_YY",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "",
+      "description": "渋谷スクランブルスクエアにて\nSpotify(@SpotifyJP)の屋外広告に\n#八木勇征 が登場中👀\nお近くにお越しの際は、\nぜひチェックしてください!\n~12/27(日)まで展開\n1st EP『Puzzle』\nopen.spotify.com/album/3JHOExVG...\n#Spotify #YY_Puzzle",
+      "url": "https://x.com/yuseiyagi_YY/status/2135378592280531149"
+    },
+    {
+      "id": "41fa68518f44",
+      "title": "「発表!今年イチバン聴いた歌~年間ミュージックアワード2026~」",
+      "date": "2026-12-28",
+      "end_date": "",
+      "start_time": "17:30",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "x",
+      "source_handle": "X Tag检索",
+      "venue": "日本テレビ",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "12/28(月)午後5時30分から5時間半生放送!! / 午後5時台 / FANTASTICSが出演!!",
+      "description": "\\タイムテーブル&情報解禁📺 /\n12/28(月)午後5時30分から5時間半生放送!!\n日本テレビ\n「発表!今年イチバン聴いた歌~年間ミュージックアワード2026~」\n⏰午後5時台\nFANTASTICSが出演!!\n⏰午後9時台\nさらに勇征が\n藤牧京介(INI)さん✖ MAKI(&TEAM)さん✖ 八木勇征でジブリコラボ決定",
+      "url": "https://x.com/fantastics_fext/status/2135827788590661889/photo/1"
+    },
+    {
+      "id": "db1d8a295d76",
+      "title": "CDTVライブライブ",
+      "date": "2026-12-31",
+      "end_date": "",
+      "start_time": "23:45",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "x",
+      "source_handle": "@yuseiyagi_YY",
+      "venue": "TBS",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "\\出演情報解禁⚡ / / 12/31(木) 23:45〜生放送",
+      "description": "\\出演情報解禁⚡ /\n12/31(木) 23:45〜生放送\nTBS『CDTV ライブ!ライブ!\n年越しカウントダウンFes.​ ​2026→2027』\n#八木勇征 の出演が決定しました!\nソロでのパフォーマンスもお楽しみに🎙\n#CDTVライブライブ\n@TBSCDTV",
+      "url": "https://x.com/yuseiyagi_YY/status/2134997320265499134"
+    },
+    {
+      "id": "99a74c4e024b",
+      "title": "『ゼロからプロへ マチダ教官物語』",
+      "date": "2027-01-01",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "x",
+      "source_handle": "@yuseiyagi_YY",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "出演させていただきます! / 1/1から放送開始です",
+      "description": "ボートレース2027 年CM シリーズ\n『ゼロからプロへ マチダ教官物語』\n出演させていただきます!\n偉大な父を持つ天才肌の訓練生“ユウセイ”役として登場🚣\n1/1から放送開始です\nお楽しみに!\n八木勇征\n@Lets_BOATRACE",
+      "url": "https://x.com/yuseiyagi_YY/status/2135577471747858603"
+    },
+    {
+      "id": "320f0f1f3c3c",
+      "title": "┌ ┐ 仮面ライダーのムービーレーベル THE KAMENRIDER CHRONICLE ...",
+      "date": "2027-01-16",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "WEB",
+      "source": "x",
+      "source_handle": "@sekai_official_",
+      "venue": "CL",
+      "members": [
+        "全員"
+      ],
+      "details": "",
+      "description": "┌ ┐\n仮面ライダーのムービーレーベル\nTHE KAMENRIDER CHRONICLE が\n新作発表に向け再び動き出す!\n1 月16 日(土)正午\n作品発表!\n└ ┘",
+      "url": "https://x.com/HKR20_official/status/2135933598423564374/photo/1"
+    }
+  ]
+};</script>
+  <!-- EMBEDDED_DATA_END -->
+  <script src="data/schedules.js"></script>
+  <script>
+    const CAT_COLORS = {
+      LIVE: "#ef4444", EVENT: "#f97316", TV: "#3b82f6", RADIO: "#8b5cf6",
+      MAGAZINE: "#eab308", GOODS: "#ec4899", RELEASE: "#10b981", WEB: "#dc2626", SNS: "#6366f1"
+    };
+    const WEEKDAYS = ["日", "一", "二", "三", "四", "五", "六"];
+
+    let state = {
+      events: [],
+      year: 2026,
+      month: 11,
+      selectedDate: "",
+      tab: "upcoming",
+      category: "全部",
+      member: "全部",
+      source: "全部",
+      query: ""
+    };
+
+    function todayJST() {
+      const now = new Date();
+      const jst = new Date(now.getTime() + (9 * 60 + now.getTimezoneOffset()) * 60000);
+      return jst.toISOString().slice(0, 10);
+    }
+
+    async function loadData() {
+      let data = window.FANTASTICS_SCHEDULES || null;
+      try {
+        const res = await fetch("data/schedules.json", { cache: "no-store" });
+        if (res.ok) data = await res.json();
+      } catch (_) {}
+      if (!data) return;
+
+      state.events = data.events || [];
+      document.getElementById("lastUpdated").textContent = (data.last_updated || "-").replace("T", " ").slice(0, 16);
+      if (data.is_demo_data) document.getElementById("demoBanner").style.display = "block";
+
+      const today = todayJST();
+      const tDate = new Date(today + "T00:00:00");
+      state.year = tDate.getFullYear();
+      state.month = tDate.getMonth();
+      render();
+    }
+
+    function getFilteredEvents() {
+      const q = state.query.trim().toLowerCase();
+      return state.events.filter(ev => {
+        if (state.category !== "全部" && ev.category !== state.category) return false;
+        if (state.source !== "全部" && ev.source !== state.source) return false;
+        if (state.member !== "全部") {
+          const mems = ev.members || [];
+          if (!mems.includes(state.member) && !(state.member !== "全員" && mems.includes("全員"))) return false;
+        }
+        if (q) {
+          const hay = `${ev.title} ${ev.description || ""} ${ev.venue || ""} ${ev.source_handle || ""} ${(ev.members || []).join(" ")}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      }).sort((a, b) => (a.date + (a.start_time || "")).localeCompare(b.date + (b.start_time || "")));
+    }
+
+    function renderCalendar(events) {
+      const container = document.getElementById("calendarContainer");
+      const firstDay = new Date(state.year, state.month, 1);
+      const offset = firstDay.getDay();
+      const daysInMonth = new Date(state.year, state.month + 1, 0).getDate();
+      const today = todayJST();
+
+      let html = '<div class="cal-grid">';
+      WEEKDAYS.forEach((w, idx) => {
+        const cls = idx === 0 ? "sun" : idx === 6 ? "sat" : "";
+        html += `<div class="cal-weekday ${cls}">${w}</div>`;
+      });
+
+      const totalCells = Math.ceil((offset + daysInMonth) / 7) * 7;
+      for (let i = 0; i < totalCells; i++) {
+        const day = i - offset + 1;
+        if (day < 1 || day > daysInMonth) {
+          html += `<div class="cal-cell other-month"></div>`;
+          continue;
+        }
+        const mm = String(state.month + 1).padStart(2, "0");
+        const dd = String(day).padStart(2, "0");
+        const dateStr = `${state.year}-${mm}-${dd}`;
+        const dayEvents = events.filter(e => e.date === dateStr);
+
+        const isToday = dateStr === today ? "today" : "";
+        const isSelected = dateStr === state.selectedDate ? "selected" : "";
+        const starsHtml = dayEvents.slice(0, 3).map(e =>
+          `<span style="color:${CAT_COLORS[e.category] || '#9333ea'}">★</span>`
+        ).join("") + (dayEvents.length > 3 ? `<span class="cal-more">+${dayEvents.length - 3}</span>` : "");
+
+        html += `
+          <div class="cal-cell ${isToday} ${isSelected}" onclick="selectDate('${dateStr}')">
+            <div class="cal-day-num">${day}</div>
+            <div class="cal-stars">${starsHtml}</div>
+          </div>`;
+      }
+      html += "</div>";
+      container.innerHTML = html;
+    }
+
+    function selectDate(dateStr) {
+      state.selectedDate = state.selectedDate === dateStr ? "" : dateStr;
+      render();
+    }
+
+    function downloadICS(ev) {
+      const d = ev.date.replace(/-/g, "");
+      const s = (ev.start_time || "00:00").replace(":", "") + "00";
+      const e = (ev.end_time || ev.start_time || "23:59").replace(":", "") + "00";
+      const ics = [
+        "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//FANTASTICS Schedule//CN", "BEGIN:VEVENT",
+        `UID:${ev.id}@fantastics`, `DTSTART;TZID=Asia/Tokyo:${d}T${s}`, `DTEND;TZID=Asia/Tokyo:${d}T${e}`,
+        `SUMMARY:${ev.title}`, `LOCATION:${ev.venue || ""}`,
+        `DESCRIPTION:${(ev.description || "").replace(/\n/g, " ")} ${ev.url || ""}`,
+        "END:VEVENT", "END:VCALENDAR"
+      ].join("\r\n");
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar;charset=utf-8" }));
+      a.download = `${ev.date}-${ev.id}.ics`;
+      a.click();
+    }
+
+    function renderOngoing(events) {
+      const today = todayJST();
+      const ongoing = events.filter(e => e.end_date && e.end_date >= today && e.date <= e.end_date);
+      const box = document.getElementById("ongoingContainer");
+      if (ongoing.length === 0) { box.innerHTML = ""; return; }
+
+      box.innerHTML = `
+        <div class="ongoing-box">
+          <div class="ongoing-title">进行中（跨日活动 / 抽选 / 周边）</div>
+          ${ongoing.map(ev => `
+            <div class="ongoing-row">
+              <div class="ongoing-dates">${ev.date.slice(5).replace("-", "/")}<br>~<br>${ev.end_date.slice(5).replace("-", "/")}</div>
+              <div>
+                <div class="ev-title">
+                  <span class="cat-pill" style="background:${CAT_COLORS[ev.category] || '#9333ea'}">${ev.category}</span>
+                  ${ev.title}
+                </div>
+                ${ev.details ? `<div style="font-size:0.78rem;color:var(--text-muted);margin-bottom:4px;">${ev.details}</div>` : ""}
+                <div class="ev-sub">
+                  ${ev.venue ? `<span>📍 ${ev.venue}</span>` : ""}
+                  ${ev.source_handle ? `<span>来源: ${ev.source_handle}</span>` : ""}
+                </div>
+              </div>
+              <div class="ev-actions">
+                ${ev.url ? `<a class="btn-ghost" href="${ev.url}" target="_blank" rel="noopener">原帖</a>` : ""}
+              </div>
+            </div>
+          `).join("")}
+        </div>`;
+    }
+
+    function renderTimeline(events) {
+      const today = todayJST();
+      const monthPrefix = `${state.year}-${String(state.month + 1).padStart(2, "0")}`;
+
+      let list = events.filter(e => !(e.end_date && e.end_date > e.date));
+      if (state.selectedDate) {
+        list = list.filter(e => e.date === state.selectedDate);
+      } else {
+        list = list.filter(e => e.date.startsWith(monthPrefix));
+        if (state.tab === "upcoming") list = list.filter(e => e.date >= today);
+        else list = list.filter(e => e.date < today);
+      }
+
+      document.getElementById("countLabel").textContent = list.length;
+      const container = document.getElementById("timelineContainer");
+      if (list.length === 0) {
+        container.innerHTML = `<div class="empty-state">暂无符合条件的公开日程</div>`;
+        return;
+      }
+
+      const grouped = {};
+      list.forEach(ev => {
+        if (!grouped[ev.date]) grouped[ev.date] = [];
+        grouped[ev.date].push(ev);
+      });
+
+      container.innerHTML = Object.keys(grouped).sort().map(dateStr => {
+        const dt = new Date(dateStr + "T00:00:00");
+        const label = `${dt.getMonth() + 1}月${dt.getDate()}日 (${WEEKDAYS[dt.getDay()]})`;
+        const rows = grouped[dateStr].map(ev => {
+          const timeText = ev.start_time ? `${ev.start_time}${ev.end_time ? "<br>~<br>" + ev.end_time : ""}` : "全天";
+          return `
+            <div class="timeline-row">
+              <div class="timeline-time">${timeText}</div>
+              <div>
+                <div class="ev-title">
+                  <span class="cat-pill" style="background:${CAT_COLORS[ev.category] || '#9333ea'}">${ev.category}</span>
+                  ${ev.title}
+                </div>
+                ${ev.details ? `<div style="font-size:0.78rem;color:var(--text-muted);margin-bottom:4px;">${ev.details}</div>` : ""}
+                <div class="ev-sub">
+                  ${ev.venue ? `<span>📍 ${ev.venue}</span>` : ""}
+                  <span>👤 ${(ev.members || []).join(" · ")}</span>
+                  ${ev.source_handle ? `<span>🔗 ${ev.source_handle}</span>` : ""}
+                </div>
+              </div>
+              <div class="ev-actions">
+                ${ev.url ? `<a class="btn-ghost" href="${ev.url}" target="_blank" rel="noopener">原帖</a>` : ""}
+                <button class="btn-ghost" onclick='downloadICS(${JSON.stringify(ev).replace(/'/g, "&#39;")})'>+ 日历</button>
+              </div>
+            </div>`;
+        }).join("");
+
+        return `<div class="date-group"><div class="date-group-header">${label}</div>${rows}</div>`;
+      }).join("");
+    }
+
+    function render() {
+      document.getElementById("monthTitle").textContent = `${state.year}年${state.month + 1}月`;
+      document.getElementById("clearDateBtn").style.display = state.selectedDate ? "inline-flex" : "none";
+      document.getElementById("tabUpcoming").classList.toggle("active", state.tab === "upcoming");
+      document.getElementById("tabPast").classList.toggle("active", state.tab === "past");
+
+      const filtered = getFilteredEvents();
+      renderCalendar(filtered);
+      renderOngoing(filtered);
+      renderTimeline(filtered);
+    }
+
+    document.getElementById("categorySelect").addEventListener("change", e => { state.category = e.target.value; render(); });
+    document.getElementById("memberSelect").addEventListener("change", e => { state.member = e.target.value; render(); });
+    document.getElementById("sourceSelect").addEventListener("change", e => { state.source = e.target.value; render(); });
+    document.getElementById("searchBtn").addEventListener("click", () => { state.query = document.getElementById("searchInput").value; render(); });
+    document.getElementById("searchInput").addEventListener("keydown", e => { if (e.key === "Enter") { state.query = e.target.value; render(); } });
+    document.getElementById("clearDateBtn").addEventListener("click", () => { state.selectedDate = ""; render(); });
+    document.getElementById("prevMonthBtn").addEventListener("click", () => { state.month--; if (state.month < 0) { state.month = 11; state.year--; } state.selectedDate = ""; render(); });
+    document.getElementById("nextMonthBtn").addEventListener("click", () => { state.month++; if (state.month > 11) { state.month = 0; state.year++; } state.selectedDate = ""; render(); });
+    document.getElementById("tabUpcoming").addEventListener("click", () => { state.tab = "upcoming"; state.selectedDate = ""; render(); });
+    document.getElementById("tabPast").addEventListener("click", () => { state.tab = "past"; state.selectedDate = ""; render(); });
+
+    loadData();
+  </script>
+</body>
+</html>

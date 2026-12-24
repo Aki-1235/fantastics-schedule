@@ -1,0 +1,684 @@
+#!/usr/bin/env python3
+"""
+FANTASTICS from EXILE TRIBE 公开日程聚合脚本（本地 + 云端通用）
+
+用法：
+1. 首次在本地 Mac 上登录 X 和 Instagram（只需一次，登录态保存在 .auth/browser_profile）：
+   python scripts/fetch_schedules.py --login
+
+2. 运行抓取并更新 data/schedules.json 与 data/schedules.js：
+   python scripts/fetch_schedules.py
+"""
+
+import argparse
+import hashlib
+import json
+import os
+import re
+import time
+import unicodedata
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from typing import Any, Dict, List, Optional, Tuple
+
+JST = timezone(timedelta(hours=9))
+ROOT_DIR = Path(__file__).resolve().parent.parent
+DATA_DIR = ROOT_DIR / "data"
+CONFIG_PATH = ROOT_DIR / "config" / "targets.json"
+AUTH_DIR = ROOT_DIR / ".auth" / "browser_profile"
+
+
+def load_config() -> Dict[str, Any]:
+    return json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
+
+
+def make_event_id(source: str, date_str: str, title: str) -> str:
+    raw = f"{source}|{date_str}|{title[:60]}".encode("utf-8")
+    return hashlib.sha1(raw).hexdigest()[:12]
+
+
+def detect_members(text: str, members: List[str]) -> List[str]:
+    norm = unicodedata.normalize("NFKC", text)
+    # 团体巡演/团体作品（如 FANTASTICS LIVE TOUR / New Single / New Album）优先归为全員
+    if any(k in norm.upper() for k in ["FANTASTICS LIVE TOUR", "NEW SINGLE", "NEW ALBUM", "FANTASTICS MUSEUM"]):
+        return ["全員"]
+    found = [m for m in members if m in norm]
+    return found if found else ["全員"]
+
+
+def detect_category(text: str) -> str:
+    t = unicodedata.normalize("NFKC", text).upper()
+    if any(k in t for k in ["TV", "テレビ", "放送", "生放送", "ドラマ", "特番", "NTV", "TBS", "フジ", "テレ朝", "NHK", "Mステ", "ミュージックステーション", "DAYDAY", "NIPPON TV", "YOMIURI TV"]):
+        return "TV"
+    if any(k in t for k in ["RADIO", "ラジオ", "FM", "RADIKO"]):
+        return "RADIO"
+    if any(k in t for k in ["リリースイベント", "発売記念イベント", "写真展", "展覧会", "展示", "イベント", "EVENT", "ハイタッチ", "お渡し会", "舞台挨拶", "トークショー"]):
+        return "EVENT"
+    if any(k in t for k in ["屋外広告", "広告"]):
+        return "SNS"
+    if any(k in t for k in ["RELEASE", "SINGLE", "ALBUM", "発売", "リリース", "配信", "MV", "PRE-SAVE", "DVD", "BLU-RAY"]):
+        return "RELEASE"
+    if any(k in t for k in ["LIVE", "TOUR", "公演", "CONCERT", "FES", "アリーナ", "ドーム"]):
+        return "LIVE"
+    if any(k in t for k in ["GOODS", "グッズ", "抽選", "販売", "POPUP", "POP-UP", "コラボ"]):
+        return "GOODS"
+    if any(k in t for k in ["MAGAZINE", "雑誌", "表紙", "掲載", "写真集", "BOOKS", "GL-9"]):
+        return "MAGAZINE"
+    if any(k in t for k in ["YOUTUBE", "生配信", "ABEMA", "CL", "TVER"]):
+        return "WEB"
+    return "SNS"
+
+
+NOISE_KEYWORDS = ["お譲り", "譲ります", "求めています", "チケット譲", "同行者募集", "交換希望", "定価以下"]
+
+
+def parse_jp_datetime(text: str, fallback_dt: datetime) -> Tuple[Optional[str], str, str, str]:
+    """
+    从日文推文/帖文中提取 (date_str, end_date_str, start_time, end_time)。
+    若未明确提到未来日程日期，则仅在文本像「出演/放送/配信/発売/公開」预告时回退到发帖日期，否则返回 None（过滤纯日常晒照）。
+    """
+    text = unicodedata.normalize("NFKC", text)
+    year = fallback_dt.year
+    date_str: Optional[str] = None
+    end_date_str: str = ""
+
+    # 优先匹配跨日区间，如 12/25(金)10:00〜1/11(月・祝)23:59
+    m_date_range = re.search(
+        r"(?<!\d)(\d{1,2})\s*[月/]\s*(\d{1,2})\s*日?(?:\s*[\(（][^\)）]+[\)）])?(?:\s*\d{1,2}:\d{2})?\s*[〜~\-−–]\s*(\d{1,2})\s*[月/]\s*(\d{1,2})\s*日?",
+        text,
+    )
+    # 匹配 2026年12月25日 或 12月25日 或 12/25 或 12.25(金)
+    m_ymd = re.search(r"(20\d{2})\s*[年/\-\.]\s*(\d{1,2})\s*[月/\-\.]\s*(\d{1,2})\s*日?", text)
+    m_md = re.search(r"(?<!\d)(\d{1,2})\s*[月/]\s*(\d{1,2})\s*日?", text)
+    m_dot_md = re.search(r"(?<!\d)(\d{1,2})\.(\d{1,2})\s*[\(（][月火水木金土日]", text)
+    if m_date_range:
+        m1, d1, m2, d2 = int(m_date_range.group(1)), int(m_date_range.group(2)), int(m_date_range.group(3)), int(m_date_range.group(4))
+        if 1 <= m1 <= 12 and 1 <= d1 <= 31 and 1 <= m2 <= 12 and 1 <= d2 <= 31:
+            y1 = year + 1 if (fallback_dt.month == 12 and m1 == 1) else year
+            y2 = y1 + 1 if (m1 == 12 and m2 < m1) else y1
+            date_str = f"{y1:04d}-{m1:02d}-{d1:02d}"
+            end_date_str = f"{y2:04d}-{m2:02d}-{d2:02d}"
+    elif m_ymd:
+        y, m, d = int(m_ymd.group(1)), int(m_ymd.group(2)), int(m_ymd.group(3))
+        if 1 <= m <= 12 and 1 <= d <= 31:
+            date_str = f"{y:04d}-{m:02d}-{d:02d}"
+    elif m_md:
+        m, d = int(m_md.group(1)), int(m_md.group(2))
+        if 1 <= m <= 12 and 1 <= d <= 31:
+            # 跨年修正：如 12 月发帖提到 1 月的活动
+            target_year = year + 1 if (fallback_dt.month == 12 and m == 1) else year
+            date_str = f"{target_year:04d}-{m:02d}-{d:02d}"
+    elif m_dot_md:
+        m, d = int(m_dot_md.group(1)), int(m_dot_md.group(2))
+        if 1 <= m <= 12 and 1 <= d <= 31:
+            target_year = year + 1 if (fallback_dt.month == 12 and m == 1) else year
+            date_str = f"{target_year:04d}-{m:02d}-{d:02d}"
+
+    # 判断是否包含日程关键词
+    schedule_kw = [
+        "出演", "生出演", "ゲスト", "放送", "生放送", "配信", "生配信",
+        "発売", "リリース", "公開", "解禁", "開催", "公演", "開場", "開演",
+        "スタート", "開始", "ON AIR", "O.A", "OA"
+    ]
+    if not date_str:
+        if any(k in text for k in schedule_kw):
+            if "明日" in text:
+                date_str = (fallback_dt + timedelta(days=1)).strftime("%Y-%m-%d")
+            elif "本日" in text or "今夜" in text or "今日" in text:
+                date_str = fallback_dt.strftime("%Y-%m-%d")
+        if not date_str:
+            return None, "", "", ""
+
+    # 提取时间：20:00〜21:30 / 20:00 / よる8時
+    start_time, end_time = "", ""
+    m_range = re.search(r"(\d{1,2}:\d{2})\s*[〜~\-−–]\s*(\d{1,2}:\d{2})", text)
+    m_single = re.search(r"(?<!\d)(\d{1,2}:\d{2})(?!\d)", text)
+    m_jp_time = re.search(r"(午前|午後|よる|あさ|ひる|深夜)?\s*(\d{1,2})\s*時\s*(\d{1,2})?\s*分?", text)
+
+    if m_range:
+        h1, min1 = m_range.group(1).split(":")
+        h2, min2 = m_range.group(2).split(":")
+        start_time = f"{int(h1):02d}:{min1}"
+        end_time = f"{int(h2):02d}:{min2}"
+    elif m_single:
+        h1, min1 = m_single.group(1).split(":")
+        hr = int(h1)
+        # 检查是否有 PM / p.m. / 午後
+        after = text[m_single.end():m_single.end() + 8].lower()
+        before = text[max(0, m_single.start() - 6):m_single.start()].lower()
+        if ("pm" in after or "p.m." in after or "午後" in before or "よる" in before) and hr < 12:
+            hr += 12
+        if hr <= 29:
+            start_time = f"{hr % 24:02d}:{min1}"
+    elif m_jp_time:
+        period = m_jp_time.group(1) or ""
+        hr = int(m_jp_time.group(2))
+        mn = int(m_jp_time.group(3) or 0)
+        if period in ("午後", "よる") and hr < 12:
+            hr += 12
+        if 0 <= hr <= 23 and 0 <= mn <= 59:
+            start_time = f"{hr:02d}:{mn:02d}"
+
+    return date_str, end_date_str, start_time, end_time
+
+
+VENUE_PATTERNS = [
+    ("HMV&BOOKS online", ["HMV&BOOKS online", "HMV&BOOKS"]),
+    ("EXILE TRIBE STATION", ["EXILE TRIBE STATION", "トラステ"]),
+    ("TBS", ["TBS", "(TBS)", "（TBS）"]),
+    ("日本テレビ", ["日本テレビ", "日テレ", "NTV", "DayDay."]),
+    ("テレビ朝日", ["テレビ朝日", "テレ朝", "Mステ"]),
+    ("フジテレビ", ["フジテレビ", "フジ"]),
+    ("テレビ東京", ["テレビ東京", "テレ東"]),
+    ("NHK", ["NHK"]),
+    ("FM大阪", ["FM大阪", "FANTASTIC RADIO"]),
+    ("YouTube", ["YouTube"]),
+    ("ABEMA", ["ABEMA"]),
+    ("CL", ["CL"]),
+    ("TVer", ["TVer"]),
+    ("日本武道館", ["日本武道館"]),
+    ("東京ドーム", ["東京ドーム"]),
+    ("京セラドーム大阪", ["京セラドーム"]),
+]
+
+GENERIC_HASHTAGS = {
+    "FANTASTICS", "FANTASTICSfromEXILETRIBE", "EXILE", "EXILETRIBE", "LDH",
+    "世界", "佐藤大樹", "澤本夏輝", "瀬口黎弥", "堀夏喜", "木村慧人", "八木勇征", "中島颯太",
+    "出演", "ゲスト", "お知らせ", "拡散希望",
+}
+
+
+def detect_venue(text: str) -> str:
+    norm = unicodedata.normalize("NFKC", text)
+    m_venue = re.search(r"(?:会場|場所)\s*[:：]\s*([^\n]+)", norm)
+    if m_venue:
+        v = m_venue.group(1).strip()
+        if len(v) > 45:
+            v = v[:42] + "..."
+        return v
+    for venue_name, kws in VENUE_PATTERNS:
+        if any(k.lower() in norm.lower() for k in kws):
+            return venue_name
+    return ""
+
+
+def clean_x_noise(text: str, keep_newlines: bool = False) -> str:
+    t = unicodedata.normalize("NFKC", text)
+    # 去掉 X 界面提示与装饰线
+    t = re.sub(r"^(?:[A-Z][a-z]{2}\s+\d{1,2}\s*)?", "", t)
+    for noise in ["Translated from Japanese", "Show original", "Show more", "日本語から翻訳", "原文を表示", "さらに表示"]:
+        t = t.replace(noise, "")
+    t = re.sub(r"https?://\S+", "", t)
+    t = re.sub(r"[⋱⋰⊹┈━─＝=★☆♪🎵🗓️✨😃☺️🎧✔︎📢📣🎪⚠️]+", " ", t)
+    if keep_newlines:
+        lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in t.splitlines()]
+        return "\n".join([ln for ln in lines if ln])
+    t = re.sub(r"\s+", " ", t).strip()
+    return t
+
+
+def extract_key_details(text: str, title: str) -> str:
+    lines = clean_x_noise(text, keep_newlines=True).splitlines()
+    picked: List[str] = []
+    for ln in lines:
+        if ln.startswith("#") or ln == title:
+            continue
+        if any(k in ln for k in ["時台", "時から", "出演", "ゲスト", "コラボ", "歌唱", "放送", "発売", "配信", "開場", "開演"]):
+            clean_ln = re.sub(r"^⏰\s*", "", ln).strip()
+            if clean_ln and clean_ln not in picked:
+                picked.append(clean_ln)
+        if len(picked) >= 3:
+            break
+    return " / ".join(picked)
+
+
+def extract_clean_title(text: str, members: List[str]) -> str:
+    lines = clean_x_noise(text, keep_newlines=True).splitlines()
+    # 过滤掉纯标签行、日期/会场行、\本日開催/ 这类装饰头
+    content_lines: List[str] = []
+    for ln in lines:
+        s = ln.strip()
+        if not s:
+            continue
+        if re.match(r"^[\\／/]+$", s) or re.match(r"^[\\／/].*[\\／/]$", s):
+            continue
+        if re.match(r"^(?:日時|時間|会場|場所|出演|詳細)\s*[:：]", s):
+            continue
+        if all(part.startswith("#") for part in s.split()):
+            continue
+        content_lines.append(s)
+
+    # 0. 特殊场景优先：屋外广告 / 演唱会DVD
+    joined_norm = clean_x_noise(text)
+    if "屋外広告" in joined_norm and "Spotify" in joined_norm:
+        m_ep = re.search(r"(1st\s*EP\s*[『「][^』」]+[』」])", joined_norm)
+        return f"Spotify屋外広告 {m_ep.group(1)}" if m_ep else "Spotify屋外広告"
+    if "DVD/Blu-ray" in joined_norm and "LIVE TOUR" in joined_norm:
+        m_tour = re.search(r'(DVD/Blu-ray[^\n]*?\s+FANTASTICS LIVE TOUR\s+\d{4}\s+["“][^"”]+["”])', joined_norm)
+        if m_tour:
+            return m_tour.group(1).strip()
+
+    # 1. 如果有包含 『...』 或 「...」 的行，保留完整活动名（如 1st EP「Puzzle」発売記念 スペシャルリリースイベント）
+    for idx, ln in enumerate(content_lines):
+        if re.search(r"[『「][^』」]{2,45}[』」]", ln):
+            title = re.sub(r"#\S+\s*", "", ln).strip()
+            # 如果下一行是 "スペシャルリリースイベント" 这类续行，拼在一起
+            if idx + 1 < len(content_lines) and any(k in content_lines[idx + 1] for k in ["イベント", "ライブ", "ツアー", "公演"]):
+                next_ln = re.sub(r"#\S+\s*", "", content_lines[idx + 1]).strip()
+                if next_ln and len(title) + len(next_ln) <= 55:
+                    title = f"{title} {next_ln}"
+            if len(title) >= 4:
+                return title
+
+    cleaned = " ".join(content_lines) if content_lines else clean_x_noise(text)
+    # 2. 其次提取有效话题标签（如 #ジョブチューン -> ジョブチューン）
+    tags = re.findall(r"#([^\s#()（）]+)", clean_x_noise(text))
+    for tag in tags:
+        if tag.upper() not in {g.upper() for g in GENERIC_HASHTAGS} and tag not in members:
+            return tag
+
+    # 3. 兜底：去掉标签，取核心短句
+    no_tags = re.sub(r"#\S+", "", cleaned).strip()
+    if len(no_tags) > 48:
+        no_tags = no_tags[:45] + "..."
+    return no_tags or cleaned[:45]
+
+
+def summarize_title(text: str, prefix: str = "") -> str:
+    clean = clean_x_noise(text)
+    if len(clean) > 68:
+        clean = clean[:65] + "..."
+    return f"{prefix}{clean}" if prefix else clean
+
+
+def fetch_youtube_rss(channel_id: str, members: List[str]) -> List[Dict[str, Any]]:
+    if not channel_id:
+        return []
+    url = f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
+    events = []
+    try:
+        with urllib.request.urlopen(url, timeout=15) as resp:
+            xml_data = resp.read()
+        root = ET.fromstring(xml_data)
+        ns = {"atom": "http://www.w3.org/2005/Atom"}
+        for entry in root.findall("atom:entry", ns)[:15]:
+            title = entry.findtext("atom:title", default="", namespaces=ns)
+            published = entry.findtext("atom:published", default="", namespaces=ns)
+            link_el = entry.find("atom:link", ns)
+            link = link_el.attrib.get("href", "") if link_el is not None else ""
+            if not published:
+                continue
+            dt = datetime.fromisoformat(published.replace("Z", "+00:00")).astimezone(JST)
+            date_str = dt.strftime("%Y-%m-%d")
+            events.append({
+                "id": make_event_id("youtube", date_str, title),
+                "title": title,
+                "date": date_str,
+                "end_date": "",
+                "start_time": dt.strftime("%H:%M"),
+                "end_time": "",
+                "timezone": "JST",
+                "category": "WEB",
+                "source": "youtube",
+                "source_handle": "@fantastics_fext",
+                "venue": "YouTube Official",
+                "members": detect_members(title, members),
+                "description": "YouTube 官方频道更新",
+                "url": link,
+            })
+    except Exception as e:
+        print(f"[YouTube] 抓取失败: {e}")
+    return events
+
+
+def launch_browser_context(p, headless: bool):
+    """优先调用本机 Google Chrome 并隐藏自动化特征，找不到时回退到内置 Chromium。"""
+    kwargs = dict(
+        user_data_dir=str(AUTH_DIR),
+        headless=headless,
+        locale="ja-JP",
+        extra_http_headers={"Accept-Language": "ja-JP,ja;q=0.9"},
+        viewport={"width": 1280, "height": 840},
+        ignore_default_args=["--enable-automation"],
+        args=["--disable-blink-features=AutomationControlled", "--disable-features=Translate"],
+    )
+    try:
+        return p.chromium.launch_persistent_context(channel="chrome", **kwargs)
+    except Exception:
+        return p.chromium.launch_persistent_context(**kwargs)
+
+
+def run_playwright_login():
+    from playwright.sync_api import sync_playwright
+
+    AUTH_DIR.mkdir(parents=True, exist_ok=True)
+    print("=== 首次登录模式 ===")
+    print("浏览器即将打开，请依次登录 X (x.com) 和 Instagram (instagram.com)。")
+    print("登录完成后，直接关闭浏览器窗口即可保存会话。")
+    with sync_playwright() as p:
+        ctx = launch_browser_context(p, headless=False)
+        page1 = ctx.pages[0] if ctx.pages else ctx.new_page()
+        page1.goto("https://x.com/login")
+        page2 = ctx.new_page()
+        page2.goto("https://www.instagram.com/accounts/login/")
+        try:
+            page1.wait_for_event("close", timeout=600_000)
+        except Exception:
+            pass
+        ctx.close()
+    print(f"登录态已保存到: {AUTH_DIR}")
+
+
+def extract_x_tweets_from_page(page, source_handle: str, members: List[str], limit: int = 10) -> List[Dict[str, Any]]:
+    events: List[Dict[str, Any]] = []
+    try:
+        page.wait_for_selector("article, [data-testid='tweet'], [data-testid='tweetText']", timeout=15000)
+    except Exception:
+        body_snippet = ""
+        try:
+            full_body = re.sub(r"\s+", " ", page.locator("body").inner_text(timeout=2000))
+            body_snippet = full_body[140:460] if len(full_body) > 140 else full_body
+        except Exception:
+            pass
+        print(f"  -> 未检测到推文元素 (当前URL: {page.url} | 主区文本: {body_snippet})")
+        return events
+
+    articles = page.locator("article")
+    total_found = articles.count()
+    count = min(total_found, limit)
+    now_jst = datetime.now(JST)
+
+    text_ok = 0
+    for i in range(count):
+        art = articles.nth(i)
+        text = ""
+        try:
+            # 如果 X 开启了自动翻译，先点一下「Show original / 显示原文 / 原文を表示」还原日文原文
+            try:
+                orig_btn = art.locator("button:has-text('Show original'), span:has-text('Show original'), button:has-text('显示原文'), span:has-text('显示原文'), button:has-text('查看原文'), span:has-text('查看原文'), button:has-text('原文を表示'), span:has-text('原文を表示')")
+                if orig_btn.count() > 0:
+                    orig_btn.first.click(timeout=1000)
+                    time.sleep(0.8)
+            except Exception:
+                pass
+
+            text_loc = art.locator("[data-testid='tweetText'], div[lang]")
+            if text_loc.count() > 0:
+                text = text_loc.first.inner_text(timeout=2000)
+            else:
+                raw_lines = [ln.strip() for ln in art.inner_text(timeout=2000).splitlines() if ln.strip()]
+                # 跳过前几行账号名/handle/日期，取正文
+                if len(raw_lines) > 3:
+                    text = "\n".join(raw_lines[3:])
+            if not text:
+                continue
+            text_ok += 1
+        except Exception as e:
+            print(f"  [调试] 第{i+1}条读取正文异常: {e}")
+            continue
+
+        text_norm = unicodedata.normalize("NFKC", text)
+        if source_handle == "X Tag检索":
+            if any(nk in text_norm for nk in NOISE_KEYWORDS):
+                continue
+            if "FANTASTICS" not in text_norm.upper() and not any(m in text_norm for m in members):
+                continue
+
+        tweet_url = ""
+        fallback_dt: Optional[datetime] = None
+        try:
+            time_el = art.locator("time").first
+            iso_ts = time_el.get_attribute("datetime", timeout=1500)
+            if iso_ts:
+                fallback_dt = datetime.fromisoformat(iso_ts.replace("Z", "+00:00")).astimezone(JST)
+        except Exception:
+            pass
+        try:
+            status_link = art.locator("a[href*='/status/']").first.get_attribute("href", timeout=1000)
+            if status_link:
+                tweet_url = f"https://x.com{status_link}" if status_link.startswith("/") else status_link
+        except Exception:
+            pass
+
+        date_str, end_date_str, start_time, end_time = parse_jp_datetime(text_norm, fallback_dt or now_jst)
+        if not date_str:
+            continue
+        # 若推文没有写明具体日期（仅写了「本日/今日」），但也没读到推文的真实发布时间，则跳过以防误判成今天
+        if fallback_dt is None and not re.search(r"\d{1,2}\s*[月/\.]\s*\d{1,2}", text_norm):
+            continue
+
+        default_url = f"https://x.com/{source_handle.lstrip('@')}" if source_handle.startswith("@") else page.url
+        clean_title = extract_clean_title(text_norm, members)
+        events.append({
+            "id": make_event_id("x", date_str, text_norm),
+            "title": clean_title,
+            "date": date_str,
+            "end_date": end_date_str,
+            "start_time": start_time,
+            "end_time": end_time,
+            "timezone": "JST",
+            "category": detect_category(text_norm),
+            "source": "x",
+            "source_handle": source_handle,
+            "venue": detect_venue(text_norm),
+            "members": detect_members(text_norm, members),
+            "details": extract_key_details(text_norm, clean_title),
+            "description": clean_x_noise(text_norm, keep_newlines=True)[:500],
+            "url": tweet_url or default_url,
+        })
+    print(f"  -> 读取 {count}/{total_found} 条推文 (正文成功 {text_ok} 条)，提取出 {len(events)} 条日程")
+    return events
+
+
+def fetch_x_and_ig_with_playwright(cfg: Dict[str, Any], visible: bool = False) -> List[Dict[str, Any]]:
+    if not AUTH_DIR.exists():
+        print("[提示] 未找到本地登录态 (.auth/browser_profile)，跳过 X / Instagram 抓取。")
+        print("请先运行: python scripts/fetch_schedules.py --login")
+        return []
+
+    from playwright.sync_api import sync_playwright
+
+    members = cfg["members"]
+    collected: List[Dict[str, Any]] = []
+
+    with sync_playwright() as p:
+        ctx = launch_browser_context(p, headless=not visible)
+        page = ctx.new_page()
+
+        # 1. 抓取指定 X 账号
+        for acc in cfg.get("x_accounts", []):
+            handle = acc["handle"]
+            url = f"https://x.com/{handle}"
+            print(f"[X 账号] 正在读取 @{handle} ...")
+            try:
+                page.goto(url, wait_until="domcontentloaded", timeout=25000)
+                time.sleep(3)
+                page.mouse.wheel(0, 1000)
+                time.sleep(1.5)
+                collected.extend(extract_x_tweets_from_page(page, f"@{handle}", members, limit=12))
+            except Exception as e:
+                print(f"[X 账号] @{handle} 读取失败: {e}")
+
+        # 2. 抓取 X Tag / 出演关键词搜索（Live 最新）
+        for q in cfg.get("x_search_queries", []):
+            encoded = urllib.parse.quote(q)
+            url = f"https://x.com/search?q={encoded}&src=typed_query&f=live"
+            print(f"[X 搜索] {q} ...")
+            try:
+                page.goto(url, wait_until="domcontentloaded", timeout=25000)
+                time.sleep(3)
+                collected.extend(extract_x_tweets_from_page(page, "X Tag检索", members, limit=10))
+            except Exception as e:
+                print(f"[X 搜索] 失败: {e}")
+
+        # 3. 抓取 Instagram 公开账号最新帖文文案
+        for ig_handle in cfg.get("instagram_accounts", []):
+            url = f"https://www.instagram.com/{ig_handle}/"
+            print(f"[Instagram] 正在读取 @{ig_handle} ...")
+            try:
+                page.goto(url, wait_until="domcontentloaded", timeout=25000)
+                time.sleep(3)
+                links = page.locator("a[href*='/p/'], a[href*='/reel/']")
+                post_urls = []
+                for idx in range(min(links.count(), 4)):
+                    href = links.nth(idx).get_attribute("href")
+                    if href:
+                        post_urls.append(f"https://www.instagram.com{href}")
+                print(f"  -> 找到 {len(post_urls)} 条 IG 帖文链接")
+
+                now_jst = datetime.now(JST)
+                for p_url in post_urls:
+                    page.goto(p_url, wait_until="domcontentloaded", timeout=20000)
+                    time.sleep(2)
+                    caption = ""
+                    try:
+                        caption = page.locator("h1").first.inner_text(timeout=2000)
+                    except Exception:
+                        pass
+                    if not caption:
+                        continue
+                    date_str, end_date_str, start_time, end_time = parse_jp_datetime(caption, now_jst)
+                    if date_str:
+                        collected.append({
+                            "id": make_event_id("instagram", date_str, caption),
+                            "title": summarize_title(caption),
+                            "date": date_str,
+                            "end_date": end_date_str,
+                            "start_time": start_time,
+                            "end_time": end_time,
+                            "timezone": "JST",
+                            "category": detect_category(caption),
+                            "source": "instagram",
+                            "source_handle": f"@{ig_handle}",
+                            "venue": "",
+                            "members": detect_members(caption, members),
+                            "description": caption[:240],
+                            "url": p_url,
+                        })
+            except Exception as e:
+                print(f"[Instagram] @{ig_handle} 读取失败: {e}")
+
+        ctx.close()
+    return collected
+
+
+def dedup_key(ev: Dict[str, Any]) -> str:
+    norm_title = re.sub(r"[\s\.。、,!！?？「」『』#]", "", ev.get("title", "").lower())
+    return f"{ev.get('date', '')}|{norm_title[:24]}"
+
+
+def event_score(ev: Dict[str, Any]) -> Tuple[int, int, int, int]:
+    is_official = 1 if str(ev.get("source_handle", "")).startswith("@") else 0
+    is_group_or_member = 1 if ev.get("source_handle") in ("@fantastics_fext", "@fantastics_live", "@taiki__official", "@yuseiyagi_YY") else 0
+    has_time = 1 if ev.get("start_time") else 0
+    has_venue = 1 if ev.get("venue") else 0
+    return (has_time, is_group_or_member, is_official, has_venue)
+
+
+def time_to_minutes(t: str) -> Optional[int]:
+    if not t or ":" not in t:
+        return None
+    try:
+        h, m = t.split(":")[:2]
+        return int(h) * 60 + int(m)
+    except Exception:
+        return None
+
+
+def is_same_broadcast(a: Dict[str, Any], b: Dict[str, Any]) -> bool:
+    if a.get("date") != b.get("date"):
+        return False
+    if a.get("category") not in ("TV", "RADIO") or a.get("category") != b.get("category"):
+        return False
+    if not a.get("venue") or a.get("venue") != b.get("venue"):
+        return False
+    ta = time_to_minutes(a.get("start_time", ""))
+    tb = time_to_minutes(b.get("start_time", ""))
+    if ta is None or tb is None:
+        return True
+    return abs(ta - tb) <= 30
+
+
+def merge_and_save(new_events: List[Dict[str, Any]]):
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    json_path = DATA_DIR / "schedules.json"
+    js_path = DATA_DIR / "schedules.js"
+
+    existing_events: List[Dict[str, Any]] = []
+    if json_path.exists():
+        old = json.loads(json_path.read_text(encoding="utf-8"))
+        if not old.get("is_demo_data", False):
+            existing_events = old.get("events", [])
+
+    merged = {ev["id"]: ev for ev in existing_events}
+    for ev in new_events:
+        merged[ev["id"]] = ev
+
+    if not merged:
+        print("本次未抓取到新日程，保留现有 schedules.json。")
+        return
+
+    # 1. 同日期同标题去重
+    by_day_title: Dict[str, Dict[str, Any]] = {}
+    for ev in merged.values():
+        k = dedup_key(ev)
+        if k not in by_day_title or event_score(ev) > event_score(by_day_title[k]):
+            by_day_title[k] = ev
+
+    # 2. 同日期 + 同电视台/电台 + 同时间段（30分钟内或无时间）去重
+    deduped: List[Dict[str, Any]] = []
+    for ev in by_day_title.values():
+        matched_idx = None
+        for idx, kept in enumerate(deduped):
+            if is_same_broadcast(ev, kept):
+                matched_idx = idx
+                break
+        if matched_idx is None:
+            deduped.append(ev)
+        elif event_score(ev) > event_score(deduped[matched_idx]):
+            deduped[matched_idx] = ev
+
+    sorted_events = sorted(deduped, key=lambda x: (x["date"], x.get("start_time", "")))
+    payload = {
+        "group": "FANTASTICS from EXILE TRIBE",
+        "last_updated": datetime.now(JST).isoformat(timespec="seconds"),
+        "is_demo_data": False,
+        "events": sorted_events,
+    }
+    json_str = json.dumps(payload, ensure_ascii=False, indent=2)
+    json_path.write_text(json_str, encoding="utf-8")
+    js_path.write_text(f"window.FANTASTICS_SCHEDULES = {json_str};\n", encoding="utf-8")
+
+    index_path = ROOT_DIR / "index.html"
+    if index_path.exists():
+        html = index_path.read_text(encoding="utf-8")
+        pattern = r"<!-- EMBEDDED_DATA_START -->.*?<!-- EMBEDDED_DATA_END -->"
+        replacement = f"<!-- EMBEDDED_DATA_START -->\n  <script id=\"embedded-data\">window.FANTASTICS_SCHEDULES = {json_str};</script>\n  <!-- EMBEDDED_DATA_END -->"
+        if re.search(pattern, html, flags=re.DOTALL):
+            index_path.write_text(re.sub(pattern, lambda _: replacement, html, flags=re.DOTALL), encoding="utf-8")
+
+    print(f"更新完成：共 {len(sorted_events)} 条日程 -> {json_path}")
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--login", action="store_true", help="打开浏览器手动登录 X 与 Instagram")
+    parser.add_argument("--visible", action="store_true", help="显示浏览器窗口运行抓取（用于排查问题）")
+    args = parser.parse_args()
+
+    if args.login:
+        run_playwright_login()
+        return
+
+    cfg = load_config()
+    all_events: List[Dict[str, Any]] = []
+    all_events.extend(fetch_youtube_rss(cfg.get("youtube_channel_id", ""), cfg["members"]))
+    all_events.extend(fetch_x_and_ig_with_playwright(cfg, visible=args.visible))
+    merge_and_save(all_events)
+
+
+if __name__ == "__main__":
+    main()
