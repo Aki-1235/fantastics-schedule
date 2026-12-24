@@ -688,78 +688,85 @@ def fetch_fc_schedule(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
     if not base_url:
         return []
     members = cfg["members"]
-    raw_by_day: Dict[str, List[Tuple[str, str]]] = {}
-    text_day_freq: Dict[str, int] = {}
     now_jst = datetime.now(JST)
     print(f"[FC 日程] 正在读取 {base_url} ...")
 
-    # 读取今天起未来 7 天的 FC 日程页（排除 header/nav/footer 导航栏）
-    for offset in range(7):
-        target_dt = now_jst + timedelta(days=offset)
-        date_str = target_dt.strftime("%Y-%m-%d")
-        url = f"{base_url}?ima=0000&date={date_str}"
-        day_items: List[Tuple[str, str]] = []
-        seen_day_texts = set()
-        try:
-            page.goto(url, wait_until="domcontentloaded", timeout=20000)
-            time.sleep(2)
-            # 读取日程列表项（不强依赖 <main> 标签，靠跨天去重过滤静态导航/侧边栏）
-            items = page.locator("li, .schedule-item, .list-item, article, [class*='schedule'] > div")
-            count = min(items.count(), 80)
-            for i in range(count):
-                raw = unicodedata.normalize("NFKC", items.nth(i).inner_text() or "").strip()
-                if not raw or len(raw) < 6 or len(raw) > 350 or raw in seen_day_texts:
-                    continue
-                if any(nav in raw for nav in [
-                    "EXILE TRIBE MAGAZINE", "FC会員限定", "ログイン", "新規会員登録",
-                    "PRIVACY", "利用規約", "TOP", "NEWS", "PROFILE", "DISCOGRAPHY",
-                    "GOODS", "TICKET", "FAN CLUB", "Copyright", "©"
-                ]):
-                    continue
-                # 至少包含一个分类/时间/成员或括号标题，排除纯菜单项
-                has_signal = (
-                    re.search(r"\d{1,2}:\d{2}", raw)
-                    or re.search(r"[『「].+[』」]", raw)
-                    or any(k in raw.upper() for k in ["TV", "RADIO", "LIVE", "EVENT", "MAGAZINE", "RELEASE", "WEB", "出演", "放送", "配信", "発売", "更新"])
-                    or any(m in raw for m in members)
-                )
-                if not has_signal:
-                    continue
-                seen_day_texts.add(raw)
-                day_items.append((raw, url))
-                text_day_freq[raw] = text_day_freq.get(raw, 0) + 1
-        except Exception:
-            continue
-        raw_by_day[date_str] = day_items
-
     events: List[Dict[str, Any]] = []
-    for date_str, day_items in raw_by_day.items():
-        target_dt = datetime.fromisoformat(date_str + "T00:00:00").replace(tzinfo=JST)
-        for raw, url in day_items:
-            # 若同一段文案在 >=3 天里原封不动出现，说明是侧边栏/轮播推荐而非当天日程
-            if text_day_freq.get(raw, 0) >= 3:
-                continue
-            _, _, start_time, end_time = parse_jp_datetime(raw, target_dt)
-            title = extract_clean_title(raw, members)
-            if not title or len(title) < 3:
-                continue
-            events.append({
-                "id": make_event_id("fc", date_str, title),
-                "title": title,
-                "date": date_str,
-                "end_date": "",
-                "start_time": start_time,
-                "end_time": end_time,
-                "timezone": "JST",
-                "category": detect_category(raw),
-                "source": "official",
-                "source_handle": "FANTASTICS FC",
-                "venue": detect_venue(raw),
-                "members": detect_members(raw, members),
-                "details": extract_key_details(raw, title),
-                "description": clean_x_noise(raw, keep_newlines=True)[:400],
-                "url": url,
-            })
+    try:
+        page.goto(base_url, wait_until="networkidle", timeout=25000)
+        time.sleep(2)
+        body_text = unicodedata.normalize("NFKC", page.locator("body").inner_text(timeout=5000))
+    except Exception as e:
+        print(f"[FC 日程] 读取失败: {e}")
+        return events
+
+    lines = [ln.strip() for ln in body_text.splitlines() if ln.strip()]
+    known_cats = {"TV", "RADIO", "LIVE", "EVENT", "MAGAZINE", "RELEASE", "WEB", "GOODS", "OTHER"}
+    current_date = ""
+    current_cat = ""
+    current_time = ("", "")
+
+    for i, ln in enumerate(lines):
+        # 1. 识别日期头，例如: "12.24 THU" 或 "12.22 TUE"
+        m_date_hdr = re.match(r"^(\d{1,2})\.(\d{1,2})\s+(?:MON|TUE|WED|THU|FRI|SAT|SUN)\b", ln, re.IGNORECASE)
+        if m_date_hdr:
+            m_num, d_num = int(m_date_hdr.group(1)), int(m_date_hdr.group(2))
+            if 1 <= m_num <= 12 and 1 <= d_num <= 31:
+                y = now_jst.year + 1 if (now_jst.month == 12 and m_num == 1) else now_jst.year
+                current_date = f"{y:04d}-{m_num:02d}-{d_num:02d}"
+                current_cat = ""
+                current_time = ("", "")
+            continue
+
+        if not current_date:
+            continue
+
+        # 2. 识别分类标签行
+        if ln.upper() in known_cats:
+            current_cat = ln.upper()
+            continue
+
+        # 3. 识别时间行，例如: "20:30 ~ 20:55" 或 "23:59 ~ 24:54"
+        m_tr = re.match(r"^(\d{1,2}:\d{2})\s*[〜~\-−–]\s*(\d{1,2}:\d{2})$", ln)
+        if m_tr:
+            h1, m1 = m_tr.group(1).split(":")
+            h2, m2 = m_tr.group(2).split(":")
+            current_time = (f"{int(h1):02d}:{m1}", f"{int(h2):02d}:{m2}")
+            continue
+        m_ts = re.match(r"^(\d{1,2}:\d{2})\s*[〜~]?$", ln)
+        if m_ts:
+            h1, m1 = m_ts.group(1).split(":")
+            current_time = (f"{int(h1):02d}:{m1}", "")
+            continue
+
+        # 4. 跳过符号或页脚噪音，其余作为日程标题
+        if ln in ("+", "-", "×", ">", "SCHEDULE") or len(ln) < 4:
+            continue
+        if any(nav in ln for nav in ["EXILE TRIBE MAGAZINE", "PRIVACY", "利用規約", "Copyright", "©", "LOGIN", "新規会員登録"]):
+            break
+
+        title = ln
+        cat = current_cat or detect_category(title)
+        events.append({
+            "id": make_event_id("fc", current_date, title),
+            "title": title,
+            "date": current_date,
+            "end_date": "",
+            "start_time": current_time[0],
+            "end_time": current_time[1],
+            "timezone": "JST",
+            "category": cat,
+            "source": "official",
+            "source_handle": "FANTASTICS FC",
+            "venue": detect_venue(title),
+            "members": detect_members(title, members),
+            "details": "",
+            "description": title,
+            "url": f"{base_url}?ima=0000&date={current_date}",
+        })
+        current_cat = ""
+        current_time = ("", "")
+
     print(f"  -> 从 FC 日程页提取出 {len(events)} 条日程")
     return events
 

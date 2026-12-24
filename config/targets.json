@@ -51,6 +51,28 @@
       "members": ["全員"],
       "url": "https://www.fmosaka.net/_sites/16783457",
       "until": "2027-12-31"
+    },
+    {
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "weekday": 1,
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "category": "RADIO",
+      "venue": "FM NACK5 / radiko",
+      "members": ["佐藤大樹"],
+      "url": "https://www.nack5.co.jp/",
+      "until": "2027-12-31"
+    },
+    {
+      "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
+      "weekday": 4,
+      "start_time": "20:00",
+      "end_time": "21:00",
+      "category": "RADIO",
+      "venue": "FM802 / radiko",
+      "members": ["中島颯太"],
+      "url": "https://funky802.com/",
+      "until": "2027-12-31"
     }
   ]
 }
