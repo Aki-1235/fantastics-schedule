@@ -1,6 +1,6 @@
 window.FANTASTICS_SCHEDULES = {
   "group": "FANTASTICS from EXILE TRIBE",
-  "last_updated": "2026-12-24T17:19:17+09:00",
+  "last_updated": "2026-12-24T17:44:41+09:00",
   "is_demo_data": false,
   "excluded_ids": [],
   "events": [
@@ -1343,24 +1343,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://x.com/fanta_radio_851/status/2132747499043692743"
     },
     {
-      "id": "89edb8fdf126",
-      "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
+      "id": "8d9c7c9ef166",
+      "title": "日本テレビ「DayDay.」",
       "date": "2026-12-24",
       "end_date": "",
-      "start_time": "",
+      "start_time": "09:00",
       "end_time": "",
       "timezone": "JST",
       "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
+      "source": "x",
+      "source_handle": "X Tag检索",
       "venue": "日本テレビ",
       "members": [
-        "佐藤大樹",
-        "木村慧人"
+        "佐藤大樹"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週木曜日23:59~24:54\n読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "12/24(木) 出演情報 / 📺9:00~ #佐藤大樹 ゲスト出演 / 📺23:59~ #佐藤大樹 出演",
+      "description": "12/24(木) 出演情報\n[TV]\n📺9:00~ #佐藤大樹 ゲスト出演\n日本テレビ「DayDay.」\n@ntv_DayDay #DayDay\n📺23:59~ #佐藤大樹 出演\n読売テレビ「ダウト〜15年目の復讐〜」\n@doubt_ytv #木ドラダウト\n[配信]\n📱23:00~\nStationhead「Echoesリスニングパーティ」\n#Echoes\n#FANTASTICS",
+      "url": "https://x.com/fantastics_fext/status/2135742305583968675"
     },
     {
       "id": "853a1f398fea",
