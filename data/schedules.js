@@ -1,6 +1,6 @@
 window.FANTASTICS_SCHEDULES = {
   "group": "FANTASTICS from EXILE TRIBE",
-  "last_updated": "2026-12-24T17:02:31+09:00",
+  "last_updated": "2026-12-24T17:19:17+09:00",
   "is_demo_data": false,
   "excluded_ids": [],
   "events": [
@@ -1017,7 +1017,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "2c23c5e69600",
-      "title": "12/15(火)の放送にて実施しましたプレゼント「サイン入りクリアポーチ」へのたくさんのエントリー ありがとうございました!",
+      "title": "FM大阪12/15(火)の放送にて実施しましたプレゼント「サイン入りクリアポーチ」へのたくさんのエントリー ありがとうございました!",
       "date": "2026-12-15",
       "end_date": "",
       "start_time": "17:00",
@@ -1030,7 +1030,7 @@ window.FANTASTICS_SCHEDULES = {
       "members": [
         "全員"
       ],
-      "details": "",
+      "details": "12/15(火)の放送にて実施しましたプレゼント「サイン入りクリアポーチ」へのたくさんのエントリー ありがとうございました!",
       "description": "【 INFO】\n12/15(火)の放送にて実施しましたプレゼント「サイン入りクリアポーチ」へのたくさんのエントリー ありがとうございました!\n本日12/22(火)17時頃に、当選者の方へスタッフよりメールにてご連絡をさせていただきます\nよろしくお願いいたします🙌\n#FANTASTICS #ファンラジ #FM大阪",
       "url": "https://x.com/fanta_radio_851/status/2135193676662067526"
     },
@@ -1109,6 +1109,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "",
       "description": "八木勇征 1st EP『Puzzle』",
       "url": "https://fnt.exfamily.jp/s/ldh06/page/schedule?ima=0000&date=2026-12-16"
+    },
+    {
+      "id": "d6af20443275",
+      "title": "FM大阪1st EP『Puzzle』 収録の",
+      "date": "2026-12-16",
+      "end_date": "",
+      "start_time": "20:30",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "x",
+      "source_handle": "@fanta_radio_851",
+      "venue": "FM大阪",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "12/15(火)20:30~放送の",
+      "description": "\\ 📻ラジオ初オンエア決定!/\n12/16(水)リリース🎉\n#八木勇征\n1st EP『Puzzle』 収録の\n「Just Chaos」\n12/15(火)20:30~放送の\nファンラジにて\nラジオ初オンエア!🔥\nぜひチェックしてください🙌\nradiko ⇒ radiko.jp/share/?t 20261...\n#FANTASTICS #ファンラジ #FM大阪",
+      "url": "https://x.com/fanta_radio_851/status/2132392665404870911"
     },
     {
       "id": "a59c8e3d1b41",
@@ -1209,7 +1228,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "8e301a80010b",
-      "title": "1st EP「Puzzle」収録曲",
+      "title": "YouTube1st EP「Puzzle」収録曲",
       "date": "2026-12-19",
       "end_date": "",
       "start_time": "22:00",
@@ -1228,7 +1247,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "477a7c3566d4",
-      "title": "下記の番組メールフォームからメッセージ欄に「クリアポーチ希望」と書いて送ってください🙌",
+      "title": "FM大阪下記の番組メールフォームからメッセージ欄に「クリアポーチ希望」と書いて送ってください🙌",
       "date": "2026-12-20",
       "end_date": "",
       "start_time": "23:59",
@@ -1305,7 +1324,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "a59937fa5ef7",
-      "title": "【26/12/15 FANTASTIC RADIO #422】",
+      "title": "FM大阪『【26/12/15 FANTASTIC RADIO #422】』",
       "date": "2026-12-24",
       "end_date": "",
       "start_time": "",
@@ -1324,46 +1343,28 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://x.com/fanta_radio_851/status/2132747499043692743"
     },
     {
-      "id": "8d9c7c9ef166",
-      "title": "日本テレビ「DayDay.」",
+      "id": "89edb8fdf126",
+      "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
       "date": "2026-12-24",
-      "end_date": "2027-03-24",
-      "start_time": "09:00",
+      "end_date": "",
+      "start_time": "",
       "end_time": "",
       "timezone": "JST",
-      "category": "DRAMA",
-      "source": "x",
-      "source_handle": "X Tag检索",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
       "venue": "日本テレビ",
       "members": [
-        "佐藤大樹"
+        "佐藤大樹",
+        "木村慧人"
       ],
-      "details": "12/24(木) 出演情報 / 📺9:00~ #佐藤大樹 ゲスト出演 / 📺23:59~ #佐藤大樹 出演",
-      "description": "12/24(木) 出演情報\n[TV]\n📺9:00~ #佐藤大樹 ゲスト出演\n日本テレビ「DayDay.」\n@ntv_DayDay #DayDay\n📺23:59~ #佐藤大樹 出演\n読売テレビ「ダウト〜15年目の復讐〜」\n@doubt_ytv #木ドラダウト\n[配信]\n📱23:00~\nStationhead「Echoesリスニングパーティ」\n#Echoes\n#FANTASTICS",
-      "url": "https://x.com/fantastics_fext/status/2135742305583968675"
-    },
-    {
-      "id": "2d42f5d9c0c5",
-      "title": "ダウト",
-      "date": "2026-12-24",
-      "end_date": "2027-03-24",
-      "start_time": "09:00",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "DRAMA",
-      "source": "x",
-      "source_handle": "X Tag检索",
-      "venue": "日本テレビ",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "TVerで最新話見逃し配信中📡",
-      "description": "✦ #ダウト 番組情報 ✦\n明日はいよいよ最終回🦇💥\n📺明日12/24(木)朝9:00~\n「#DayDay.」に\n#佐藤大樹 さんがスタジオに生出演します💫\n最終回直前❕\n雪路・佐藤さんの応援よろしくお願いします💨\nTVerで最新話見逃し配信中📡\n🔗tver.jp/episodes/epyij...\n#木ドラダウト\n最終話",
-      "url": "https://x.com/doubt_ytv/status/2135696915555660126"
+      "details": "常规固定节目（自动展开至 2027 年）",
+      "description": "毎週木曜日23:59~24:54\n読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
       "id": "853a1f398fea",
-      "title": "1st EP「Puzzle」発売記念 スペシャルリリースイベント",
+      "title": "三井ショッピングパーク ららぽーと名古屋みなとアクルス屋外イベントスペース「デカゴン」1st EP「Puzzle」発売記念 スペシャルリリースイベント",
       "date": "2026-12-24",
       "end_date": "",
       "start_time": "15:00",
@@ -1401,25 +1402,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://www.ytv.co.jp/doubt/"
     },
     {
-      "id": "5d375a433fa7",
-      "title": "『ダウト -15年目の復讐-』最終話は",
-      "date": "2026-12-24",
-      "end_date": "2027-03-24",
-      "start_time": "23:59",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "DRAMA",
-      "source": "x",
-      "source_handle": "X Tag检索",
-      "venue": "日本テレビ",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "ゲスト🌟 / 本日よる11時59分より放送です🦇",
-      "description": "\\12月24日(木)の #DayDay./\nゲスト🌟\n̅ ̅ ̅ ̅ ̅ ̅\n🕺#佐藤大樹 さん(#FANTASTICS)\n@fantastics_fext @taiki__official\n『ダウト -15年目の復讐-』最終話は\n本日よる11時59分より放送です🦇\n#木ドラダウト@doubt_ytv",
-      "url": "https://x.com/ntv_DayDay/status/2135918070166434075"
-    },
-    {
       "id": "1d94a03d1831",
       "title": "日本テレビ『DayDay.』",
       "date": "2026-12-25",
@@ -1440,7 +1422,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "8e7390f1e798",
-      "title": "【26/12/15 FANTASTIC RADIO #422】",
+      "title": "FM大阪『【26/12/15 FANTASTIC RADIO #422】』",
       "date": "2026-12-25",
       "end_date": "",
       "start_time": "",
@@ -1459,7 +1441,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "b763a6441b43",
-      "title": "GL-9 FANTASTICS MUSEUM グッズEC販売決定!! 12/25(金)10...",
+      "title": "HMV&BOOKS online『GL-9 FANTASTICS MUSEUM グッズEC販売決定!! 12/25(金)10...』",
       "date": "2026-12-25",
       "end_date": "2027-01-11",
       "start_time": "10:00",
@@ -1841,6 +1823,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "59cc333c72d5",
+      "title": "『日経エンタテインメント!』",
+      "date": "2027-01-04",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "毎月4日発売（自动展开至 2027 年）",
+      "description": "【雑誌連載】\n毎月4日発売\n『日経エンタテインメント!』\n「The Only One ~with entertainment!」\n掲載:八木勇征",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "e8268fb8b8c3",
       "title": "メ~テレ『ホリナツのカンムリ』",
       "date": "2027-01-05",
@@ -2010,6 +2011,25 @@ window.FANTASTICS_SCHEDULES = {
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週日曜日13:00~13:30\nTOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』\n出演:世界\n※セミレギュラー出演",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "fb020466dc8c",
+      "title": "『PASH!』",
+      "date": "2027-01-10",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "世界"
+      ],
+      "details": "毎月10日発売（自动展开至 2027 年）",
+      "description": "毎月10日発売\n『PASH!』\n「少年セカイのススメエンタメ道」\n掲載:世界",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -2316,6 +2336,25 @@ window.FANTASTICS_SCHEDULES = {
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "▶レギュラー・連載情報\n【テレビ】\n毎週月~木曜日9:00~11:10\n毎週金曜日9:00~10:25\n日本テレビ『DayDay.』\n出演:佐藤大樹\n※不定期レギュラーとして出演\n※出演日は決まり次第、お知らせします。\n※生放送\n※一部地域ではご覧いただけない場合があります。",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "0c5509e6d22c",
+      "title": "『JUNON』",
+      "date": "2027-01-22",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "中島颯太"
+      ],
+      "details": "毎月22日発売（自动展开至 2027 年）",
+      "description": "毎月22日発売\n『JUNON』\n「中島颯太のNAKAJIMIND」\n掲載:中島颯太",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -2644,6 +2683,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "2f2a5d4392da",
+      "title": "『日経エンタテインメント!』",
+      "date": "2027-02-04",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "毎月4日発売（自动展开至 2027 年）",
+      "description": "【雑誌連載】\n毎月4日発売\n『日経エンタテインメント!』\n「The Only One ~with entertainment!」\n掲載:八木勇征",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "5e1da6235414",
       "title": "日本テレビ『DayDay.』",
       "date": "2027-02-05",
@@ -2796,6 +2854,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
+      "id": "370385b8eb6e",
+      "title": "『PASH!』",
+      "date": "2027-02-10",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "世界"
+      ],
+      "details": "毎月10日発売（自动展开至 2027 年）",
+      "description": "毎月10日発売\n『PASH!』\n「少年セカイのススメエンタメ道」\n掲載:世界",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "bca36f5d4530",
       "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
       "date": "2027-02-11",
@@ -2832,6 +2909,25 @@ window.FANTASTICS_SCHEDULES = {
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "▶レギュラー・連載情報\n【テレビ】\n毎週月~木曜日9:00~11:10\n毎週金曜日9:00~10:25\n日本テレビ『DayDay.』\n出演:佐藤大樹\n※不定期レギュラーとして出演\n※出演日は決まり次第、お知らせします。\n※生放送\n※一部地域ではご覧いただけない場合があります。",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "1f4509582721",
+      "title": "『+act.』",
+      "date": "2027-02-12",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "隔月12日発売（自动展开至 2027 年）",
+      "description": "隔月12日発売\n『+act.』\n「+One」\n掲載:佐藤大樹",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -3061,6 +3157,25 @@ window.FANTASTICS_SCHEDULES = {
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週日曜日13:00~13:30\nTOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』\n出演:世界\n※セミレギュラー出演",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "5107b3095b7f",
+      "title": "『JUNON』",
+      "date": "2027-02-22",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "中島颯太"
+      ],
+      "details": "毎月22日発売（自动展开至 2027 年）",
+      "description": "毎月22日発売\n『JUNON』\n「中島颯太のNAKAJIMIND」\n掲載:中島颯太",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -3332,6 +3447,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "9001bfcd5b66",
+      "title": "『日経エンタテインメント!』",
+      "date": "2027-03-04",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "毎月4日発売（自动展开至 2027 年）",
+      "description": "【雑誌連載】\n毎月4日発売\n『日経エンタテインメント!』\n「The Only One ~with entertainment!」\n掲載:八木勇征",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "75aea8825075",
       "title": "日本テレビ『DayDay.』",
       "date": "2027-03-05",
@@ -3482,6 +3616,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
       "url": "https://www.tv-asahi.co.jp/fantastics-park/"
+    },
+    {
+      "id": "e4534a322f4d",
+      "title": "『PASH!』",
+      "date": "2027-03-10",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "世界"
+      ],
+      "details": "毎月10日発売（自动展开至 2027 年）",
+      "description": "毎月10日発売\n『PASH!』\n「少年セカイのススメエンタメ道」\n掲載:世界",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
       "id": "97a3d58e6808",
@@ -3749,6 +3902,25 @@ window.FANTASTICS_SCHEDULES = {
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週日曜日13:00~13:30\nTOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』\n出演:世界\n※セミレギュラー出演",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "4df1d5489e7b",
+      "title": "『JUNON』",
+      "date": "2027-03-22",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "中島颯太"
+      ],
+      "details": "毎月22日発売（自动展开至 2027 年）",
+      "description": "毎月22日発売\n『JUNON』\n「中島颯太のNAKAJIMIND」\n掲載:中島颯太",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -4096,6 +4268,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "24a72c6449bf",
+      "title": "『日経エンタテインメント!』",
+      "date": "2027-04-04",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "毎月4日発売（自动展开至 2027 年）",
+      "description": "【雑誌連載】\n毎月4日発売\n『日経エンタテインメント!』\n「The Only One ~with entertainment!」\n掲載:八木勇征",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "8b40c5bdb820",
       "title": "メ~テレ『ホリナツのカンムリ』",
       "date": "2027-04-06",
@@ -4249,6 +4440,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "5ade64685e6b",
+      "title": "『PASH!』",
+      "date": "2027-04-10",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "世界"
+      ],
+      "details": "毎月10日発売（自动展开至 2027 年）",
+      "description": "毎月10日発売\n『PASH!』\n「少年セカイのススメエンタメ道」\n掲載:世界",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "768894aa4ada",
       "title": "TOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』",
       "date": "2027-04-11",
@@ -4265,6 +4475,25 @@ window.FANTASTICS_SCHEDULES = {
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週日曜日13:00~13:30\nTOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』\n出演:世界\n※セミレギュラー出演",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "4e4f8e6a9e6d",
+      "title": "『+act.』",
+      "date": "2027-04-12",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "隔月12日発売（自动展开至 2027 年）",
+      "description": "隔月12日発売\n『+act.』\n「+One」\n掲載:佐藤大樹",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -4536,6 +4765,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "189bd46a8578",
+      "title": "『JUNON』",
+      "date": "2027-04-22",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "中島颯太"
+      ],
+      "details": "毎月22日発売（自动展开至 2027 年）",
+      "description": "毎月22日発売\n『JUNON』\n「中島颯太のNAKAJIMIND」\n掲載:中島颯太",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "3b38ac1bf33a",
       "title": "日本テレビ『DayDay.』",
       "date": "2027-04-23",
@@ -4803,6 +5051,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "7bc2b4a148a1",
+      "title": "『日経エンタテインメント!』",
+      "date": "2027-05-04",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "毎月4日発売（自动展开至 2027 年）",
+      "description": "【雑誌連載】\n毎月4日発売\n『日経エンタテインメント!』\n「The Only One ~with entertainment!」\n掲載:八木勇征",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "5b9f28b66bf5",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-05-04",
@@ -4953,6 +5220,25 @@ window.FANTASTICS_SCHEDULES = {
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週日曜日13:00~13:30\nTOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』\n出演:世界\n※セミレギュラー出演",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "cc21b9c9d4cb",
+      "title": "『PASH!』",
+      "date": "2027-05-10",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "世界"
+      ],
+      "details": "毎月10日発売（自动展开至 2027 年）",
+      "description": "毎月10日発売\n『PASH!』\n「少年セカイのススメエンタメ道」\n掲載:世界",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -5281,6 +5567,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "40c1f156dcdc",
+      "title": "『JUNON』",
+      "date": "2027-05-22",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "中島颯太"
+      ],
+      "details": "毎月22日発売（自动展开至 2027 年）",
+      "description": "毎月22日発売\n『JUNON』\n「中島颯太のNAKAJIMIND」\n掲載:中島颯太",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "3f5d76263bf2",
       "title": "TOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』",
       "date": "2027-05-23",
@@ -5587,6 +5892,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "ba756beaaf60",
+      "title": "『日経エンタテインメント!』",
+      "date": "2027-06-04",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "毎月4日発売（自动展开至 2027 年）",
+      "description": "【雑誌連載】\n毎月4日発売\n『日経エンタテインメント!』\n「The Only One ~with entertainment!」\n掲載:八木勇征",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "27e515f20cb6",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-06-04",
@@ -5740,6 +6064,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "313127a906b5",
+      "title": "『PASH!』",
+      "date": "2027-06-10",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "世界"
+      ],
+      "details": "毎月10日発売（自动展开至 2027 年）",
+      "description": "毎月10日発売\n『PASH!』\n「少年セカイのススメエンタメ道」\n掲載:世界",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "fb0b0a71fa05",
       "title": "日本テレビ『DayDay.』",
       "date": "2027-06-11",
@@ -5794,6 +6137,25 @@ window.FANTASTICS_SCHEDULES = {
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週土曜日10:25~\nNST新潟総合テレビ『八千代コースター』\n出演:瀬口黎弥",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "2c4d55fc7841",
+      "title": "『+act.』",
+      "date": "2027-06-12",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "隔月12日発売（自动展开至 2027 年）",
+      "description": "隔月12日発売\n『+act.』\n「+One」\n掲載:佐藤大樹",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -6004,6 +6366,25 @@ window.FANTASTICS_SCHEDULES = {
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週火曜日24:57~\nメ~テレ『ホリナツのカンムリ』\n出演:堀夏喜\nYouTube:",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "8b31c080b8e8",
+      "title": "『JUNON』",
+      "date": "2027-06-22",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "中島颯太"
+      ],
+      "details": "毎月22日発売（自动展开至 2027 年）",
+      "description": "毎月22日発売\n『JUNON』\n「中島颯太のNAKAJIMIND」\n掲載:中島颯太",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -6332,6 +6713,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "1efb76811045",
+      "title": "『日経エンタテインメント!』",
+      "date": "2027-07-04",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "毎月4日発売（自动展开至 2027 年）",
+      "description": "【雑誌連載】\n毎月4日発売\n『日経エンタテインメント!』\n「The Only One ~with entertainment!」\n掲載:八木勇征",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "b3abb5e72ae6",
       "title": "メ~テレ『ホリナツのカンムリ』",
       "date": "2027-07-06",
@@ -6482,6 +6882,25 @@ window.FANTASTICS_SCHEDULES = {
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週土曜日10:25~\nNST新潟総合テレビ『八千代コースター』\n出演:瀬口黎弥",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "f02e8807b467",
+      "title": "『PASH!』",
+      "date": "2027-07-10",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "世界"
+      ],
+      "details": "毎月10日発売（自动展开至 2027 年）",
+      "description": "毎月10日発売\n『PASH!』\n「少年セカイのススメエンタメ道」\n掲載:世界",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -6769,6 +7188,25 @@ window.FANTASTICS_SCHEDULES = {
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週木曜日23:59~24:54\n読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "99d1a005f555",
+      "title": "『JUNON』",
+      "date": "2027-07-22",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "中島颯太"
+      ],
+      "details": "毎月22日発売（自动展开至 2027 年）",
+      "description": "毎月22日発売\n『JUNON』\n「中島颯太のNAKAJIMIND」\n掲載:中島颯太",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -7096,6 +7534,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
+      "id": "6231daaea08a",
+      "title": "『日経エンタテインメント!』",
+      "date": "2027-08-04",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "毎月4日発売（自动展开至 2027 年）",
+      "description": "【雑誌連載】\n毎月4日発売\n『日経エンタテインメント!』\n「The Only One ~with entertainment!」\n掲載:八木勇征",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "b703440bd749",
       "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
       "date": "2027-08-05",
@@ -7211,6 +7668,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "e46439ef6328",
+      "title": "『PASH!』",
+      "date": "2027-08-10",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "世界"
+      ],
+      "details": "毎月10日発売（自动展开至 2027 年）",
+      "description": "毎月10日発売\n『PASH!』\n「少年セカイのススメエンタメ道」\n掲載:世界",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "76e5cf13caf3",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-08-10",
@@ -7285,6 +7761,25 @@ window.FANTASTICS_SCHEDULES = {
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週木曜日23:59~24:54\n読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "f1ab54afe33d",
+      "title": "『+act.』",
+      "date": "2027-08-12",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "隔月12日発売（自动展开至 2027 年）",
+      "description": "隔月12日発売\n『+act.』\n「+One」\n掲載:佐藤大樹",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -7533,6 +8028,25 @@ window.FANTASTICS_SCHEDULES = {
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週日曜日13:00~13:30\nTOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』\n出演:世界\n※セミレギュラー出演",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "3eef12a726e2",
+      "title": "『JUNON』",
+      "date": "2027-08-22",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "中島颯太"
+      ],
+      "details": "毎月22日発売（自动展开至 2027 年）",
+      "description": "毎月22日発売\n『JUNON』\n「中島颯太のNAKAJIMIND」\n掲載:中島颯太",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -7861,6 +8375,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "b4f4949fbe2f",
+      "title": "『日経エンタテインメント!』",
+      "date": "2027-09-04",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "毎月4日発売（自动展开至 2027 年）",
+      "description": "【雑誌連載】\n毎月4日発売\n『日経エンタテインメント!』\n「The Only One ~with entertainment!」\n掲載:八木勇征",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "7ebd1d7a1980",
       "title": "TOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』",
       "date": "2027-09-05",
@@ -7992,6 +8525,25 @@ window.FANTASTICS_SCHEDULES = {
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "▶レギュラー・連載情報\n【テレビ】\n毎週月~木曜日9:00~11:10\n毎週金曜日9:00~10:25\n日本テレビ『DayDay.』\n出演:佐藤大樹\n※不定期レギュラーとして出演\n※出演日は決まり次第、お知らせします。\n※生放送\n※一部地域ではご覧いただけない場合があります。",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "830069db08c7",
+      "title": "『PASH!』",
+      "date": "2027-09-10",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "世界"
+      ],
+      "details": "毎月10日発売（自动展开至 2027 年）",
+      "description": "毎月10日発売\n『PASH!』\n「少年セカイのススメエンタメ道」\n掲載:世界",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -8300,6 +8852,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
+      "id": "946443c449da",
+      "title": "『JUNON』",
+      "date": "2027-09-22",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "中島颯太"
+      ],
+      "details": "毎月22日発売（自动展开至 2027 年）",
+      "description": "毎月22日発売\n『JUNON』\n「中島颯太のNAKAJIMIND」\n掲載:中島颯太",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "fdc5d91456c4",
       "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
       "date": "2027-09-23",
@@ -8568,6 +9139,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "50326dcaa2db",
+      "title": "『日経エンタテインメント!』",
+      "date": "2027-10-04",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "毎月4日発売（自动展开至 2027 年）",
+      "description": "【雑誌連載】\n毎月4日発売\n『日経エンタテインメント!』\n「The Only One ~with entertainment!」\n掲載:八木勇征",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "748996cdc1bf",
       "title": "メ~テレ『ホリナツのカンムリ』",
       "date": "2027-10-05",
@@ -8740,6 +9330,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "ee767e0e5954",
+      "title": "『PASH!』",
+      "date": "2027-10-10",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "世界"
+      ],
+      "details": "毎月10日発売（自动展开至 2027 年）",
+      "description": "毎月10日発売\n『PASH!』\n「少年セカイのススメエンタメ道」\n掲載:世界",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "4d524a6d04ef",
       "title": "メ~テレ『ホリナツのカンムリ』",
       "date": "2027-10-12",
@@ -8756,6 +9365,25 @@ window.FANTASTICS_SCHEDULES = {
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週火曜日24:57~\nメ~テレ『ホリナツのカンムリ』\n出演:堀夏喜\nYouTube:",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "14bd8ec0d7c0",
+      "title": "『+act.』",
+      "date": "2027-10-12",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "隔月12日発売（自动展开至 2027 年）",
+      "description": "隔月12日発売\n『+act.』\n「+One」\n掲載:佐藤大樹",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -9024,6 +9652,25 @@ window.FANTASTICS_SCHEDULES = {
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "▶レギュラー・連載情報\n【テレビ】\n毎週月~木曜日9:00~11:10\n毎週金曜日9:00~10:25\n日本テレビ『DayDay.』\n出演:佐藤大樹\n※不定期レギュラーとして出演\n※出演日は決まり次第、お知らせします。\n※生放送\n※一部地域ではご覧いただけない場合があります。",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "4790f8824e55",
+      "title": "『JUNON』",
+      "date": "2027-10-22",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "中島颯太"
+      ],
+      "details": "毎月22日発売（自动展开至 2027 年）",
+      "description": "毎月22日発売\n『JUNON』\n「中島颯太のNAKAJIMIND」\n掲載:中島颯太",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -9352,6 +9999,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "cc7c511105e1",
+      "title": "『日経エンタテインメント!』",
+      "date": "2027-11-04",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "毎月4日発売（自动展开至 2027 年）",
+      "description": "【雑誌連載】\n毎月4日発売\n『日経エンタテインメント!』\n「The Only One ~with entertainment!」\n掲載:八木勇征",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "48d38fb5c992",
       "title": "日本テレビ『DayDay.』",
       "date": "2027-11-05",
@@ -9502,6 +10168,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
       "url": "https://www.tv-asahi.co.jp/fantastics-park/"
+    },
+    {
+      "id": "158fb2c63a52",
+      "title": "『PASH!』",
+      "date": "2027-11-10",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "世界"
+      ],
+      "details": "毎月10日発売（自动展开至 2027 年）",
+      "description": "毎月10日発売\n『PASH!』\n「少年セカイのススメエンタメ道」\n掲載:世界",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
       "id": "04de4157a30f",
@@ -9769,6 +10454,25 @@ window.FANTASTICS_SCHEDULES = {
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週日曜日13:00~13:30\nTOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』\n出演:世界\n※セミレギュラー出演",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "bc8bad06e589",
+      "title": "『JUNON』",
+      "date": "2027-11-22",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "中島颯太"
+      ],
+      "details": "毎月22日発売（自动展开至 2027 年）",
+      "description": "毎月22日発売\n『JUNON』\n「中島颯太のNAKAJIMIND」\n掲載:中島颯太",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -10097,6 +10801,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "0145d2b7e7dd",
+      "title": "『日経エンタテインメント!』",
+      "date": "2027-12-04",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "毎月4日発売（自动展开至 2027 年）",
+      "description": "【雑誌連載】\n毎月4日発売\n『日経エンタテインメント!』\n「The Only One ~with entertainment!」\n掲載:八木勇征",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "cd0ec3cea5ce",
       "title": "TOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』",
       "date": "2027-12-05",
@@ -10231,6 +10954,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "456a9ca4b973",
+      "title": "『PASH!』",
+      "date": "2027-12-10",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "世界"
+      ],
+      "details": "毎月10日発売（自动展开至 2027 年）",
+      "description": "毎月10日発売\n『PASH!』\n「少年セカイのススメエンタメ道」\n掲載:世界",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "095ede54561a",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-12-10",
@@ -10285,6 +11027,25 @@ window.FANTASTICS_SCHEDULES = {
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週日曜日13:00~13:30\nTOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』\n出演:世界\n※セミレギュラー出演",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "fc6bb924e57b",
+      "title": "『+act.』",
+      "date": "2027-12-12",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "隔月12日発売（自动展开至 2027 年）",
+      "description": "隔月12日発売\n『+act.』\n「+One」\n掲載:佐藤大樹",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -10534,6 +11295,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
       "url": "https://www.tv-asahi.co.jp/fantastics-park/"
+    },
+    {
+      "id": "f63fcc810e6a",
+      "title": "『JUNON』",
+      "date": "2027-12-22",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "中島颯太"
+      ],
+      "details": "毎月22日発売（自动展开至 2027 年）",
+      "description": "毎月22日発売\n『JUNON』\n「中島颯太のNAKAJIMIND」\n掲載:中島颯太",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
       "id": "c3d52c0eefe5",
