@@ -954,20 +954,22 @@ def fetch_bangumi_special(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
             except Exception:
                 pass
 
-            items = page.locator("li, tr, article, .program_list > div, .list > div")
-            count = min(items.count(), 80)
+            items = page.locator("a:has-text('FANTASTICS スペシャル'), li:has-text('FANTASTICS スペシャル'), tr:has-text('FANTASTICS スペシャル')")
+            count = min(items.count(), 40)
             for i in range(count):
                 el = items.nth(i)
                 raw = unicodedata.normalize("NFKC", el.inner_text() or "").strip()
-                if not raw or "FANTASTICS スペシャル" not in raw:
+                if not raw or "FANTASTICS スペシャル" not in raw or len(raw) > 500:
                     continue
                 detail_text = raw
                 detail_url = url
                 # 若列表页未直接写出「メッセージ」，尝试点进该节目详情页检查
                 if "メッセージ" not in detail_text:
                     try:
-                        a_loc = el.locator("a[href*='/tv_events/'], a[href*='/program/'], a").first
-                        href = a_loc.get_attribute("href", timeout=1000) if a_loc else ""
+                        href = el.get_attribute("href", timeout=1000)
+                        if not href:
+                            a_loc = el.locator("a").first
+                            href = a_loc.get_attribute("href", timeout=1000) if a_loc else ""
                         if href:
                             detail_url = urllib.parse.urljoin("https://bangumi.org", href)
                             dpage = page.context.new_page()
@@ -1010,9 +1012,6 @@ def fetch_bangumi_special(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
                     "url": detail_url,
                 }
         print(f"  -> 共提取出 {len(by_slot)} 条符合条件(FANTASTICS スペシャル + メッセージ)的节目")
-        if len(by_slot) == 0:
-            sample = [unicodedata.normalize("NFKC", items.nth(j).inner_text() or "").strip()[:60] for j in range(min(items.count(), 5))]
-            print(f"  [番组表调试] 页面列表样本: {sample}")
     except Exception as e:
         print(f"[Music Japan / 番组表] 读取失败: {e}")
     return list(by_slot.values())
