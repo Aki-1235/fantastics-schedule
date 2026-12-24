@@ -346,7 +346,14 @@
 
     <!-- Timeline Card -->
     <section class="card">
-      <div class="section-label"><span>⏱️ 时间轴</span></div>
+      <div class="section-label">
+        <span>⏱️ 时间轴</span>
+        <div id="adminBar" style="display:none;gap:6px;flex-wrap:wrap;">
+          <button class="btn-ghost" onclick="openEditModal()">+ 新增日程</button>
+          <button class="btn-primary" style="padding:4px 12px;font-size:0.75rem;" onclick="publishToGitHub()">🚀 同步发布到公开网页</button>
+          <button class="btn-ghost" onclick="toggleAdmin(false)">退出管理</button>
+        </div>
+      </div>
       <div id="ongoingContainer"></div>
 
       <div class="tabs">
@@ -362,8 +369,44 @@
 
     <footer>
       非官方公开信息聚合页 · 信息版权归 LDH JAPAN 及各官方发布渠道所有
+      <a href="javascript:void(0)" onclick="toggleAdmin()" style="color:var(--text-muted);text-decoration:underline;margin-left:10px;">管理员模式</a>
     </footer>
   </main>
+
+  <!-- Admin Edit Modal -->
+  <div id="adminModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.45);z-index:50;align-items:center;justify-content:center;padding:16px;">
+    <div style="background:#fff;border-radius:16px;max-width:460px;width:100%;padding:20px;box-shadow:0 12px 40px rgba(0,0,0,0.2);display:flex;flex-direction:column;gap:10px;">
+      <div style="font-weight:800;font-size:1rem;display:flex;justify-content:space-between;align-items:center;">
+        <span id="modalTitle">编辑日程</span>
+        <button class="btn-ghost" onclick="closeEditModal()">关闭</button>
+      </div>
+      <input type="hidden" id="editId" />
+      <input type="text" id="editTitle" placeholder="标题（如：FM大阪『FANTASTIC RADIO』）" />
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+        <input type="text" id="editDate" placeholder="日期 YYYY-MM-DD" />
+        <input type="text" id="editEndDate" placeholder="结束日期(跨日可选)" />
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+        <input type="text" id="editStart" placeholder="开始时间 HH:MM" />
+        <input type="text" id="editEnd" placeholder="结束时间 HH:MM" />
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+        <select id="editCat">
+          <option value="TV">TV</option><option value="RADIO">RADIO</option><option value="LIVE">LIVE</option>
+          <option value="EVENT">EVENT</option><option value="RELEASE">RELEASE</option><option value="MAGAZINE">MAGAZINE</option>
+          <option value="GOODS">GOODS</option><option value="WEB">WEB</option><option value="SNS">SNS</option>
+        </select>
+        <input type="text" id="editVenue" placeholder="地点/电视台" />
+      </div>
+      <input type="text" id="editMembers" placeholder="成员（逗号分隔，如：全員 或 八木勇征,中島颯太）" />
+      <input type="text" id="editDetails" placeholder="备注/补充说明（可选）" />
+      <input type="text" id="editUrl" placeholder="原帖/官网链接（可选）" />
+      <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:6px;">
+        <button class="btn-ghost" onclick="closeEditModal()">取消</button>
+        <button class="btn-primary" onclick="saveModalEvent()">保存修改</button>
+      </div>
+    </div>
+  </div>
 
   <!-- EMBEDDED_DATA_START -->
   <script id="embedded-data">window.FANTASTICS_SCHEDULES = {
@@ -11107,6 +11150,8 @@
 
     let state = {
       events: [],
+      excludedIds: [],
+      admin: new URLSearchParams(location.search).get("admin") === "1",
       year: 2026,
       month: 11,
       selectedDate: "",
@@ -11132,6 +11177,7 @@
       if (!data) return;
 
       state.events = data.events || [];
+      state.excludedIds = data.excluded_ids || [];
       document.getElementById("lastUpdated").textContent = (data.last_updated || "-").replace("T", " ").slice(0, 16);
       if (data.is_demo_data) document.getElementById("demoBanner").style.display = "block";
 
@@ -11302,6 +11348,7 @@
               <div class="ev-actions">
                 ${ev.url ? `<a class="btn-ghost" href="${ev.url}" target="_blank" rel="noopener">原帖</a>` : ""}
                 <button class="btn-ghost" onclick='downloadICS(${JSON.stringify(ev).replace(/'/g, "&#39;")})'>+ 日历</button>
+                ${state.admin ? `<button class="btn-ghost" onclick="openEditModal('${ev.id}')">编辑</button><button class="btn-ghost" style="color:#ef4444;" onclick="deleteEvent('${ev.id}')">删除</button>` : ""}
               </div>
             </div>`;
         }).join("");
@@ -11310,7 +11357,111 @@
       }).join("");
     }
 
+    function toggleAdmin(force) {
+      state.admin = typeof force === "boolean" ? force : !state.admin;
+      render();
+    }
+
+    function deleteEvent(id) {
+      if (!confirm("确定删除这条日程吗？（如停播等，删除后自动抓取也不会再恢复此条）")) return;
+      if (!state.excludedIds.includes(id)) state.excludedIds.push(id);
+      state.events = state.events.filter(e => e.id !== id);
+      render();
+    }
+
+    function openEditModal(id) {
+      const ev = id ? state.events.find(e => e.id === id) : null;
+      document.getElementById("modalTitle").textContent = ev ? "编辑日程" : "新增日程";
+      document.getElementById("editId").value = ev ? ev.id : "";
+      document.getElementById("editTitle").value = ev ? ev.title : "";
+      document.getElementById("editDate").value = ev ? ev.date : (state.selectedDate || todayJST());
+      document.getElementById("editEndDate").value = ev ? (ev.end_date || "") : "";
+      document.getElementById("editStart").value = ev ? (ev.start_time || "") : "";
+      document.getElementById("editEnd").value = ev ? (ev.end_time || "") : "";
+      document.getElementById("editCat").value = ev ? (ev.category || "TV") : "TV";
+      document.getElementById("editVenue").value = ev ? (ev.venue || "") : "";
+      document.getElementById("editMembers").value = ev ? (ev.members || ["全員"]).join(",") : "全員";
+      document.getElementById("editDetails").value = ev ? (ev.details || "") : "";
+      document.getElementById("editUrl").value = ev ? (ev.url || "") : "";
+      document.getElementById("adminModal").style.display = "flex";
+    }
+
+    function closeEditModal() {
+      document.getElementById("adminModal").style.display = "none";
+    }
+
+    function saveModalEvent() {
+      const id = document.getElementById("editId").value || ("manual-" + Date.now());
+      const title = document.getElementById("editTitle").value.trim();
+      const date = document.getElementById("editDate").value.trim();
+      if (!title || !date) { alert("标题和日期不能为空"); return; }
+      const mems = document.getElementById("editMembers").value.split(/[,，、\s]+/).map(s => s.trim()).filter(Boolean);
+      const item = {
+        id,
+        title,
+        date,
+        end_date: document.getElementById("editEndDate").value.trim(),
+        start_time: document.getElementById("editStart").value.trim(),
+        end_time: document.getElementById("editEnd").value.trim(),
+        timezone: "JST",
+        category: document.getElementById("editCat").value,
+        source: "official",
+        source_handle: "管理员手动",
+        venue: document.getElementById("editVenue").value.trim(),
+        members: mems.length ? mems : ["全員"],
+        details: document.getElementById("editDetails").value.trim(),
+        description: title,
+        url: document.getElementById("editUrl").value.trim(),
+        manual_edited: true
+      };
+      const idx = state.events.findIndex(e => e.id === id);
+      if (idx >= 0) state.events[idx] = { ...state.events[idx], ...item };
+      else state.events.push(item);
+      closeEditModal();
+      render();
+    }
+
+    async function publishToGitHub() {
+      let token = localStorage.getItem("fnt_gh_token") || "";
+      if (!token) {
+        token = prompt("请输入你的 GitHub Token (ghp_...)，仅保存在当前浏览器本地用于发布更新：");
+        if (!token) return;
+        localStorage.setItem("fnt_gh_token", token.trim());
+      }
+      const payload = {
+        group: "FANTASTICS from EXILE TRIBE",
+        last_updated: new Date().toISOString().slice(0, 19) + "+09:00",
+        is_demo_data: false,
+        excluded_ids: state.excludedIds,
+        events: state.events
+      };
+      const jsonStr = JSON.stringify(payload, null, 2);
+      const files = [
+        { path: "data/schedules.json", content: jsonStr },
+        { path: "data/schedules.js", content: "window.FANTASTICS_SCHEDULES = " + jsonStr + ";\n" }
+      ];
+      try {
+        for (const f of files) {
+          const api = `https://api.github.com/repos/Aki-1235/fantastics-schedule/contents/${f.path}`;
+          const getRes = await fetch(api, { headers: { Authorization: `Bearer ${token}` } });
+          if (getRes.status === 401) { localStorage.removeItem("fnt_gh_token"); alert("Token 无效，请重试"); return; }
+          const meta = getRes.ok ? await getRes.json() : {};
+          const b64 = btoa(unescape(encodeURIComponent(f.content)));
+          const putRes = await fetch(api, {
+            method: "PUT",
+            headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
+            body: JSON.stringify({ message: "chore: admin manual update", content: b64, sha: meta.sha })
+          });
+          if (!putRes.ok) throw new Error(await putRes.text());
+        }
+        alert("✅ 已同步发布到 GitHub！约 30 秒后所有访问公开链接的人都会看到最新日程。");
+      } catch (err) {
+        alert("发布失败：" + err.message);
+      }
+    }
+
     function render() {
+      document.getElementById("adminBar").style.display = state.admin ? "flex" : "none";
       document.getElementById("monthTitle").textContent = `${state.year}年${state.month + 1}月`;
       document.getElementById("clearDateBtn").style.display = state.selectedDate ? "inline-flex" : "none";
       document.getElementById("tabUpcoming").classList.toggle("active", state.tab === "upcoming");

@@ -252,8 +252,11 @@ def extract_clean_title(text: str, members: List[str]) -> str:
             continue
         content_lines.append(s)
 
-    # 0. 特殊场景优先：屋外广告 / 演唱会DVD
+    # 0. 特殊场景优先：广播编号标题 / 屋外广告 / 演唱会DVD
     joined_norm = clean_x_noise(text)
+    m_radio_hdr = re.search(r"(【[^】]*(?:FANTASTIC RADIO|ぼっちマイク|DESIGN YOUR FANTASTIC FUTURE)[^】]*】)", joined_norm, re.IGNORECASE)
+    if m_radio_hdr:
+        return m_radio_hdr.group(1).strip()
     if "屋外広告" in joined_norm and "Spotify" in joined_norm:
         m_ep = re.search(r"(1st\s*EP\s*[『「][^』」]+[』」])", joined_norm)
         return f"Spotify屋外広告 {m_ep.group(1)}" if m_ep else "Spotify屋外広告"
@@ -980,13 +983,20 @@ def merge_and_save(new_events: List[Dict[str, Any]]):
     js_path = DATA_DIR / "schedules.js"
 
     existing_events: List[Dict[str, Any]] = []
+    excluded_ids: set = set()
     if json_path.exists():
         old = json.loads(json_path.read_text(encoding="utf-8"))
+        excluded_ids = set(old.get("excluded_ids", []))
         if not old.get("is_demo_data", False):
             existing_events = old.get("events", [])
 
-    merged = {ev["id"]: ev for ev in existing_events}
+    merged = {ev["id"]: ev for ev in existing_events if ev.get("id") not in excluded_ids}
     for ev in new_events:
+        if ev.get("id") in excluded_ids:
+            continue
+        # 若用户在管理员模式手动修改过该条日程，则保留用户的修改不被自动抓取覆盖
+        if ev.get("id") in merged and merged[ev["id"]].get("manual_edited"):
+            continue
         merged[ev["id"]] = ev
 
     if not merged:
@@ -1011,6 +1021,7 @@ def merge_and_save(new_events: List[Dict[str, Any]]):
         "group": "FANTASTICS from EXILE TRIBE",
         "last_updated": datetime.now(JST).isoformat(timespec="seconds"),
         "is_demo_data": False,
+        "excluded_ids": sorted(excluded_ids),
         "events": sorted_events,
     }
     json_str = json.dumps(payload, ensure_ascii=False, indent=2)
