@@ -474,6 +474,53 @@ def extract_x_tweets_from_page(page, source_handle: str, members: List[str], lim
     return events
 
 
+def is_fantastics_related(text: str, members: List[str]) -> bool:
+    norm = unicodedata.normalize("NFKC", text)
+    if "FANTASTICS" in norm.upper():
+        return True
+    # 避免日语常用词「世界」(如 世界中/世界初) 误匹配到其他艺人新闻
+    other_members = [m for m in members if m != "世界"]
+    if any(m in norm for m in other_members):
+        return True
+    if re.search(r"(?:EXILE\s*世界|山本世界|出演\s*[:：]\s*世界|世界\s*[\(（]EXILE)", norm):
+        return True
+    return False
+
+
+def expand_regular_shows(cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """将常规固定节目（如每周广播）自动展开到 2027 年底。"""
+    events: List[Dict[str, Any]] = []
+    start_day = datetime.now(JST).date()
+    for show in cfg.get("regular_shows", []):
+        weekday = int(show.get("weekday", 0))  # 0=Mon, 1=Tue ... 6=Sun
+        until_str = show.get("until", "2027-12-31")
+        until_day = datetime.strptime(until_str, "%Y-%m-%d").date()
+        cur = start_day
+        while cur <= until_day:
+            if cur.weekday() == weekday:
+                d_str = cur.strftime("%Y-%m-%d")
+                title = show["title"]
+                events.append({
+                    "id": make_event_id("regular", d_str, title),
+                    "title": title,
+                    "date": d_str,
+                    "end_date": "",
+                    "start_time": show.get("start_time", ""),
+                    "end_time": show.get("end_time", ""),
+                    "timezone": "JST",
+                    "category": show.get("category", "RADIO"),
+                    "source": "official",
+                    "source_handle": "Regular 常规节目",
+                    "venue": show.get("venue", ""),
+                    "members": show.get("members", ["全員"]),
+                    "details": "常规固定节目（已自动更新至 2027 年）",
+                    "description": f"{title} 常规播出",
+                    "url": show.get("url", ""),
+                })
+            cur += timedelta(days=1)
+    return events
+
+
 def parse_media_summary_page(body_text: str, detail_url: str, members: List[str], fallback_dt: datetime) -> List[Dict[str, Any]]:
     """解析类似『2026年12月メディア出演・掲載情報』这种整月汇总新闻页，拆分成独立日程。"""
     events: List[Dict[str, Any]] = []
@@ -499,7 +546,42 @@ def parse_media_summary_page(body_text: str, detail_url: str, members: List[str]
         sub_blocks = re.split(r"(?=(?:^|\n)\d{1,2}/\d{1,2}\s*[\(（][月火水木金土日])", blk_clean)
         for sb in sub_blocks:
             sb = sb.strip()
-            if not sb or not re.search(r"\d{1,2}/\d{1,2}", sb):
+            if not sb:
+                continue
+            # 支持「毎週火曜」等常规节目自动展开至 2027 年
+            m_weekly = re.search(r"毎週\s*([月火水木金土日])曜", sb)
+            if m_weekly and not re.search(r"\d{1,2}/\d{1,2}", sb):
+                wd_map = {"月": 0, "火": 1, "水": 2, "木": 3, "金": 4, "土": 5, "日": 6}
+                wd = wd_map[m_weekly.group(1)]
+                _, _, start_time, end_time = parse_jp_datetime(sb, fallback_dt)
+                title = extract_clean_title(sb, members)
+                cat = section_cat or detect_category(sb)
+                cur = fallback_dt.date()
+                until_day = datetime(2027, 12, 31).date()
+                while cur <= until_day:
+                    if cur.weekday() == wd:
+                        d_str = cur.strftime("%Y-%m-%d")
+                        events.append({
+                            "id": make_event_id("official", d_str, title),
+                            "title": title,
+                            "date": d_str,
+                            "end_date": "",
+                            "start_time": start_time,
+                            "end_time": end_time,
+                            "timezone": "JST",
+                            "category": cat,
+                            "source": "official",
+                            "source_handle": "EXILE TRIBE mobile",
+                            "venue": detect_venue(sb),
+                            "members": detect_members(sb, members),
+                            "details": "常规固定节目（自动展开至 2027 年）",
+                            "description": clean_x_noise(sb, keep_newlines=True)[:400],
+                            "url": detail_url,
+                        })
+                    cur += timedelta(days=1)
+                continue
+
+            if not re.search(r"\d{1,2}/\d{1,2}", sb):
                 continue
             date_str, end_date_str, start_time, end_time = parse_jp_datetime(sb, fallback_dt)
             if not date_str:
@@ -547,7 +629,7 @@ def fetch_tribe_mobile_news(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
             txt = unicodedata.normalize("NFKC", el.inner_text() or "")
             if not href or href in seen_hrefs:
                 continue
-            if "FANTASTICS" in txt.upper() or any(m in txt for m in members):
+            if is_fantastics_related(txt, members):
                 seen_hrefs.add(href)
                 full_url = urllib.parse.urljoin("https://m.tribe-m.jp/news/", href)
                 candidate_urls.append(full_url)
@@ -564,7 +646,7 @@ def fetch_tribe_mobile_news(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
                 page.goto(detail_url, wait_until="domcontentloaded", timeout=20000)
                 time.sleep(2)
                 body_text = unicodedata.normalize("NFKC", page.locator("main, article, .news-detail, body").first.inner_text(timeout=3000))
-                if "FANTASTICS" not in body_text.upper() and not any(m in body_text for m in members):
+                if not is_fantastics_related(body_text, members):
                     continue
                 if "メディア出演" in body_text or "【テレビ】" in body_text or "【ラジオ】" in body_text:
                     events.extend(parse_media_summary_page(body_text, detail_url, members, now_jst))
@@ -879,6 +961,7 @@ def main():
 
     cfg = load_config()
     all_events: List[Dict[str, Any]] = []
+    all_events.extend(expand_regular_shows(cfg))
     all_events.extend(fetch_youtube_rss(cfg.get("youtube_channel_id", ""), cfg["members"]))
     all_events.extend(fetch_x_and_ig_with_playwright(cfg, visible=args.visible))
     merge_and_save(all_events)

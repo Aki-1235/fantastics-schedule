@@ -37,5 +37,18 @@
   "official_news_detail_urls": [
     "https://m.tribe-m.jp/news/detail?news_id=55775"
   ],
-  "fc_schedule_base_url": "https://fnt.exfamily.jp/s/ldh06/page/schedule"
+  "fc_schedule_base_url": "https://fnt.exfamily.jp/s/ldh06/page/schedule",
+  "regular_shows": [
+    {
+      "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
+      "weekday": 1,
+      "start_time": "20:30",
+      "end_time": "20:55",
+      "category": "RADIO",
+      "venue": "FM大阪 / radiko",
+      "members": ["全員"],
+      "url": "https://www.fmosaka.net/_sites/16783457",
+      "until": "2027-12-31"
+    }
+  ]
 }
