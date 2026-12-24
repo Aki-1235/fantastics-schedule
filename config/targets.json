@@ -7,7 +7,9 @@
     { "handle": "nakajima_1st", "name": "中島颯太1st写真集 そた本【公式】" },
     { "handle": "fantastics_fext", "name": "FANTASTICS from EXILE TRIBE" },
     { "handle": "sekai_official_", "name": "少年セカイ(EXILE/FANTASTICS/List::X)" },
-    { "handle": "taiki__official", "name": "佐藤大樹 EXILE/FANTASTICS" }
+    { "handle": "taiki__official", "name": "佐藤大樹 EXILE/FANTASTICS" },
+    { "handle": "ntv_DayDay", "name": "DayDay.公式", "filter_fantastics": true },
+    { "handle": "fanta_radio_851", "name": "FM大阪 FANTASTIC RADIO" }
   ],
   "instagram_accounts": [
     "fantastics_fext"

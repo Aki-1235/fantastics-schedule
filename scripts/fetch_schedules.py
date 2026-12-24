@@ -373,7 +373,7 @@ def run_playwright_login():
     print(f"登录态已保存到: {AUTH_DIR}")
 
 
-def extract_x_tweets_from_page(page, source_handle: str, members: List[str], limit: int = 10) -> List[Dict[str, Any]]:
+def extract_x_tweets_from_page(page, source_handle: str, members: List[str], limit: int = 10, require_fantastics: bool = False) -> List[Dict[str, Any]]:
     events: List[Dict[str, Any]] = []
     try:
         page.wait_for_selector("article, [data-testid='tweet'], [data-testid='tweetText']", timeout=15000)
@@ -425,8 +425,10 @@ def extract_x_tweets_from_page(page, source_handle: str, members: List[str], lim
         if source_handle == "X Tag检索":
             if any(nk in text_norm for nk in NOISE_KEYWORDS):
                 continue
-            if "FANTASTICS" not in text_norm.upper() and not any(m in text_norm for m in members):
+            if not is_fantastics_related(text_norm, members):
                 continue
+        elif require_fantastics and not is_fantastics_related(text_norm, members):
+            continue
 
         tweet_url = ""
         fallback_dt: Optional[datetime] = None
@@ -782,7 +784,10 @@ def fetch_x_and_ig_with_playwright(cfg: Dict[str, Any], visible: bool = False) -
                 time.sleep(3)
                 page.mouse.wheel(0, 1000)
                 time.sleep(1.5)
-                collected.extend(extract_x_tweets_from_page(page, f"@{handle}", members, limit=12))
+                collected.extend(extract_x_tweets_from_page(
+                    page, f"@{handle}", members, limit=12,
+                    require_fantastics=bool(acc.get("filter_fantastics", False))
+                ))
             except Exception as e:
                 print(f"[X 账号] @{handle} 读取失败: {e}")
 
