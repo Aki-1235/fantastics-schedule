@@ -21,6 +21,7 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
+from difflib import SequenceMatcher
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
@@ -473,6 +474,125 @@ def extract_x_tweets_from_page(page, source_handle: str, members: List[str], lim
     return events
 
 
+def fetch_tribe_mobile_news(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
+    news_url = cfg.get("tribe_mobile_news_url", "")
+    if not news_url:
+        return []
+    members = cfg["members"]
+    events: List[Dict[str, Any]] = []
+    now_jst = datetime.now(JST)
+    print(f"[官网新闻] 正在读取 {news_url} ...")
+    try:
+        page.goto(news_url, wait_until="domcontentloaded", timeout=25000)
+        time.sleep(3)
+        links = page.locator("a[href*='/news/detail']")
+        total = links.count()
+        candidate_urls: List[str] = []
+        seen_hrefs = set()
+        for i in range(min(total, 40)):
+            el = links.nth(i)
+            href = el.get_attribute("href") or ""
+            txt = unicodedata.normalize("NFKC", el.inner_text() or "")
+            if not href or href in seen_hrefs:
+                continue
+            if "FANTASTICS" in txt.upper() or any(m in txt for m in members):
+                seen_hrefs.add(href)
+                full_url = href if href.startswith("http") else f"https://m.tribe-m.jp{href}"
+                candidate_urls.append(full_url)
+            if len(candidate_urls) >= 8:
+                break
+
+        for detail_url in candidate_urls:
+            try:
+                page.goto(detail_url, wait_until="domcontentloaded", timeout=20000)
+                time.sleep(1.5)
+                body_text = unicodedata.normalize("NFKC", page.locator("main, article, .news-detail, body").first.inner_text(timeout=3000))
+                if "FANTASTICS" not in body_text.upper() and not any(m in body_text for m in members):
+                    continue
+                date_str, end_date_str, start_time, end_time = parse_jp_datetime(body_text, now_jst)
+                if not date_str:
+                    continue
+                title = extract_clean_title(body_text, members)
+                events.append({
+                    "id": make_event_id("official", date_str, title),
+                    "title": title,
+                    "date": date_str,
+                    "end_date": end_date_str,
+                    "start_time": start_time,
+                    "end_time": end_time,
+                    "timezone": "JST",
+                    "category": detect_category(body_text),
+                    "source": "official",
+                    "source_handle": "EXILE TRIBE mobile",
+                    "venue": detect_venue(body_text),
+                    "members": detect_members(body_text, members),
+                    "details": extract_key_details(body_text, title),
+                    "description": clean_x_noise(body_text, keep_newlines=True)[:500],
+                    "url": detail_url,
+                })
+            except Exception:
+                continue
+        print(f"  -> 匹配 {len(candidate_urls)} 条相关新闻，提取出 {len(events)} 条日程")
+    except Exception as e:
+        print(f"[官网新闻] 读取失败: {e}")
+    return events
+
+
+def fetch_fc_schedule(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
+    base_url = cfg.get("fc_schedule_base_url", "")
+    if not base_url:
+        return []
+    members = cfg["members"]
+    events: List[Dict[str, Any]] = []
+    now_jst = datetime.now(JST)
+    print(f"[FC 日程] 正在读取 {base_url} ...")
+
+    # 读取今天起未来 7 天的 FC 日程页
+    for offset in range(7):
+        target_dt = now_jst + timedelta(days=offset)
+        date_str = target_dt.strftime("%Y-%m-%d")
+        url = f"{base_url}?ima=0000&date={date_str}"
+        try:
+            page.goto(url, wait_until="domcontentloaded", timeout=20000)
+            time.sleep(2)
+            # 尝试读取日程列表项
+            items = page.locator("li, .schedule-item, .list-item, article, a[href*='schedule']")
+            count = min(items.count(), 30)
+            day_hits = 0
+            for i in range(count):
+                raw = unicodedata.normalize("NFKC", items.nth(i).inner_text() or "").strip()
+                if not raw or len(raw) < 6 or len(raw) > 400:
+                    continue
+                if not any(k in raw.upper() for k in ["TV", "RADIO", "LIVE", "EVENT", "MAGAZINE", "RELEASE", "WEB", "出演", "放送", "配信", "発売", "FANTASTICS"]) and not any(m in raw for m in members):
+                    continue
+                _, _, start_time, end_time = parse_jp_datetime(raw, target_dt)
+                title = extract_clean_title(raw, members)
+                if not title or len(title) < 3:
+                    continue
+                events.append({
+                    "id": make_event_id("fc", date_str, title),
+                    "title": title,
+                    "date": date_str,
+                    "end_date": "",
+                    "start_time": start_time,
+                    "end_time": end_time,
+                    "timezone": "JST",
+                    "category": detect_category(raw),
+                    "source": "official",
+                    "source_handle": "FANTASTICS FC",
+                    "venue": detect_venue(raw),
+                    "members": detect_members(raw, members),
+                    "details": extract_key_details(raw, title),
+                    "description": clean_x_noise(raw, keep_newlines=True)[:400],
+                    "url": url,
+                })
+                day_hits += 1
+        except Exception:
+            continue
+    print(f"  -> 从 FC 日程页提取出 {len(events)} 条日程")
+    return events
+
+
 def fetch_x_and_ig_with_playwright(cfg: Dict[str, Any], visible: bool = False) -> List[Dict[str, Any]]:
     if not AUTH_DIR.exists():
         print("[提示] 未找到本地登录态 (.auth/browser_profile)，跳过 X / Instagram 抓取。")
@@ -487,6 +607,10 @@ def fetch_x_and_ig_with_playwright(cfg: Dict[str, Any], visible: bool = False) -
     with sync_playwright() as p:
         ctx = launch_browser_context(p, headless=not visible)
         page = ctx.new_page()
+
+        # 0. 抓取官网新闻与 FC 日程
+        collected.extend(fetch_tribe_mobile_news(page, cfg))
+        collected.extend(fetch_fc_schedule(page, cfg))
 
         # 1. 抓取指定 X 账号
         for acc in cfg.get("x_accounts", []):
@@ -571,11 +695,11 @@ def dedup_key(ev: Dict[str, Any]) -> str:
 
 
 def event_score(ev: Dict[str, Any]) -> Tuple[int, int, int, int]:
-    is_official = 1 if str(ev.get("source_handle", "")).startswith("@") else 0
-    is_group_or_member = 1 if ev.get("source_handle") in ("@fantastics_fext", "@fantastics_live", "@taiki__official", "@yuseiyagi_YY") else 0
+    is_official_site = 1 if ev.get("source") == "official" else 0
+    is_group_or_member = 1 if ev.get("source_handle") in ("@fantastics_fext", "@fantastics_live", "@taiki__official", "@yuseiyagi_YY", "EXILE TRIBE mobile", "FANTASTICS FC") else 0
     has_time = 1 if ev.get("start_time") else 0
     has_venue = 1 if ev.get("venue") else 0
-    return (has_time, is_group_or_member, is_official, has_venue)
+    return (is_official_site, has_time, is_group_or_member, has_venue)
 
 
 def time_to_minutes(t: str) -> Optional[int]:
@@ -588,18 +712,27 @@ def time_to_minutes(t: str) -> Optional[int]:
         return None
 
 
-def is_same_broadcast(a: Dict[str, Any], b: Dict[str, Any]) -> bool:
+def norm_for_compare(s: str) -> str:
+    return re.sub(r"[\s\.。、,!！?？「」『』()（）#【】\[\]〜~\-]", "", unicodedata.normalize("NFKC", s).lower())
+
+
+def is_same_event(a: Dict[str, Any], b: Dict[str, Any]) -> bool:
     if a.get("date") != b.get("date"):
         return False
-    if a.get("category") not in ("TV", "RADIO") or a.get("category") != b.get("category"):
-        return False
-    if not a.get("venue") or a.get("venue") != b.get("venue"):
-        return False
-    ta = time_to_minutes(a.get("start_time", ""))
-    tb = time_to_minutes(b.get("start_time", ""))
-    if ta is None or tb is None:
-        return True
-    return abs(ta - tb) <= 30
+    na = norm_for_compare(a.get("title", ""))
+    nb = norm_for_compare(b.get("title", ""))
+    if na and nb:
+        if na == nb or (len(na) >= 4 and len(nb) >= 4 and (na in nb or nb in na)):
+            return True
+        if SequenceMatcher(None, na, nb).ratio() >= 0.72:
+            return True
+    if a.get("category") in ("TV", "RADIO") and a.get("category") == b.get("category"):
+        if a.get("venue") and a.get("venue") == b.get("venue"):
+            ta = time_to_minutes(a.get("start_time", ""))
+            tb = time_to_minutes(b.get("start_time", ""))
+            if ta is None or tb is None or abs(ta - tb) <= 30:
+                return True
+    return False
 
 
 def merge_and_save(new_events: List[Dict[str, Any]]):
@@ -621,19 +754,12 @@ def merge_and_save(new_events: List[Dict[str, Any]]):
         print("本次未抓取到新日程，保留现有 schedules.json。")
         return
 
-    # 1. 同日期同标题去重
-    by_day_title: Dict[str, Dict[str, Any]] = {}
-    for ev in merged.values():
-        k = dedup_key(ev)
-        if k not in by_day_title or event_score(ev) > event_score(by_day_title[k]):
-            by_day_title[k] = ev
-
-    # 2. 同日期 + 同电视台/电台 + 同时间段（30分钟内或无时间）去重
+    # 跨渠道统一去重（标题高度相似 / 包含，或同日同台同档期 -> 只保留 1 条）
     deduped: List[Dict[str, Any]] = []
-    for ev in by_day_title.values():
+    for ev in merged.values():
         matched_idx = None
         for idx, kept in enumerate(deduped):
-            if is_same_broadcast(ev, kept):
+            if is_same_event(ev, kept):
                 matched_idx = idx
                 break
         if matched_idx is None:

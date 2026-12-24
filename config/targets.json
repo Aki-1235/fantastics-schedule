@@ -29,6 +29,10 @@
   ],
   "youtube_channel_id": "",
   "official_urls": [
-    "https://www.ldh.co.jp/management/fantastics/"
-  ]
+    "https://www.ldh.co.jp/management/fantastics/",
+    "https://m.tribe-m.jp/news",
+    "https://fnt.exfamily.jp/s/ldh06/page/schedule"
+  ],
+  "tribe_mobile_news_url": "https://m.tribe-m.jp/news",
+  "fc_schedule_base_url": "https://fnt.exfamily.jp/s/ldh06/page/schedule"
 }
