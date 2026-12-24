@@ -54,28 +54,32 @@ def detect_category(text: str) -> str:
     t = unicodedata.normalize("NFKC", text).upper()
     if any(k in t for k in ["DAYDAY", "Mステ", "ミュージックステーション", "CDTV", "ジョブチューン", "有吉ゼミ", "ファンタスティックPARK"]):
         return "TV"
+    # 先行试映会、制作发表会、发售纪念活动、写真展等优先判为 EVENT（避免因正文提到ドラマ/発売被误判）
+    if any(k in t for k in ["試写会", "制作発表", "発表会", "リリースイベント", "発売記念イベント", "写真展", "展覧会", "展示", "ハイタッチ", "お渡し会", "舞台挨拶", "トークショー", "点灯式", "公開収録", "公開録音"]):
+        return "EVENT"
+    # 杂志/封面/几月号优先判为 MAGAZINE（避免因正文含「発売」被判为唱片 RELEASE）
+    if any(k in t for k in ["MAGAZINE", "雑誌", "表紙", "巻頭", "月号", "写真集", "BOOKS", "GL-9", "B-PASS", "JUNON", "ANAN", "PASH"]):
+        return "MAGAZINE"
+    if any(k in t for k in ["STATIONHEAD", "リスニングパーティ", "YOUTUBE", "生配信", "ABEMA", "CL", "TVER"]):
+        return "WEB"
     if any(k in t for k in ["ドラマ", "木ドラ", "月9", "火ドラ", "水ドラ", "金ドラ", "土ドラ", "日9", "大河", "連続テレビ小説", "DRAMA"]):
         return "DRAMA"
     if any(k in t for k in ["映画", "劇場版", "ロードショー", "MOVIE", "シネマ"]):
         return "MOVIE"
     if any(k in t for k in ["LIVE", "TOUR", "公演", "CONCERT", "FES", "フェス", "ファンミ", "FANMEETING", "FANTIME", "アリーナ", "ドーム", "対バン"]):
         return "LIVE"
-    if any(k in t for k in ["リリースイベント", "発売記念イベント", "写真展", "展覧会", "展示", "イベント", "EVENT", "ハイタッチ", "お渡し会", "舞台挨拶", "トークショー", "発表会", "点灯式", "公開収録", "公開録音", "ブランド"]):
+    if any(k in t for k in ["イベント", "EVENT", "ブランド"]):
         return "EVENT"
-    if any(k in t for k in ["TV", "テレビ", "放送", "生放送", "特番", "NTV", "TBS", "フジ", "テレ朝", "NHK", "Mステ", "ミュージックステーション", "DAYDAY", "NIPPON TV", "YOMIURI TV"]):
+    if any(k in t for k in ["TV", "テレビ", "放送", "生放送", "特番", "NTV", "TBS", "フジ", "テレ朝", "NHK", "NIPPON TV", "YOMIURI TV"]):
         return "TV"
     if any(k in t for k in ["RADIO", "ラジオ", "FM", "RADIKO"]):
         return "RADIO"
     if any(k in t for k in ["屋外広告", "広告"]):
         return "SNS"
+    if any(k in t for k in ["GOODS", "グッズ", "抽選", "販売", "POPUP", "POP-UP", "トラステ"]):
+        return "GOODS"
     if any(k in t for k in ["RELEASE", "SINGLE", "ALBUM", "発売", "リリース", "配信", "MV", "PRE-SAVE", "DVD", "BLU-RAY"]):
         return "RELEASE"
-    if any(k in t for k in ["GOODS", "グッズ", "抽選", "販売", "POPUP", "POP-UP", "コラボ"]):
-        return "GOODS"
-    if any(k in t for k in ["MAGAZINE", "雑誌", "表紙", "掲載", "写真集", "BOOKS", "GL-9"]):
-        return "MAGAZINE"
-    if any(k in t for k in ["YOUTUBE", "生配信", "ABEMA", "CL", "TVER"]):
-        return "WEB"
     return "SNS"
 
 
@@ -97,8 +101,9 @@ def parse_jp_datetime(text: str, fallback_dt: datetime) -> Tuple[Optional[str], 
         r"(?<!\d)(\d{1,2})\s*[月/]\s*(\d{1,2})\s*日?(?:\s*[\(（][^\)）]+[\)）])?(?:\s*\d{1,2}:\d{2})?\s*[〜~\-−–]\s*(\d{1,2})\s*[月/]\s*(\d{1,2})\s*日?",
         text,
     )
-    # 匹配 2026年12月25日 或 12月25日 或 12/25 或 12.25(金)
+    # 匹配 2026年12月25日 或 26/12/15 (两位年份) 或 12月25日 或 12/25 或 12.25(金)
     m_ymd = re.search(r"(20\d{2})\s*[年/\-\.]\s*(\d{1,2})\s*[月/\-\.]\s*(\d{1,2})\s*日?", text)
+    m_2digit_ymd = re.search(r"(?<!\d)(2[5-9])\s*/\s*(\d{1,2})\s*/\s*(\d{1,2})(?!\d)", text)
     m_md = re.search(r"(?<!\d)(\d{1,2})\s*[月/]\s*(\d{1,2})\s*日?", text)
     m_dot_md = re.search(r"(?<!\d)(\d{1,2})\.(\d{1,2})\s*[\(（][月火水木金土日]", text)
     if m_date_range:
@@ -110,6 +115,10 @@ def parse_jp_datetime(text: str, fallback_dt: datetime) -> Tuple[Optional[str], 
             end_date_str = f"{y2:04d}-{m2:02d}-{d2:02d}"
     elif m_ymd:
         y, m, d = int(m_ymd.group(1)), int(m_ymd.group(2)), int(m_ymd.group(3))
+        if 1 <= m <= 12 and 1 <= d <= 31:
+            date_str = f"{y:04d}-{m:02d}-{d:02d}"
+    elif m_2digit_ymd:
+        y, m, d = 2000 + int(m_2digit_ymd.group(1)), int(m_2digit_ymd.group(2)), int(m_2digit_ymd.group(3))
         if 1 <= m <= 12 and 1 <= d <= 31:
             date_str = f"{y:04d}-{m:02d}-{d:02d}"
     elif m_md:
@@ -184,6 +193,7 @@ VENUE_PATTERNS = [
     ("FM大阪", ["FM大阪", "FANTASTIC RADIO"]),
     ("YouTube", ["YouTube"]),
     ("ABEMA", ["ABEMA"]),
+    ("Stationhead", ["Stationhead"]),
     ("CL", ["CL"]),
     ("TVer", ["TVer"]),
     ("日本武道館", ["日本武道館"]),
@@ -276,10 +286,10 @@ def extract_clean_title(text: str, members: List[str]) -> str:
     for idx, ln in enumerate(content_lines):
         if re.search(r"[『「][^』」]{2,45}[』」]", ln):
             title = re.sub(r"#\S+\s*", "", ln).strip()
-            # 如果下一行是 "スペシャルリリースイベント" 这类续行，拼在一起
-            if idx + 1 < len(content_lines) and any(k in content_lines[idx + 1] for k in ["イベント", "ライブ", "ツアー", "公演"]):
-                next_ln = re.sub(r"#\S+\s*", "", content_lines[idx + 1]).strip()
-                if next_ln and len(title) + len(next_ln) <= 55:
+            # 如果下一行是 "スペシャルリリースイベント" / "先行試写会&制作発表" 这类续行，拼在一起
+            if idx + 1 < len(content_lines) and any(k in content_lines[idx + 1] for k in ["イベント", "ライブ", "ツアー", "公演", "試写会", "制作発表", "発表会"]):
+                next_ln = re.sub(r"(?:#\S+\s*|開催決定!?)", "", content_lines[idx + 1]).strip()
+                if next_ln and len(title) + len(next_ln) <= 65:
                     title = f"{title} {next_ln}"
             if len(title) >= 4:
                 return title
@@ -312,7 +322,7 @@ def format_unified_title(title: str, venue: str, raw_text: str = "") -> str:
     if venue:
         v_short = venue.split("/")[0].strip()
         if v_short and v_short.lower() not in t.lower():
-            if "『" in t or "「" in t:
+            if "『" in t or "「" in t or t.startswith("【"):
                 t = f"{v_short}{t}"
             else:
                 t = f"{v_short}『{t}』"
@@ -492,6 +502,35 @@ def extract_x_tweets_from_page(page, source_handle: str, members: List[str], lim
             continue
 
         default_url = f"https://x.com/{source_handle.lstrip('@')}" if source_handle.startswith("@") else page.url
+
+        # 支持一条「出演情報」推文内包含多条时间段日程（如 📺9:00~ DayDay / 📺23:59~ ダウト / 📱23:00~ Stationhead）
+        time_blocks = re.split(r"(?=(?:📺|📱|📻)\s*\d{1,2}:\d{2})", text_norm)
+        if len(time_blocks) >= 2 and "出演情報" in time_blocks[0]:
+            header_date, _, _, _ = parse_jp_datetime(time_blocks[0], fallback_dt or now_jst)
+            base_date = header_date or date_str
+            for blk in time_blocks[1:]:
+                _, _, b_start, b_end = parse_jp_datetime(blk, fallback_dt or now_jst)
+                b_venue = detect_venue(blk)
+                b_title = format_unified_title(extract_clean_title(blk, members), b_venue, blk)
+                events.append({
+                    "id": make_event_id("x", base_date, f"{b_start}|{b_title}"),
+                    "title": b_title,
+                    "date": base_date,
+                    "end_date": "",
+                    "start_time": b_start,
+                    "end_time": b_end,
+                    "timezone": "JST",
+                    "category": detect_category(blk),
+                    "source": "x",
+                    "source_handle": source_handle,
+                    "venue": b_venue,
+                    "members": detect_members(blk, members),
+                    "details": "",
+                    "description": clean_x_noise(blk, keep_newlines=True)[:300],
+                    "url": tweet_url or default_url,
+                })
+            continue
+
         raw_title = extract_clean_title(text_norm, members)
         ev_venue = detect_venue(text_norm)
         clean_title = format_unified_title(raw_title, ev_venue, text_norm)
@@ -1045,10 +1084,12 @@ def fetch_x_and_ig_with_playwright(cfg: Dict[str, Any], visible: bool = False) -
             try:
                 page.goto(url, wait_until="domcontentloaded", timeout=25000)
                 time.sleep(3)
-                page.mouse.wheel(0, 1000)
-                time.sleep(1.5)
+                scroll_times = 3 if handle == "fantastics_fext" else 2
+                for _ in range(scroll_times):
+                    page.mouse.wheel(0, 1200)
+                    time.sleep(1.2)
                 collected.extend(extract_x_tweets_from_page(
-                    page, f"@{handle}", members, limit=12,
+                    page, f"@{handle}", members, limit=24 if handle == "fantastics_fext" else 15,
                     require_fantastics=bool(acc.get("filter_fantastics", False))
                 ))
             except Exception as e:

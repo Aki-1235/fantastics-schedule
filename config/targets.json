@@ -9,7 +9,9 @@
     { "handle": "sekai_official_", "name": "少年セカイ(EXILE/FANTASTICS/List::X)" },
     { "handle": "taiki__official", "name": "佐藤大樹 EXILE/FANTASTICS" },
     { "handle": "ntv_DayDay", "name": "DayDay.公式", "filter_fantastics": true },
-    { "handle": "fanta_radio_851", "name": "FM大阪 FANTASTIC RADIO" }
+    { "handle": "fanta_radio_851", "name": "FM大阪 FANTASTIC RADIO" },
+    { "handle": "ETS__OFFICIAL", "name": "EXILE TRIBE STATION", "filter_fantastics": true },
+    { "handle": "CL_OFFICIAL_ACC", "name": "CL【公式】", "filter_fantastics": true }
   ],
   "instagram_accounts": [
     "fantastics_fext"
