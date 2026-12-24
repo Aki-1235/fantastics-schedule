@@ -52,6 +52,8 @@ def detect_members(text: str, members: List[str]) -> List[str]:
 
 def detect_category(text: str) -> str:
     t = unicodedata.normalize("NFKC", text).upper()
+    if any(k in t for k in ["DAYDAY", "Mステ", "ミュージックステーション", "CDTV", "ジョブチューン", "有吉ゼミ", "ファンタスティックPARK"]):
+        return "TV"
     if any(k in t for k in ["ドラマ", "木ドラ", "月9", "火ドラ", "水ドラ", "金ドラ", "土ドラ", "日9", "大河", "連続テレビ小説", "DRAMA"]):
         return "DRAMA"
     if any(k in t for k in ["映画", "劇場版", "ロードショー", "MOVIE", "シネマ"]):
@@ -545,7 +547,7 @@ def parse_media_summary_page(body_text: str, detail_url: str, members: List[str]
             section_cat = "TV"
         elif "【ラジオ】" in blk_clean:
             section_cat = "RADIO"
-        elif "【雑誌】" in blk_clean or "【書籍】" in blk_clean:
+        elif "【雑誌】" in blk_clean or "【雑誌連載】" in blk_clean or "【書籍】" in blk_clean:
             section_cat = "MAGAZINE"
         elif "【WEB】" in blk_clean or "【配信】" in blk_clean:
             section_cat = "WEB"
@@ -589,6 +591,44 @@ def parse_media_summary_page(body_text: str, detail_url: str, members: List[str]
                             "url": detail_url,
                         })
                     cur += timedelta(days=1)
+                continue
+
+            # 支持「毎月4日発売」「隔月12日発売」等杂志连载自动展开至 2027 年
+            m_monthly = re.search(r"(毎月|隔月)\s*(\d{1,2})\s*日", sb)
+            if m_monthly and not re.search(r"\d{1,2}/\d{1,2}", sb):
+                step_months = 2 if m_monthly.group(1) == "隔月" else 1
+                day_num = int(m_monthly.group(2))
+                title = extract_clean_title(sb, members)
+                cat = section_cat or "MAGAZINE"
+                y, m = fallback_dt.year, fallback_dt.month
+                while y < 2028:
+                    try:
+                        d_obj = datetime(y, m, day_num).date()
+                        if d_obj >= fallback_dt.date():
+                            d_str = d_obj.strftime("%Y-%m-%d")
+                            events.append({
+                                "id": make_event_id("official", d_str, title),
+                                "title": title,
+                                "date": d_str,
+                                "end_date": "",
+                                "start_time": "",
+                                "end_time": "",
+                                "timezone": "JST",
+                                "category": cat,
+                                "source": "official",
+                                "source_handle": "EXILE TRIBE mobile",
+                                "venue": detect_venue(sb),
+                                "members": detect_members(sb, members),
+                                "details": f"{m_monthly.group(1)}{day_num}日発売（自动展开至 2027 年）",
+                                "description": clean_x_noise(sb, keep_newlines=True)[:400],
+                                "url": detail_url,
+                            })
+                    except ValueError:
+                        pass
+                    m += step_months
+                    while m > 12:
+                        m -= 12
+                        y += 1
                 continue
 
             if not re.search(r"\d{1,2}/\d{1,2}", sb):
