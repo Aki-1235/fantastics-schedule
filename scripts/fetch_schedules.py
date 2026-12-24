@@ -298,6 +298,34 @@ def extract_clean_title(text: str, members: List[str]) -> str:
     return no_tags or cleaned[:45]
 
 
+def format_unified_title(title: str, venue: str, raw_text: str = "") -> str:
+    """统一标题格式为：电视台/电台/主办方/出版社『活动名』 #期号（如有）"""
+    t = title.strip()
+    if not t:
+        return t
+
+    # 如果标题仅被 「...」 包裹且没有 『...』，统一外层为 『...』
+    if t.startswith("「") and t.endswith("」") and "『" not in t:
+        t = f"『{t[1:-1].strip()}』"
+
+    # 若未包含主办方/电视台/电台前缀且已识别出 venue，则自动补在最前面
+    if venue:
+        v_short = venue.split("/")[0].strip()
+        if v_short and v_short.lower() not in t.lower():
+            if "『" in t or "「" in t:
+                t = f"{v_short}{t}"
+            else:
+                t = f"{v_short}『{t}』"
+
+    # 若原文有期号（如 #422、vol.12、第3回），补充在末尾
+    norm_raw = unicodedata.normalize("NFKC", raw_text or "")
+    m_ep_num = re.search(r"(?<![A-Za-z0-9])(#\d{1,4})\b", norm_raw)
+    if m_ep_num and m_ep_num.group(1) not in t:
+        t = f"{t} {m_ep_num.group(1)}"
+
+    return t
+
+
 def summarize_title(text: str, prefix: str = "") -> str:
     clean = clean_x_noise(text)
     if len(clean) > 68:
@@ -464,7 +492,9 @@ def extract_x_tweets_from_page(page, source_handle: str, members: List[str], lim
             continue
 
         default_url = f"https://x.com/{source_handle.lstrip('@')}" if source_handle.startswith("@") else page.url
-        clean_title = extract_clean_title(text_norm, members)
+        raw_title = extract_clean_title(text_norm, members)
+        ev_venue = detect_venue(text_norm)
+        clean_title = format_unified_title(raw_title, ev_venue, text_norm)
         events.append({
             "id": make_event_id("x", date_str, text_norm),
             "title": clean_title,
@@ -476,7 +506,7 @@ def extract_x_tweets_from_page(page, source_handle: str, members: List[str], lim
             "category": detect_category(text_norm),
             "source": "x",
             "source_handle": source_handle,
-            "venue": detect_venue(text_norm),
+            "venue": ev_venue,
             "members": detect_members(text_norm, members),
             "details": extract_key_details(text_norm, clean_title),
             "description": clean_x_noise(text_norm, keep_newlines=True)[:500],
@@ -636,7 +666,8 @@ def parse_media_summary_page(body_text: str, detail_url: str, members: List[str]
             date_str, end_date_str, start_time, end_time = parse_jp_datetime(sb, fallback_dt)
             if not date_str:
                 continue
-            title = extract_clean_title(sb, members)
+            ev_venue = detect_venue(sb)
+            title = format_unified_title(extract_clean_title(sb, members), ev_venue, sb)
             cat = section_cat or detect_category(sb)
             events.append({
                 "id": make_event_id("official", date_str, title),
@@ -649,7 +680,7 @@ def parse_media_summary_page(body_text: str, detail_url: str, members: List[str]
                 "category": cat,
                 "source": "official",
                 "source_handle": "EXILE TRIBE mobile",
-                "venue": detect_venue(sb),
+                "venue": ev_venue,
                 "members": detect_members(sb, members),
                 "details": extract_key_details(sb, title),
                 "description": clean_x_noise(sb, keep_newlines=True)[:400],
@@ -864,9 +895,11 @@ def fetch_fc_schedule(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
             continue
 
         if not current_ev["title"]:
-            current_ev["title"] = ln
-            current_ev["id"] = make_event_id("fc", current_date, ln)
-            current_ev["venue"] = detect_venue(ln)
+            ev_venue = detect_venue(ln)
+            formatted = format_unified_title(ln, ev_venue, ln)
+            current_ev["title"] = formatted
+            current_ev["id"] = make_event_id("fc", current_date, formatted)
+            current_ev["venue"] = ev_venue
             current_ev["members"] = detect_members(ln, members)
             current_ev["description"] = ln
 
