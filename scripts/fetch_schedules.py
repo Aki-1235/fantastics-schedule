@@ -957,10 +957,29 @@ def fetch_bangumi_special(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
             items = page.locator("li, tr, article, .program_list > div, .list > div")
             count = min(items.count(), 80)
             for i in range(count):
-                raw = unicodedata.normalize("NFKC", items.nth(i).inner_text() or "").strip()
-                if not raw or "FANTASTICS スペシャル" not in raw or "メッセージ" not in raw:
+                el = items.nth(i)
+                raw = unicodedata.normalize("NFKC", el.inner_text() or "").strip()
+                if not raw or "FANTASTICS スペシャル" not in raw:
                     continue
-                date_str, end_date_str, start_time, end_time = parse_jp_datetime(raw, now_jst)
+                detail_text = raw
+                detail_url = url
+                # 若列表页未直接写出「メッセージ」，尝试点进该节目详情页检查
+                if "メッセージ" not in detail_text:
+                    try:
+                        a_loc = el.locator("a[href*='/tv_events/'], a[href*='/program/'], a").first
+                        href = a_loc.get_attribute("href", timeout=1000) if a_loc else ""
+                        if href:
+                            detail_url = urllib.parse.urljoin("https://bangumi.org", href)
+                            dpage = page.context.new_page()
+                            dpage.goto(detail_url, wait_until="domcontentloaded", timeout=15000)
+                            time.sleep(1)
+                            detail_text = unicodedata.normalize("NFKC", dpage.locator("body").inner_text(timeout=3000))
+                            dpage.close()
+                    except Exception:
+                        pass
+                if "メッセージ" not in detail_text:
+                    continue
+                date_str, end_date_str, start_time, end_time = parse_jp_datetime(raw + "\n" + detail_text, now_jst)
                 if not date_str:
                     continue
 
@@ -985,12 +1004,15 @@ def fetch_bangumi_special(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
                     "source": "official",
                     "source_handle": "bangumi.org",
                     "venue": ev_venue,
-                    "members": detect_members(raw, members),
+                    "members": detect_members(detail_text, members),
                     "details": f"[{region}] {clean_x_noise(raw)[:100]}",
-                    "description": clean_x_noise(raw, keep_newlines=True)[:400],
-                    "url": url,
+                    "description": clean_x_noise(detail_text, keep_newlines=True)[:400],
+                    "url": detail_url,
                 }
         print(f"  -> 共提取出 {len(by_slot)} 条符合条件(FANTASTICS スペシャル + メッセージ)的节目")
+        if len(by_slot) == 0:
+            sample = [unicodedata.normalize("NFKC", items.nth(j).inner_text() or "").strip()[:60] for j in range(min(items.count(), 5))]
+            print(f"  [番组表调试] 页面列表样本: {sample}")
     except Exception as e:
         print(f"[Music Japan / 番组表] 读取失败: {e}")
     return list(by_slot.values())
