@@ -910,53 +910,90 @@ def fetch_fc_schedule(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
     return events
 
 
+BANGUMI_REGIONS = [
+    "東京", "札幌", "福島", "長野", "新潟", "愛知", "静岡", "大阪", "広島", "山口", "福岡"
+]
+
+
 def fetch_bangumi_special(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
-    """仅抓取 bangumi.org 上节目名为 'FANTASTICS スペシャル' 且内容含 'メッセージ' 的节目。"""
+    """
+    从 bangumi.org 抓取 11 个指定地区中节目名为 'FANTASTICS スペシャル' 且内容含 'メッセージ' 的节目。
+    同一日期/时间重复时以「東京」为准。
+    """
     url = cfg.get("bangumi_url", "")
     if not url:
         return []
     members = cfg["members"]
     now_jst = datetime.now(JST)
-    events: List[Dict[str, Any]] = []
-    print(f"[Music Japan / 番组表] 正在读取 {url} ...")
+    by_slot: Dict[str, Dict[str, Any]] = {}
+    print(f"[Music Japan / 番组表] 正在按地区读取 {url} ...")
+
     try:
         page.goto(url, wait_until="domcontentloaded", timeout=25000)
         time.sleep(2)
-        items = page.locator("li, tr, article, .program_list > div, .list > div")
-        count = min(items.count(), 80)
-        seen = set()
-        for i in range(count):
-            raw = unicodedata.normalize("NFKC", items.nth(i).inner_text() or "").strip()
-            if not raw or raw in seen:
-                continue
-            if "FANTASTICS スペシャル" not in raw or "メッセージ" not in raw:
-                continue
-            seen.add(raw)
-            date_str, end_date_str, start_time, end_time = parse_jp_datetime(raw, now_jst)
-            if not date_str:
-                continue
-            title = "FANTASTICS スペシャル"
-            events.append({
-                "id": make_event_id("bangumi", date_str, f"{title}|{start_time}"),
-                "title": title,
-                "date": date_str,
-                "end_date": end_date_str,
-                "start_time": start_time,
-                "end_time": end_time,
-                "timezone": "JST",
-                "category": "TV",
-                "source": "official",
-                "source_handle": "bangumi.org",
-                "venue": detect_venue(raw),
-                "members": detect_members(raw, members),
-                "details": clean_x_noise(raw)[:120],
-                "description": clean_x_noise(raw, keep_newlines=True)[:400],
-                "url": url,
-            })
-        print(f"  -> 提取出 {len(events)} 条符合条件(FANTASTICS スペシャル + メッセージ)的节目")
+
+        for region in BANGUMI_REGIONS:
+            try:
+                # 尝试通过页面上的地区下拉框或地区按钮切换地区
+                switched = False
+                sel = page.locator("select").filter(has_text="東京")
+                if sel.count() > 0:
+                    opt = sel.first.locator(f"option:has-text('{region}')")
+                    if opt.count() > 0:
+                        val = opt.first.get_attribute("value")
+                        if val is not None:
+                            sel.first.select_option(val)
+                            switched = True
+                if not switched:
+                    reg_btn = page.locator(f"a:has-text('{region}'), button:has-text('{region}')")
+                    if reg_btn.count() > 0:
+                        reg_btn.first.click(timeout=2000)
+                        switched = True
+                if switched:
+                    time.sleep(1.5)
+            except Exception:
+                pass
+
+            items = page.locator("li, tr, article, .program_list > div, .list > div")
+            count = min(items.count(), 80)
+            for i in range(count):
+                raw = unicodedata.normalize("NFKC", items.nth(i).inner_text() or "").strip()
+                if not raw or "FANTASTICS スペシャル" not in raw or "メッセージ" not in raw:
+                    continue
+                date_str, end_date_str, start_time, end_time = parse_jp_datetime(raw, now_jst)
+                if not date_str:
+                    continue
+
+                slot_key = f"{date_str}|{start_time}"
+                # 因为列表里「東京」排在第一位，已有同档期则跳过（重复的以东京为准）
+                if slot_key in by_slot:
+                    continue
+
+                ev_venue = detect_venue(raw) or region
+                if region not in ev_venue:
+                    ev_venue = f"{ev_venue} ({region})" if ev_venue else region
+                title = format_unified_title("FANTASTICS スペシャル", detect_venue(raw), raw)
+                by_slot[slot_key] = {
+                    "id": make_event_id("bangumi", date_str, f"{title}|{start_time}"),
+                    "title": title,
+                    "date": date_str,
+                    "end_date": end_date_str,
+                    "start_time": start_time,
+                    "end_time": end_time,
+                    "timezone": "JST",
+                    "category": "TV",
+                    "source": "official",
+                    "source_handle": "bangumi.org",
+                    "venue": ev_venue,
+                    "members": detect_members(raw, members),
+                    "details": f"[{region}] {clean_x_noise(raw)[:100]}",
+                    "description": clean_x_noise(raw, keep_newlines=True)[:400],
+                    "url": url,
+                }
+        print(f"  -> 共提取出 {len(by_slot)} 条符合条件(FANTASTICS スペシャル + メッセージ)的节目")
     except Exception as e:
         print(f"[Music Japan / 番组表] 读取失败: {e}")
-    return events
+    return list(by_slot.values())
 
 
 def fetch_x_and_ig_with_playwright(cfg: Dict[str, Any], visible: bool = False) -> List[Dict[str, Any]]:
