@@ -703,18 +703,27 @@ def fetch_fc_schedule(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
         try:
             page.goto(url, wait_until="domcontentloaded", timeout=20000)
             time.sleep(2)
-            # 只在主内容区查找，避开 header / nav / footer
-            items = page.locator("main li, main article, .schedule-list li, .p-schedule__item")
-            if items.count() == 0:
-                items = page.locator("main a, main div[class*='schedule'] li")
-            count = min(items.count(), 40)
+            # 读取日程列表项（不强依赖 <main> 标签，靠跨天去重过滤静态导航/侧边栏）
+            items = page.locator("li, .schedule-item, .list-item, article, [class*='schedule'] > div")
+            count = min(items.count(), 80)
             for i in range(count):
                 raw = unicodedata.normalize("NFKC", items.nth(i).inner_text() or "").strip()
                 if not raw or len(raw) < 6 or len(raw) > 350 or raw in seen_day_texts:
                     continue
-                if any(nav in raw for nav in ["EXILE TRIBE MAGAZINE", "FC会員限定", "ログイン", "新規会員登録", "PRIVACY", "利用規約"]):
+                if any(nav in raw for nav in [
+                    "EXILE TRIBE MAGAZINE", "FC会員限定", "ログイン", "新規会員登録",
+                    "PRIVACY", "利用規約", "TOP", "NEWS", "PROFILE", "DISCOGRAPHY",
+                    "GOODS", "TICKET", "FAN CLUB", "Copyright", "©"
+                ]):
                     continue
-                if not any(k in raw.upper() for k in ["TV", "RADIO", "LIVE", "EVENT", "MAGAZINE", "RELEASE", "WEB", "出演", "放送", "配信", "発売"]) and not any(m in raw for m in members):
+                # 至少包含一个分类/时间/成员或括号标题，排除纯菜单项
+                has_signal = (
+                    re.search(r"\d{1,2}:\d{2}", raw)
+                    or re.search(r"[『「].+[』」]", raw)
+                    or any(k in raw.upper() for k in ["TV", "RADIO", "LIVE", "EVENT", "MAGAZINE", "RELEASE", "WEB", "出演", "放送", "配信", "発売", "更新"])
+                    or any(m in raw for m in members)
+                )
+                if not has_signal:
                     continue
                 seen_day_texts.add(raw)
                 day_items.append((raw, url))
