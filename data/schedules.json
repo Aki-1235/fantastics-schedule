@@ -1,6 +1,6 @@
 {
   "group": "FANTASTICS from EXILE TRIBE",
-  "last_updated": "2026-12-24T16:33:41+09:00",
+  "last_updated": "2026-12-24T17:02:31+09:00",
   "is_demo_data": false,
   "excluded_ids": [],
   "events": [
@@ -1324,24 +1324,42 @@
       "url": "https://x.com/fanta_radio_851/status/2132747499043692743"
     },
     {
-      "id": "89edb8fdf126",
-      "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
+      "id": "8d9c7c9ef166",
+      "title": "日本テレビ「DayDay.」",
       "date": "2026-12-24",
-      "end_date": "",
-      "start_time": "",
+      "end_date": "2027-03-24",
+      "start_time": "09:00",
       "end_time": "",
       "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
+      "category": "DRAMA",
+      "source": "x",
+      "source_handle": "X Tag检索",
       "venue": "日本テレビ",
       "members": [
-        "佐藤大樹",
-        "木村慧人"
+        "佐藤大樹"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週木曜日23:59~24:54\n読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "12/24(木) 出演情報 / 📺9:00~ #佐藤大樹 ゲスト出演 / 📺23:59~ #佐藤大樹 出演",
+      "description": "12/24(木) 出演情報\n[TV]\n📺9:00~ #佐藤大樹 ゲスト出演\n日本テレビ「DayDay.」\n@ntv_DayDay #DayDay\n📺23:59~ #佐藤大樹 出演\n読売テレビ「ダウト〜15年目の復讐〜」\n@doubt_ytv #木ドラダウト\n[配信]\n📱23:00~\nStationhead「Echoesリスニングパーティ」\n#Echoes\n#FANTASTICS",
+      "url": "https://x.com/fantastics_fext/status/2135742305583968675"
+    },
+    {
+      "id": "2d42f5d9c0c5",
+      "title": "ダウト",
+      "date": "2026-12-24",
+      "end_date": "2027-03-24",
+      "start_time": "09:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "DRAMA",
+      "source": "x",
+      "source_handle": "X Tag检索",
+      "venue": "日本テレビ",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "TVerで最新話見逃し配信中📡",
+      "description": "✦ #ダウト 番組情報 ✦\n明日はいよいよ最終回🦇💥\n📺明日12/24(木)朝9:00~\n「#DayDay.」に\n#佐藤大樹 さんがスタジオに生出演します💫\n最終回直前❕\n雪路・佐藤さんの応援よろしくお願いします💨\nTVerで最新話見逃し配信中📡\n🔗tver.jp/episodes/epyij...\n#木ドラダウト\n最終話",
+      "url": "https://x.com/doubt_ytv/status/2135696915555660126"
     },
     {
       "id": "853a1f398fea",
@@ -1381,6 +1399,25 @@
       "details": "出演:佐藤大樹、木村慧人",
       "description": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
       "url": "https://www.ytv.co.jp/doubt/"
+    },
+    {
+      "id": "5d375a433fa7",
+      "title": "『ダウト -15年目の復讐-』最終話は",
+      "date": "2026-12-24",
+      "end_date": "2027-03-24",
+      "start_time": "23:59",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "DRAMA",
+      "source": "x",
+      "source_handle": "X Tag检索",
+      "venue": "日本テレビ",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "ゲスト🌟 / 本日よる11時59分より放送です🦇",
+      "description": "\\12月24日(木)の #DayDay./\nゲスト🌟\n̅ ̅ ̅ ̅ ̅ ̅\n🕺#佐藤大樹 さん(#FANTASTICS)\n@fantastics_fext @taiki__official\n『ダウト -15年目の復讐-』最終話は\n本日よる11時59分より放送です🦇\n#木ドラダウト@doubt_ytv",
+      "url": "https://x.com/ntv_DayDay/status/2135918070166434075"
     },
     {
       "id": "1d94a03d1831",
