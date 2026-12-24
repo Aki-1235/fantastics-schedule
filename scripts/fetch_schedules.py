@@ -954,12 +954,12 @@ def fetch_bangumi_special(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
             except Exception:
                 pass
 
-            items = page.locator("a:has-text('FANTASTICS スペシャル'), li:has-text('FANTASTICS スペシャル'), tr:has-text('FANTASTICS スペシャル')")
+            items = page.locator("a:has-text('スペシャル'), li:has-text('スペシャル'), tr:has-text('スペシャル')")
             count = min(items.count(), 40)
             for i in range(count):
                 el = items.nth(i)
                 raw = unicodedata.normalize("NFKC", el.inner_text() or "").strip()
-                if not raw or "FANTASTICS スペシャル" not in raw or len(raw) > 500:
+                if not raw or not re.search(r"FANTASTICS\s*スペシャル", raw) or len(raw) > 500:
                     continue
                 detail_text = raw
                 detail_url = url
