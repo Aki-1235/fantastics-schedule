@@ -692,9 +692,10 @@ def fetch_fc_schedule(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
     print(f"[FC 日程] 正在读取 {base_url} ...")
 
     events: List[Dict[str, Any]] = []
+    target_url = f"{base_url}?ima=0000&date={now_jst.strftime('%Y-%m-%d')}"
     try:
-        page.goto(base_url, wait_until="networkidle", timeout=25000)
-        time.sleep(2)
+        page.goto(target_url, wait_until="networkidle", timeout=25000)
+        time.sleep(3)
         body_text = unicodedata.normalize("NFKC", page.locator("body").inner_text(timeout=5000))
     except Exception as e:
         print(f"[FC 日程] 读取失败: {e}")
@@ -771,7 +772,7 @@ def fetch_fc_schedule(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
 
     print(f"  -> 从 FC 日程页提取出 {len(events)} 条日程")
     if len(events) == 0:
-        print(f"  [FC 调试] 前20行文本: {lines[:20]}")
+        print(f"  [FC 调试] 第20-60行文本: {lines[20:60]}")
     return events
 
 
