@@ -707,8 +707,8 @@ def fetch_fc_schedule(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
     current_time = ("", "")
 
     for i, ln in enumerate(lines):
-        # 1. 识别日期头，例如: "12.24 THU" 或 "12.22 TUE"
-        m_date_hdr = re.match(r"^(\d{1,2})\.(\d{1,2})\s+(?:MON|TUE|WED|THU|FRI|SAT|SUN)\b", ln, re.IGNORECASE)
+        # 1. 识别日期头，例如: "12.24 THU" 或单独一行的 "12.24"
+        m_date_hdr = re.match(r"^(\d{1,2})\.(\d{1,2})(?:\s+(?:MON|TUE|WED|THU|FRI|SAT|SUN))?$", ln, re.IGNORECASE)
         if m_date_hdr:
             m_num, d_num = int(m_date_hdr.group(1)), int(m_date_hdr.group(2))
             if 1 <= m_num <= 12 and 1 <= d_num <= 31:
@@ -716,6 +716,8 @@ def fetch_fc_schedule(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
                 current_date = f"{y:04d}-{m_num:02d}-{d_num:02d}"
                 current_cat = ""
                 current_time = ("", "")
+            continue
+        if ln.upper() in {"MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"}:
             continue
 
         if not current_date:
@@ -768,6 +770,8 @@ def fetch_fc_schedule(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
         current_time = ("", "")
 
     print(f"  -> 从 FC 日程页提取出 {len(events)} 条日程")
+    if len(events) == 0:
+        print(f"  [FC 调试] 前20行文本: {lines[:20]}")
     return events
 
 
