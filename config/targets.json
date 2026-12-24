@@ -34,5 +34,8 @@
     "https://fnt.exfamily.jp/s/ldh06/page/schedule"
   ],
   "tribe_mobile_news_url": "https://m.tribe-m.jp/news",
+  "official_news_detail_urls": [
+    "https://m.tribe-m.jp/news/detail?news_id=55775"
+  ],
   "fc_schedule_base_url": "https://fnt.exfamily.jp/s/ldh06/page/schedule"
 }

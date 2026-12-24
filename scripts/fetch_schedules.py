@@ -474,6 +474,58 @@ def extract_x_tweets_from_page(page, source_handle: str, members: List[str], lim
     return events
 
 
+def parse_media_summary_page(body_text: str, detail_url: str, members: List[str], fallback_dt: datetime) -> List[Dict[str, Any]]:
+    """解析类似『2026年12月メディア出演・掲載情報』这种整月汇总新闻页，拆分成独立日程。"""
+    events: List[Dict[str, Any]] = []
+    section_cat = ""
+    # 按空行拆分成块
+    blocks = re.split(r"\n\s*\n", body_text)
+    for blk in blocks:
+        blk_clean = blk.strip()
+        if not blk_clean:
+            continue
+        if "【テレビ】" in blk_clean:
+            section_cat = "TV"
+        elif "【ラジオ】" in blk_clean:
+            section_cat = "RADIO"
+        elif "【雑誌】" in blk_clean or "【書籍】" in blk_clean:
+            section_cat = "MAGAZINE"
+        elif "【WEB】" in blk_clean or "【配信】" in blk_clean:
+            section_cat = "WEB"
+        elif "【ライブ】" in blk_clean or "【イベント】" in blk_clean:
+            section_cat = "EVENT"
+
+        # 在块内按日期行再切分（防止多条挤在同一个空行块里）
+        sub_blocks = re.split(r"(?=(?:^|\n)\d{1,2}/\d{1,2}\s*[\(（][月火水木金土日])", blk_clean)
+        for sb in sub_blocks:
+            sb = sb.strip()
+            if not sb or not re.search(r"\d{1,2}/\d{1,2}", sb):
+                continue
+            date_str, end_date_str, start_time, end_time = parse_jp_datetime(sb, fallback_dt)
+            if not date_str:
+                continue
+            title = extract_clean_title(sb, members)
+            cat = section_cat or detect_category(sb)
+            events.append({
+                "id": make_event_id("official", date_str, title),
+                "title": title,
+                "date": date_str,
+                "end_date": end_date_str,
+                "start_time": start_time,
+                "end_time": end_time,
+                "timezone": "JST",
+                "category": cat,
+                "source": "official",
+                "source_handle": "EXILE TRIBE mobile",
+                "venue": detect_venue(sb),
+                "members": detect_members(sb, members),
+                "details": extract_key_details(sb, title),
+                "description": clean_x_noise(sb, keep_newlines=True)[:400],
+                "url": detail_url,
+            })
+    return events
+
+
 def fetch_tribe_mobile_news(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
     news_url = cfg.get("tribe_mobile_news_url", "")
     if not news_url:
@@ -483,13 +535,13 @@ def fetch_tribe_mobile_news(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
     now_jst = datetime.now(JST)
     print(f"[官网新闻] 正在读取 {news_url} ...")
     try:
-        page.goto(news_url, wait_until="domcontentloaded", timeout=25000)
-        time.sleep(3)
-        links = page.locator("a[href*='/news/detail']")
+        page.goto(news_url, wait_until="networkidle", timeout=25000)
+        time.sleep(2)
+        links = page.locator("a[href*='news_id'], a[href*='/news/detail'], a[href*='detail']")
         total = links.count()
         candidate_urls: List[str] = []
         seen_hrefs = set()
-        for i in range(min(total, 40)):
+        for i in range(min(total, 60)):
             el = links.nth(i)
             href = el.get_attribute("href") or ""
             txt = unicodedata.normalize("NFKC", el.inner_text() or "")
@@ -497,18 +549,27 @@ def fetch_tribe_mobile_news(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
                 continue
             if "FANTASTICS" in txt.upper() or any(m in txt for m in members):
                 seen_hrefs.add(href)
-                full_url = href if href.startswith("http") else f"https://m.tribe-m.jp{href}"
+                full_url = urllib.parse.urljoin("https://m.tribe-m.jp/news/", href)
                 candidate_urls.append(full_url)
-            if len(candidate_urls) >= 8:
+            if len(candidate_urls) >= 10:
                 break
+
+        # 兜底确保每月媒体汇总页（或配置中的特定新闻）也会被读取
+        for extra_url in cfg.get("official_news_detail_urls", []):
+            if extra_url not in candidate_urls:
+                candidate_urls.append(extra_url)
 
         for detail_url in candidate_urls:
             try:
                 page.goto(detail_url, wait_until="domcontentloaded", timeout=20000)
-                time.sleep(1.5)
+                time.sleep(2)
                 body_text = unicodedata.normalize("NFKC", page.locator("main, article, .news-detail, body").first.inner_text(timeout=3000))
                 if "FANTASTICS" not in body_text.upper() and not any(m in body_text for m in members):
                     continue
+                if "メディア出演" in body_text or "【テレビ】" in body_text or "【ラジオ】" in body_text:
+                    events.extend(parse_media_summary_page(body_text, detail_url, members, now_jst))
+                    continue
+
                 date_str, end_date_str, start_time, end_time = parse_jp_datetime(body_text, now_jst)
                 if not date_str:
                     continue
@@ -543,52 +604,69 @@ def fetch_fc_schedule(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
     if not base_url:
         return []
     members = cfg["members"]
-    events: List[Dict[str, Any]] = []
+    raw_by_day: Dict[str, List[Tuple[str, str]]] = {}
+    text_day_freq: Dict[str, int] = {}
     now_jst = datetime.now(JST)
     print(f"[FC 日程] 正在读取 {base_url} ...")
 
-    # 读取今天起未来 7 天的 FC 日程页
+    # 读取今天起未来 7 天的 FC 日程页（排除 header/nav/footer 导航栏）
     for offset in range(7):
         target_dt = now_jst + timedelta(days=offset)
         date_str = target_dt.strftime("%Y-%m-%d")
         url = f"{base_url}?ima=0000&date={date_str}"
+        day_items: List[Tuple[str, str]] = []
+        seen_day_texts = set()
         try:
             page.goto(url, wait_until="domcontentloaded", timeout=20000)
             time.sleep(2)
-            # 尝试读取日程列表项
-            items = page.locator("li, .schedule-item, .list-item, article, a[href*='schedule']")
-            count = min(items.count(), 30)
-            day_hits = 0
+            # 只在主内容区查找，避开 header / nav / footer
+            items = page.locator("main li, main article, .schedule-list li, .p-schedule__item")
+            if items.count() == 0:
+                items = page.locator("main a, main div[class*='schedule'] li")
+            count = min(items.count(), 40)
             for i in range(count):
                 raw = unicodedata.normalize("NFKC", items.nth(i).inner_text() or "").strip()
-                if not raw or len(raw) < 6 or len(raw) > 400:
+                if not raw or len(raw) < 6 or len(raw) > 350 or raw in seen_day_texts:
                     continue
-                if not any(k in raw.upper() for k in ["TV", "RADIO", "LIVE", "EVENT", "MAGAZINE", "RELEASE", "WEB", "出演", "放送", "配信", "発売", "FANTASTICS"]) and not any(m in raw for m in members):
+                if any(nav in raw for nav in ["EXILE TRIBE MAGAZINE", "FC会員限定", "ログイン", "新規会員登録", "PRIVACY", "利用規約"]):
                     continue
-                _, _, start_time, end_time = parse_jp_datetime(raw, target_dt)
-                title = extract_clean_title(raw, members)
-                if not title or len(title) < 3:
+                if not any(k in raw.upper() for k in ["TV", "RADIO", "LIVE", "EVENT", "MAGAZINE", "RELEASE", "WEB", "出演", "放送", "配信", "発売"]) and not any(m in raw for m in members):
                     continue
-                events.append({
-                    "id": make_event_id("fc", date_str, title),
-                    "title": title,
-                    "date": date_str,
-                    "end_date": "",
-                    "start_time": start_time,
-                    "end_time": end_time,
-                    "timezone": "JST",
-                    "category": detect_category(raw),
-                    "source": "official",
-                    "source_handle": "FANTASTICS FC",
-                    "venue": detect_venue(raw),
-                    "members": detect_members(raw, members),
-                    "details": extract_key_details(raw, title),
-                    "description": clean_x_noise(raw, keep_newlines=True)[:400],
-                    "url": url,
-                })
-                day_hits += 1
+                seen_day_texts.add(raw)
+                day_items.append((raw, url))
+                text_day_freq[raw] = text_day_freq.get(raw, 0) + 1
         except Exception:
             continue
+        raw_by_day[date_str] = day_items
+
+    events: List[Dict[str, Any]] = []
+    for date_str, day_items in raw_by_day.items():
+        target_dt = datetime.fromisoformat(date_str + "T00:00:00").replace(tzinfo=JST)
+        for raw, url in day_items:
+            # 若同一段文案在 >=3 天里原封不动出现，说明是侧边栏/轮播推荐而非当天日程
+            if text_day_freq.get(raw, 0) >= 3:
+                continue
+            _, _, start_time, end_time = parse_jp_datetime(raw, target_dt)
+            title = extract_clean_title(raw, members)
+            if not title or len(title) < 3:
+                continue
+            events.append({
+                "id": make_event_id("fc", date_str, title),
+                "title": title,
+                "date": date_str,
+                "end_date": "",
+                "start_time": start_time,
+                "end_time": end_time,
+                "timezone": "JST",
+                "category": detect_category(raw),
+                "source": "official",
+                "source_handle": "FANTASTICS FC",
+                "venue": detect_venue(raw),
+                "members": detect_members(raw, members),
+                "details": extract_key_details(raw, title),
+                "description": clean_x_noise(raw, keep_newlines=True)[:400],
+                "url": url,
+            })
     print(f"  -> 从 FC 日程页提取出 {len(events)} 条日程")
     return events
 
