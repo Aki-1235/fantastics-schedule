@@ -73,6 +73,17 @@
       "members": ["中島颯太"],
       "url": "https://funky802.com/",
       "until": "2027-12-31"
+    },
+    {
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "weekday": 1,
+      "start_time": "25:02",
+      "end_time": "",
+      "category": "TV",
+      "venue": "テレビ朝日",
+      "members": ["全員"],
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/",
+      "until": "2027-12-31"
     }
   ]
 }

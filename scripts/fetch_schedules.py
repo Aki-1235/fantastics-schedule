@@ -702,77 +702,130 @@ def fetch_fc_schedule(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
         return events
 
     lines = [ln.strip() for ln in body_text.splitlines() if ln.strip()]
-    known_cats = {"TV", "RADIO", "LIVE", "EVENT", "MAGAZINE", "RELEASE", "WEB", "GOODS", "OTHER"}
+    known_cats = {"TV", "RADIO", "LIVE", "EVENT", "MAGAZINE", "RELEASE", "WEB", "GOODS", "OTHER", "STAGE", "MOVIE", "BIRTHDAY", "ANNIVERSARY", "FANCLUB"}
+    weekdays = {"MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"}
     current_date = ""
-    current_cat = ""
-    current_time = ("", "")
+    current_ev: Optional[Dict[str, Any]] = None
 
-    for i, ln in enumerate(lines):
-        # 1. 识别日期头，例如: "12.24 THU" 或单独一行的 "12.24"
-        m_date_hdr = re.match(r"^(\d{1,2})\.(\d{1,2})(?:\s+(?:MON|TUE|WED|THU|FRI|SAT|SUN))?$", ln, re.IGNORECASE)
+    def flush_current():
+        nonlocal current_ev
+        if current_ev and current_ev.get("title"):
+            events.append(current_ev)
+        current_ev = None
+
+    i = 0
+    while i < len(lines):
+        ln = lines[i]
+
+        # 1. 识别拆成 4 行的日期头: ['12', '.', '01', 'TUE']
+        if (
+            i + 3 < len(lines)
+            and re.match(r"^\d{1,2}$", ln)
+            and lines[i + 1] == "."
+            and re.match(r"^\d{1,2}$", lines[i + 2])
+            and lines[i + 3].upper() in weekdays
+        ):
+            flush_current()
+            m_num, d_num = int(ln), int(lines[i + 2])
+            if 1 <= m_num <= 12 and 1 <= d_num <= 31:
+                y = now_jst.year + 1 if (now_jst.month == 12 and m_num == 1) else now_jst.year
+                current_date = f"{y:04d}-{m_num:02d}-{d_num:02d}"
+            i += 4
+            continue
+
+        # 兼容单行日期头 "12.24 THU"
+        m_date_hdr = re.match(r"^(\d{1,2})\.(\d{1,2})\s+(?:MON|TUE|WED|THU|FRI|SAT|SUN)\b", ln, re.IGNORECASE)
         if m_date_hdr:
+            flush_current()
             m_num, d_num = int(m_date_hdr.group(1)), int(m_date_hdr.group(2))
             if 1 <= m_num <= 12 and 1 <= d_num <= 31:
                 y = now_jst.year + 1 if (now_jst.month == 12 and m_num == 1) else now_jst.year
                 current_date = f"{y:04d}-{m_num:02d}-{d_num:02d}"
-                current_cat = ""
-                current_time = ("", "")
-            continue
-        if ln.upper() in {"MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"}:
+            i += 1
             continue
 
         if not current_date:
+            i += 1
             continue
 
-        # 2. 识别分类标签行
+        # 页脚结束标志
+        if any(nav in ln for nav in ["EXILE TRIBE MAGAZINE", "PRIVACY", "利用規約", "Copyright", "©"]):
+            flush_current()
+            break
+
+        # 2. 分类标签行代表新的一条日程开始
         if ln.upper() in known_cats:
-            current_cat = ln.upper()
+            flush_current()
+            cat = ln.upper()
+            if cat in ("STAGE", "MOVIE"):
+                cat = "EVENT"
+            elif cat in ("BIRTHDAY", "ANNIVERSARY", "FANCLUB", "OTHER"):
+                cat = "SNS"
+            current_ev = {
+                "id": "",
+                "title": "",
+                "date": current_date,
+                "end_date": "",
+                "start_time": "",
+                "end_time": "",
+                "timezone": "JST",
+                "category": cat,
+                "source": "official",
+                "source_handle": "FANTASTICS FC",
+                "venue": "",
+                "members": ["全員"],
+                "details": "",
+                "description": "",
+                "url": f"{base_url}?ima=0000&date={current_date}",
+            }
+            i += 1
             continue
 
-        # 3. 识别时间行，例如: "20:30 ~ 20:55" 或 "23:59 ~ 24:54"
+        if current_ev is None:
+            i += 1
+            continue
+
+        # 3. 时间行
         m_tr = re.match(r"^(\d{1,2}:\d{2})\s*[〜~\-−–]\s*(\d{1,2}:\d{2})$", ln)
         if m_tr:
             h1, m1 = m_tr.group(1).split(":")
             h2, m2 = m_tr.group(2).split(":")
-            current_time = (f"{int(h1):02d}:{m1}", f"{int(h2):02d}:{m2}")
+            current_ev["start_time"] = f"{int(h1):02d}:{m1}"
+            current_ev["end_time"] = f"{int(h2):02d}:{m2}"
+            i += 1
             continue
         m_ts = re.match(r"^(\d{1,2}:\d{2})\s*[〜~]?$", ln)
         if m_ts:
             h1, m1 = m_ts.group(1).split(":")
-            current_time = (f"{int(h1):02d}:{m1}", "")
+            current_ev["start_time"] = f"{int(h1):02d}:{m1}"
+            i += 1
             continue
 
-        # 4. 跳过符号或页脚噪音，其余作为日程标题
-        if ln in ("+", "-", "×", ">", "SCHEDULE") or len(ln) < 4:
+        # 4. 详情/URL/标题行
+        if ln in ("+", "-", "×", ">", "詳細はこちら"):
+            i += 1
             continue
-        if any(nav in ln for nav in ["EXILE TRIBE MAGAZINE", "PRIVACY", "利用規約", "Copyright", "©", "LOGIN", "新規会員登録"]):
-            break
+        if ln.startswith("http://") or ln.startswith("https://"):
+            current_ev["url"] = ln
+            i += 1
+            continue
+        if ln.startswith("出演:") or ln.startswith("出演："):
+            current_ev["details"] = ln
+            current_ev["members"] = detect_members(ln, members)
+            i += 1
+            continue
 
-        title = ln
-        cat = current_cat or detect_category(title)
-        events.append({
-            "id": make_event_id("fc", current_date, title),
-            "title": title,
-            "date": current_date,
-            "end_date": "",
-            "start_time": current_time[0],
-            "end_time": current_time[1],
-            "timezone": "JST",
-            "category": cat,
-            "source": "official",
-            "source_handle": "FANTASTICS FC",
-            "venue": detect_venue(title),
-            "members": detect_members(title, members),
-            "details": "",
-            "description": title,
-            "url": f"{base_url}?ima=0000&date={current_date}",
-        })
-        current_cat = ""
-        current_time = ("", "")
+        if not current_ev["title"]:
+            current_ev["title"] = ln
+            current_ev["id"] = make_event_id("fc", current_date, ln)
+            current_ev["venue"] = detect_venue(ln)
+            current_ev["members"] = detect_members(ln, members)
+            current_ev["description"] = ln
 
+        i += 1
+
+    flush_current()
     print(f"  -> 从 FC 日程页提取出 {len(events)} 条日程")
-    if len(events) == 0:
-        print(f"  [FC 调试] 第20-60行文本: {lines[20:60]}")
     return events
 
 
