@@ -1,8 +1,103 @@
 window.FANTASTICS_SCHEDULES = {
   "group": "FANTASTICS from EXILE TRIBE",
-  "last_updated": "2026-12-24T15:34:17+09:00",
+  "last_updated": "2026-12-24T15:54:52+09:00",
   "is_demo_data": false,
   "events": [
+    {
+      "id": "2afd46bb5f8c",
+      "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
+      "date": "2026-12-01",
+      "end_date": "",
+      "start_time": "20:30",
+      "end_time": "20:55",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "FM大阪",
+      "members": [
+        "全員"
+      ],
+      "details": "出演:FANTASTICSメンバー(週替わり)",
+      "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
+      "url": "https://www.fmosaka.net/_ct/17224312"
+    },
+    {
+      "id": "9fba43d3cb73",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2026-12-01",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "出演:佐藤大樹",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "url": "https://www.nack5.co.jp/program/bocchi/"
+    },
+    {
+      "id": "1441f6f4c4c7",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2026-12-01",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "出演:FANTASTICS",
+      "description": "テレビ朝日『ファンタスティックPARK』",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
+    },
+    {
+      "id": "08a4df200346",
+      "title": "NEW SINGLE『Echoes』",
+      "date": "2026-12-02",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "RELEASE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "全員"
+      ],
+      "details": "",
+      "description": "NEW SINGLE『Echoes』",
+      "url": "https://fnt.exfamily.jp/s/ldh06/page/schedule?ima=0000&date=2026-12-02"
+    },
+    {
+      "id": "dd8086237012",
+      "title": "『anan 2522号』",
+      "date": "2026-12-02",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "全員"
+      ],
+      "details": "",
+      "description": "『anan 2522号』",
+      "url": "https://ananweb.jp/"
+    },
     {
       "id": "93eed33559eb",
       "title": "日本テレビ『DayDay.』",
@@ -23,25 +118,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "663c709ae929",
-      "title": "「 Echoes 」",
-      "date": "2026-12-02",
-      "end_date": "",
-      "start_time": "09:00",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "x",
-      "source_handle": "@fantastics_fext",
-      "venue": "",
-      "members": [
-        "全員"
-      ],
-      "details": "❄ 18:30~ #FNS歌謡祭 出演",
-      "description": "2026.12.2 Release\nFANTASTICS New Single\n「 Echoes 」\n#Echoes いよいよ本日リリース!!\nFANTASTICS初のクリスマスソング Wish you\nともにたくさん聴いてください\nFANTASTICS.lnk.to/echoesWE\nそして本日は...\n❄ 9:00~ #DayDay にて #Echoes 披露!!\n❄ 18:30~ #FNS歌謡祭 出演\n🎥【Live Video】Echoes\nyoutu.be/Ne1vrtDwNs8?si...\nLIVE 映像もぜひチェックしてください🎶\n#FANTASTICS\n#Echoes\n#ファンタとメリクリ 🎄",
-      "url": "https://x.com/fantastics_fext/status/2127779765406867656"
-    },
-    {
       "id": "fa95296aa955",
       "title": "フジテレビ系列『2026 FNS歌謡祭 第1夜』",
       "date": "2026-12-02",
@@ -59,6 +135,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "出演:FANTASTICS",
       "description": "12/2(水)18:30~23:18(一部地域を除く)\nフジテレビ系列『2026 FNS歌謡祭 第1夜』\n出演:FANTASTICS",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "a1dbd65ba4f7",
+      "title": "『FOD ORIGINAL SHOWCASE 26-27』",
+      "date": "2026-12-03",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "EVENT",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "全員"
+      ],
+      "details": "",
+      "description": "『FOD ORIGINAL SHOWCASE 26-27』",
+      "url": "https://news.fod.fujitv.co.jp/article/15002"
     },
     {
       "id": "8af62d449c93",
@@ -99,6 +194,45 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "4bc212d54f77",
+      "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
+      "date": "2026-12-03",
+      "end_date": "",
+      "start_time": "23:59",
+      "end_time": "24:54",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "日本テレビ",
+      "members": [
+        "佐藤大樹",
+        "木村慧人"
+      ],
+      "details": "出演:佐藤大樹、木村慧人",
+      "description": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
+      "url": "https://www.ytv.co.jp/doubt/"
+    },
+    {
+      "id": "3b69ba3991a2",
+      "title": "FANTASTICS OFFICIAL FAN CLUB EVENT『FANTIME 〜待ちきれず開幕!8周年イブ〜』",
+      "date": "2026-12-04",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "SNS",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "CL",
+      "members": [
+        "全員"
+      ],
+      "details": "",
+      "description": "FANTASTICS OFFICIAL FAN CLUB EVENT『FANTIME 〜待ちきれず開幕!8周年イブ〜』",
+      "url": "https://fnt.exfamily.jp/s/ldh06/page/schedule?ima=0000&date=2026-12-04"
+    },
+    {
       "id": "2bda048c4915",
       "title": "J-WAVE 81.3 FM『offの日、どっちっち?』",
       "date": "2026-12-04",
@@ -137,6 +271,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "出演:世界、瀬口黎弥、中島颯太",
       "description": "12/4(金)20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:世界、瀬口黎弥、中島颯太",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "ccc48bfde314",
+      "title": "FANTASTICSデビュー日",
+      "date": "2026-12-05",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "SNS",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "全員"
+      ],
+      "details": "",
+      "description": "FANTASTICSデビュー日",
+      "url": "https://fnt.exfamily.jp/s/ldh06/page/schedule?ima=0000&date=2026-12-05"
+    },
+    {
+      "id": "a02d178a6456",
+      "title": "『\"EXILE 25th ANNIVERSARY BEST LIVE\" 〜LDH PERFECT YEAR 2026〜』 [大阪] 京セラドーム大阪",
+      "date": "2026-12-05",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "京セラドーム大阪",
+      "members": [
+        "全員"
+      ],
+      "details": "",
+      "description": "『\"EXILE 25th ANNIVERSARY BEST LIVE\" 〜LDH PERFECT YEAR 2026〜』 [大阪] 京セラドーム大阪",
+      "url": "https://fnt.exfamily.jp/s/ldh06/page/schedule?ima=0000&date=2026-12-05"
     },
     {
       "id": "005852b8af77",
@@ -196,6 +368,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "出演:澤本夏輝、堀夏喜 / ※コメント出演",
       "description": "12/5(土)20:00~20:30\nFM福岡『Saturday Sonic Style』\n出演:澤本夏輝、堀夏喜\n※コメント出演",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "fb02e5e69e16",
+      "title": "『\"EXILE 25th ANNIVERSARY BEST LIVE\" 〜LDH PERFECT YEAR 2026〜』 [大阪] 京セラドーム大阪",
+      "date": "2026-12-06",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "京セラドーム大阪",
+      "members": [
+        "全員"
+      ],
+      "details": "",
+      "description": "『\"EXILE 25th ANNIVERSARY BEST LIVE\" 〜LDH PERFECT YEAR 2026〜』 [大阪] 京セラドーム大阪",
+      "url": "https://fnt.exfamily.jp/s/ldh06/page/schedule?ima=0000&date=2026-12-06"
     },
     {
       "id": "a487ff50c694",
@@ -435,6 +626,63 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "b12df326a8b8",
+      "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
+      "date": "2026-12-08",
+      "end_date": "",
+      "start_time": "20:30",
+      "end_time": "20:55",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "FM大阪",
+      "members": [
+        "全員"
+      ],
+      "details": "出演:FANTASTICSメンバー(週替わり)",
+      "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
+      "url": "https://www.fmosaka.net/_ct/17224312"
+    },
+    {
+      "id": "c0ef55421878",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2026-12-08",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "出演:佐藤大樹",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "url": "https://www.nack5.co.jp/program/bocchi/"
+    },
+    {
+      "id": "606262306213",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2026-12-08",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "出演:FANTASTICS",
+      "description": "テレビ朝日『ファンタスティックPARK』",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
+    },
+    {
       "id": "56bd83eb9336",
       "title": "『anan』2026/12/09号 No.2522増刊 スペシャルエディション",
       "date": "2026-12-09",
@@ -454,23 +702,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "09c8a898c2fe",
-      "title": "DVD/Blu-ray/NeSTREAM FANTASTICS LIVE TOUR 2026 \"SUNFLOWER\"",
+      "id": "b60eb2161559",
+      "title": "LIVE DVD/Blu-ray/NeSTREAM『FANTASTICS LIVE TOUR 2026 \"SUNFLOWER\"』",
       "date": "2026-12-09",
       "end_date": "",
       "start_time": "",
       "end_time": "",
       "timezone": "JST",
       "category": "RELEASE",
-      "source": "x",
-      "source_handle": "@fantastics_live",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
       "venue": "",
       "members": [
         "全員"
       ],
       "details": "",
-      "description": "DVD/Blu-ray/NeSTREAM\nFANTASTICS LIVE TOUR 2026 \"SUNFLOWER\"\nソロティザー公開 🎥\n#堀夏喜\n2026年12月9日(水)リリース!\n#FANTASTICS\n#SUNFLOWER\n#SF_FNT",
-      "url": "https://x.com/fantastics_live/status/2129025466430574895"
+      "description": "LIVE DVD/Blu-ray/NeSTREAM『FANTASTICS LIVE TOUR 2026 \"SUNFLOWER\"』",
+      "url": "https://fnt.exfamily.jp/s/ldh06/page/schedule?ima=0000&date=2026-12-09"
     },
     {
       "id": "4f3c25bb1691",
@@ -493,6 +741,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "dd19fce37c52",
+      "title": "『encore』",
+      "date": "2026-12-10",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "WEB",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "全員"
+      ],
+      "details": "",
+      "description": "『encore』",
+      "url": "https://e.usen.com/interview/interview-original/fantastics-echoes.html"
+    },
+    {
       "id": "fd78b0ebd537",
       "title": "エフエム山口『SPARKIN' MORNING』",
       "date": "2026-12-10",
@@ -511,6 +778,26 @@ window.FANTASTICS_SCHEDULES = {
       "details": "出演:澤本夏輝、堀夏喜",
       "description": "12/10(木)7:30~11:00\nエフエム山口『SPARKIN' MORNING』\n出演:澤本夏輝、堀夏喜",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "f3ce44e4ceef",
+      "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
+      "date": "2026-12-10",
+      "end_date": "",
+      "start_time": "23:59",
+      "end_time": "24:54",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "日本テレビ",
+      "members": [
+        "佐藤大樹",
+        "木村慧人"
+      ],
+      "details": "出演:佐藤大樹、木村慧人",
+      "description": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
+      "url": "https://www.ytv.co.jp/doubt/"
     },
     {
       "id": "84a87e2c8887",
@@ -571,6 +858,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "出演:瀬口黎弥、中島颯太",
       "description": "12/11(金)17:05~19:00\nJOY FM『Super Friday DJ Pocky’s Radio Show! WEEKEND JAM』\n出演:瀬口黎弥、中島颯太",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "96551129ed43",
+      "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
+      "date": "2026-12-11",
+      "end_date": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "中島颯太"
+      ],
+      "details": "出演:中島颯太",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
+      "url": "https://funky802.com/future/"
     },
     {
       "id": "3beec10aee1b",
@@ -651,6 +957,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "86265f3882ce",
+      "title": "NHK 大河ドラマ『豊臣兄弟』",
+      "date": "2026-12-13",
+      "end_date": "",
+      "start_time": "20:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "NHK",
+      "members": [
+        "中島颯太"
+      ],
+      "details": "出演:中島颯太",
+      "description": "NHK 大河ドラマ『豊臣兄弟』",
+      "url": "https://www.nhk.jp/g/ts/P52L88MYXY/"
+    },
+    {
       "id": "9f5621782421",
       "title": "TBS『CDTVライブ!ライブ!クリスマス LOVE SONG Fes.』",
       "date": "2026-12-14",
@@ -688,6 +1013,121 @@ window.FANTASTICS_SCHEDULES = {
       "details": "出演:木村慧人",
       "description": "12/14(月)24:45~25:15\nフジテレビ『次から次へ、好きが溢れ出す。FOD SHOWCASE 黒崎くん&ホスト万葉集』\n出演:木村慧人\n※関東ローカル",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "2c23c5e69600",
+      "title": "12/15(火)の放送にて実施しましたプレゼント「サイン入りクリアポーチ」へのたくさんのエントリー ありがとうございました!",
+      "date": "2026-12-15",
+      "end_date": "",
+      "start_time": "17:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "x",
+      "source_handle": "@fanta_radio_851",
+      "venue": "FM大阪",
+      "members": [
+        "全員"
+      ],
+      "details": "",
+      "description": "【 INFO】\n12/15(火)の放送にて実施しましたプレゼント「サイン入りクリアポーチ」へのたくさんのエントリー ありがとうございました!\n本日12/22(火)17時頃に、当選者の方へスタッフよりメールにてご連絡をさせていただきます\nよろしくお願いいたします🙌\n#FANTASTICS #ファンラジ #FM大阪",
+      "url": "https://x.com/fanta_radio_851/status/2135193676662067526"
+    },
+    {
+      "id": "99b185fccd02",
+      "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
+      "date": "2026-12-15",
+      "end_date": "",
+      "start_time": "20:30",
+      "end_time": "20:55",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "FM大阪",
+      "members": [
+        "全員"
+      ],
+      "details": "出演:FANTASTICSメンバー(週替わり)",
+      "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
+      "url": "https://www.fmosaka.net/_ct/17224312"
+    },
+    {
+      "id": "a22556980ee3",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2026-12-15",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "出演:佐藤大樹",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "url": "https://www.nack5.co.jp/program/bocchi/"
+    },
+    {
+      "id": "2e2ffe644fef",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2026-12-15",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "出演:FANTASTICS",
+      "description": "テレビ朝日『ファンタスティックPARK』",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
+    },
+    {
+      "id": "6efe89d98f40",
+      "title": "八木勇征 1st EP『Puzzle』",
+      "date": "2026-12-16",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "RELEASE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "",
+      "description": "八木勇征 1st EP『Puzzle』",
+      "url": "https://fnt.exfamily.jp/s/ldh06/page/schedule?ima=0000&date=2026-12-16"
+    },
+    {
+      "id": "a59c8e3d1b41",
+      "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
+      "date": "2026-12-17",
+      "end_date": "",
+      "start_time": "23:59",
+      "end_time": "24:54",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "日本テレビ",
+      "members": [
+        "佐藤大樹",
+        "木村慧人"
+      ],
+      "details": "出演:佐藤大樹、木村慧人",
+      "description": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
+      "url": "https://www.ytv.co.jp/doubt/"
     },
     {
       "id": "a9fd5e8d6353",
@@ -748,6 +1188,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "034f9e748f2d",
+      "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
+      "date": "2026-12-18",
+      "end_date": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "中島颯太"
+      ],
+      "details": "出演:中島颯太",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
+      "url": "https://funky802.com/future/"
+    },
+    {
       "id": "8e301a80010b",
       "title": "1st EP「Puzzle」収録曲",
       "date": "2026-12-19",
@@ -765,6 +1224,64 @@ window.FANTASTICS_SCHEDULES = {
       "details": "",
       "description": "\\Lyric Video公開📱 /\n#八木勇征 1st EP「Puzzle」収録曲\n「未来」\n本日12/19(土)22:00\nLyric VideoをYouTubeにて公開🎶\nぜひご覧ください☔\nyoutu.be/92E2epcfyfI\n#YY_Puzzle",
       "url": "https://x.com/yuseiyagi_YY/status/2134272539316863389"
+    },
+    {
+      "id": "477a7c3566d4",
+      "title": "下記の番組メールフォームからメッセージ欄に「クリアポーチ希望」と書いて送ってください🙌",
+      "date": "2026-12-20",
+      "end_date": "",
+      "start_time": "23:59",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "x",
+      "source_handle": "@fanta_radio_851",
+      "venue": "FM大阪",
+      "members": [
+        "澤本夏輝",
+        "八木勇征"
+      ],
+      "details": "",
+      "description": "🎄プレゼント🎄\n⛄ 澤本夏輝&八木勇征\n🧣 サイン入りクリアポーチ 2名様\n下記の番組メールフォームからメッセージ欄に「クリアポーチ希望」と書いて送ってください🙌\n締切:12月20日(日)23:59まで有効\n🔗fmosaka.futureartist.net/enquete/116008\n#FANTASTICS #ファンラジ #FM大阪",
+      "url": "https://x.com/fanta_radio_851/status/2132801901985181760"
+    },
+    {
+      "id": "b961efa4d60a",
+      "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
+      "date": "2026-12-22",
+      "end_date": "",
+      "start_time": "20:30",
+      "end_time": "20:55",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "FM大阪",
+      "members": [
+        "全員"
+      ],
+      "details": "出演:FANTASTICSメンバー(週替わり)",
+      "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
+      "url": "https://www.fmosaka.net/_ct/17224312"
+    },
+    {
+      "id": "82b636328615",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2026-12-22",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "出演:佐藤大樹",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "url": "https://www.nack5.co.jp/program/bocchi/"
     },
     {
       "id": "4225dbcd662a",
@@ -786,24 +1303,43 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "89edb8fdf126",
-      "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
+      "id": "a59937fa5ef7",
+      "title": "澤本夏輝&八木勇征でお届けする今夜は、「ふつメル📨」 &「ファンタのあるあるあいうえお🎓」 勇征くんの1st EP「Puzzle」より「Just Chaos」ラジオ初OA!🚀 サイン入り番組グッズプレも🎁",
       "date": "2026-12-24",
       "end_date": "",
       "start_time": "",
       "end_time": "",
       "timezone": "JST",
+      "category": "RADIO",
+      "source": "x",
+      "source_handle": "@fanta_radio_851",
+      "venue": "FM大阪",
+      "members": [
+        "澤本夏輝",
+        "八木勇征"
+      ],
+      "details": "",
+      "description": "【26/12/15 FANTASTIC RADIO #422】\n澤本夏輝&八木勇征でお届けする今夜は、「ふつメル📨」 &「ファンタのあるあるあいうえお🎓」 勇征くんの1st EP「Puzzle」より「Just Chaos」ラジオ初OA!🚀 サイン入り番組グッズプレも🎁\n📻radiko ⇒ radiko.jp/share/?t 20261...\n#FANTASTICS #ファンラジ #FM大阪",
+      "url": "https://x.com/fanta_radio_851/status/2132747499043692743"
+    },
+    {
+      "id": "8d9c7c9ef166",
+      "title": "日本テレビ「DayDay.」",
+      "date": "2026-12-24",
+      "end_date": "",
+      "start_time": "09:00",
+      "end_time": "",
+      "timezone": "JST",
       "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
+      "source": "x",
+      "source_handle": "X Tag检索",
       "venue": "日本テレビ",
       "members": [
-        "佐藤大樹",
-        "木村慧人"
+        "佐藤大樹"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週木曜日23:59~24:54\n読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "12/24(木) 出演情報 / 📺9:00~ #佐藤大樹 ゲスト出演 / 📺23:59~ #佐藤大樹 出演",
+      "description": "12/24(木) 出演情報\n[TV]\n📺9:00~ #佐藤大樹 ゲスト出演\n日本テレビ「DayDay.」\n@ntv_DayDay #DayDay\n📺23:59~ #佐藤大樹 出演\n読売テレビ「ダウト〜15年目の復讐〜」\n@doubt_ytv #木ドラダウト\n[配信]\n📱23:00~\nStationhead「Echoesリスニングパーティ」\n#Echoes\n#FANTASTICS",
+      "url": "https://x.com/fantastics_fext/status/2135742305583968675"
     },
     {
       "id": "853a1f398fea",
@@ -825,6 +1361,26 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://x.com/yuseiyagi_YY/status/2135922110082232441"
     },
     {
+      "id": "a00224551683",
+      "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
+      "date": "2026-12-24",
+      "end_date": "",
+      "start_time": "23:59",
+      "end_time": "24:54",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "日本テレビ",
+      "members": [
+        "佐藤大樹",
+        "木村慧人"
+      ],
+      "details": "出演:佐藤大樹、木村慧人",
+      "description": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
+      "url": "https://www.ytv.co.jp/doubt/"
+    },
+    {
       "id": "1d94a03d1831",
       "title": "日本テレビ『DayDay.』",
       "date": "2026-12-25",
@@ -844,23 +1400,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "49b998821e91",
-      "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
+      "id": "8e7390f1e798",
+      "title": "「Just Chaos」も収録の勇征くんの1st EP『Puzzle』 は明日発売!全曲最高間違いなし!🚀そして「あるあるあいうえお by FANTASISTA🎓」ではメールの下読みの時点で2人とも「みんなわかってくれてるー」と嬉しそうにしていました🙌",
       "date": "2026-12-25",
       "end_date": "",
       "start_time": "",
       "end_time": "",
       "timezone": "JST",
       "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source": "x",
+      "source_handle": "@fanta_radio_851",
+      "venue": "FM大阪",
       "members": [
-        "中島颯太"
+        "全員"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "",
+      "description": "【26/12/15 FANTASTIC RADIO #422】\n「Just Chaos」も収録の勇征くんの1st EP『Puzzle』 は明日発売!全曲最高間違いなし!🚀そして「あるあるあいうえお by FANTASISTA🎓」ではメールの下読みの時点で2人とも「みんなわかってくれてるー」と嬉しそうにしていました🙌\n#FANTASTICS #ファンラジ #FM大阪",
+      "url": "https://x.com/fanta_radio_851/status/2132812010303955157"
     },
     {
       "id": "b763a6441b43",
@@ -899,6 +1455,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "出演:FANTASTICS",
       "description": "12/25(金)16:30~23:10\nテレビ朝日系『ミュージックステーション SUPERLIVE 2026』\n出演:FANTASTICS",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "af41e8319dc5",
+      "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
+      "date": "2026-12-25",
+      "end_date": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "中島颯太"
+      ],
+      "details": "出演:中島颯太",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
+      "url": "https://funky802.com/future/"
     },
     {
       "id": "368a1746baf5",
@@ -1035,45 +1610,7 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "d51d9e3b6540",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2026-12-29",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "12781978c79a",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2026-12-29",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "6b5e9de82dfc",
+      "id": "cd6e24eddbab",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2026-12-29",
       "end_date": "",
@@ -1082,14 +1619,52 @@ window.FANTASTICS_SCHEDULES = {
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "FM大阪",
+      "members": [
+        "全員"
+      ],
+      "details": "出演:FANTASTICSメンバー(週替わり)",
+      "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
+      "url": "https://www.fmosaka.net/_ct/17224312"
+    },
+    {
+      "id": "ae4693673b40",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2026-12-29",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "出演:佐藤大樹",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "url": "https://www.nack5.co.jp/program/bocchi/"
+    },
+    {
+      "id": "3ef88d61bdf4",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2026-12-29",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
       "source_handle": "Regular 常规节目",
-      "venue": "FM大阪 / radiko",
+      "venue": "テレビ朝日",
       "members": [
         "全員"
       ],
       "details": "常规固定节目（已自动更新至 2027 年）",
-      "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
-      "url": "https://www.fmosaka.net/_sites/16783457"
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "c24007cb6586",
@@ -1151,25 +1726,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "098a99187b0a",
-      "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
-      "date": "2027-01-01",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "中島颯太"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "99a74c4e024b",
       "title": "『ゼロからプロへ マチダ教官物語』",
       "date": "2027-01-01",
@@ -1187,6 +1743,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "出演させていただきます! / 1/1から放送開始です",
       "description": "ボートレース2027 年CM シリーズ\n『ゼロからプロへ マチダ教官物語』\n出演させていただきます!\n偉大な父を持つ天才肌の訓練生“ユウセイ”役として登場🚣\n1/1から放送開始です\nお楽しみに!\n八木勇征\n@Lets_BOATRACE",
       "url": "https://x.com/yuseiyagi_YY/status/2135577471747858603"
+    },
+    {
+      "id": "5d53231df3a7",
+      "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
+      "date": "2027-01-01",
+      "end_date": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
+      "members": [
+        "中島颯太"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "c17e020303ba",
@@ -1246,44 +1821,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "b2f887a4e108",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-01-05",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "281c813e2abf",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-01-05",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "4f051fb9c831",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-01-05",
@@ -1301,6 +1838,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "39962e3d2f04",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-01-05",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "350a782db22d",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-01-05",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "3af96f00e684",
@@ -1342,23 +1917,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "dd106132d4b4",
+      "id": "130b64c2129f",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-01-08",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "f5d12c1e7104",
@@ -1418,44 +1993,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "1737e4707bf6",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-01-12",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "11a27df458e8",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-01-12",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "8802137cfa60",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-01-12",
@@ -1473,6 +2010,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "5735cb8645d1",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-01-12",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "3bbda3d3fb12",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-01-12",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "389640a38016",
@@ -1514,23 +2089,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "5e19bea9b1c3",
+      "id": "ee1a1c12a240",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-01-15",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "a55653febd8b",
@@ -1609,44 +2184,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "d8f518c764f0",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-01-19",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "fd05be4e1838",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-01-19",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "835853e7f416",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-01-19",
@@ -1664,6 +2201,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "431badef864a",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-01-19",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "98e06e3e763f",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-01-19",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "424d66bd22d1",
@@ -1705,23 +2280,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "a2f519325a17",
+      "id": "301db901d0be",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-01-22",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "0366c5e415ac",
@@ -1781,44 +2356,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "848c71afd089",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-01-26",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "33ee9a2a3872",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-01-26",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "e66b18022578",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-01-26",
@@ -1836,6 +2373,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "b7f00d05a4f3",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-01-26",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "67da1c0efab6",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-01-26",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "d222ea0a9307",
@@ -1877,23 +2452,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "f13913a964ab",
+      "id": "932c3958286f",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-01-29",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "ff96a5e1d23e",
@@ -1953,44 +2528,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "a665df083718",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-02-02",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "3e796b0cd40a",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-02-02",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "5a710c2a98f1",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-02-02",
@@ -2008,6 +2545,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "1043110c1235",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-02-02",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "a4c01c811a23",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-02-02",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "e4daf897f47a",
@@ -2049,23 +2624,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "89e14aa761a8",
+      "id": "d76f92ff8e8e",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-02-05",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "0dda2d9e3e13",
@@ -2125,44 +2700,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "5884daaf5b73",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-02-09",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "a185fdaceb8d",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-02-09",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "e66ddb3f4f1d",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-02-09",
@@ -2180,6 +2717,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "d72e4993ff80",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-02-09",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "60dffe1e2fda",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-02-09",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "bca36f5d4530",
@@ -2221,23 +2796,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "e8d67ca491b9",
+      "id": "cde8663684d2",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-02-12",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "7b89ad5a7dbc",
@@ -2297,44 +2872,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "0fb2dcf95251",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-02-16",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "c4e85d58c779",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-02-16",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "8fe6288cb101",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-02-16",
@@ -2352,6 +2889,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "201d654eebb7",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-02-16",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "bcb3185df05b",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-02-16",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "2376dcfb2b45",
@@ -2393,23 +2968,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "7af753178b68",
+      "id": "7354cb534514",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-02-19",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "817257d6876a",
@@ -2469,44 +3044,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "290930bcc807",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-02-23",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "664c3bc59982",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-02-23",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "252e9b0bd2af",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-02-23",
@@ -2524,6 +3061,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "7004fabc8bd3",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-02-23",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "785b39723705",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-02-23",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "bec37ee8ef72",
@@ -2565,23 +3140,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "c58a68b011d6",
+      "id": "c9427d5a4f8a",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-02-26",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "ff6ef53d7663",
@@ -2641,44 +3216,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "935188180edd",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-03-02",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "7a927585cba5",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-03-02",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "9974fdf34edf",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-03-02",
@@ -2696,6 +3233,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "38d7af5d4127",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-03-02",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "620681f73ea9",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-03-02",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "581162c24997",
@@ -2737,23 +3312,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "649c0157eab8",
+      "id": "90615c33acc5",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-03-05",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "9cce3f83ced3",
@@ -2813,44 +3388,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "4f6c0383d032",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-03-09",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "3676a2614d77",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-03-09",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "be712dbcbec4",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-03-09",
@@ -2868,6 +3405,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "289b34b96cfb",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-03-09",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "3b711b410f40",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-03-09",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "97a3d58e6808",
@@ -2909,23 +3484,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "bd19b2c2f4bd",
+      "id": "c2293b87d4ad",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-03-12",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "c2897ce3d148",
@@ -2985,44 +3560,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "0187dcd79065",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-03-16",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "6f590e37cd6b",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-03-16",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "41720be8376d",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-03-16",
@@ -3040,6 +3577,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "b29a139d185e",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-03-16",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "342268b90c9f",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-03-16",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "5454c5998e64",
@@ -3081,23 +3656,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "fb55796e5dc8",
+      "id": "41eb96467688",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-03-19",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "b453dd95b252",
@@ -3157,44 +3732,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "f90b62614a98",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-03-23",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "2438fdf31250",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-03-23",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "4eaaf9b7bdab",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-03-23",
@@ -3212,6 +3749,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "56a0ffb8cc1c",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-03-23",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "b1a46940283f",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-03-23",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "b0c7c65518e2",
@@ -3253,23 +3828,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "8240ba42fbaf",
+      "id": "31e9e04d62c8",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-03-26",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "0aab1b5a0441",
@@ -3329,44 +3904,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "b9aa56c233ad",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-03-30",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "d82d8234aa33",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-03-30",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "c1875ba7546f",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-03-30",
@@ -3384,6 +3921,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "8990c914439a",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-03-30",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "9a1f29cd2379",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-03-30",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "336c062ff53e",
@@ -3425,23 +4000,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "7d114f3ccaf5",
+      "id": "354591405adf",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-04-02",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "b821523aed08",
@@ -3501,44 +4076,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "84fa5e75f544",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-04-06",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "074cbcdc638c",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-04-06",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "d386d9f38484",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-04-06",
@@ -3556,6 +4093,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "0aaf8041f2fc",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-04-06",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "c8f96d91b662",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-04-06",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "dc070e59c9b3",
@@ -3597,23 +4172,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "e91a3e88446a",
+      "id": "ce30144c9020",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-04-09",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "b5e34a5b7cee",
@@ -3673,44 +4248,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "5d4142b7a75c",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-04-13",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "a03df942d162",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-04-13",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "3d9c145e35ea",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-04-13",
@@ -3728,6 +4265,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "a424f3c3280d",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-04-13",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "ea1fed341834",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-04-13",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "5aeed5d9861a",
@@ -3769,23 +4344,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "dd982e67c160",
+      "id": "7260099bbb2e",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-04-16",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "cf08d558c695",
@@ -3845,44 +4420,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "ac18958f00ab",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-04-20",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "3a247cf10118",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-04-20",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "a3f5181b1dcb",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-04-20",
@@ -3900,6 +4437,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "bc7c3bc347f9",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-04-20",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "e637986da9c1",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-04-20",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "5362f4ed30cf",
@@ -3941,23 +4516,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "e76f18db5e8e",
+      "id": "8450e968b5c4",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-04-23",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "3cb96a6acd15",
@@ -4017,44 +4592,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "2dc3acc964b4",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-04-27",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "ace8da4b9109",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-04-27",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "95fc32516c67",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-04-27",
@@ -4072,6 +4609,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "72567f8b075b",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-04-27",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "9fa2f29ca6ea",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-04-27",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "93055f2cae96",
@@ -4113,23 +4688,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "29b24d9edfe9",
+      "id": "7347ef51438b",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-04-30",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "6c915d06dce0",
@@ -4189,44 +4764,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "f4e5e89af1e9",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-05-04",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "efdf10b24ebc",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-05-04",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "5b9f28b66bf5",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-05-04",
@@ -4244,6 +4781,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "903b2a298481",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-05-04",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "b06830d9f197",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-05-04",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "7c50ed8eabab",
@@ -4285,23 +4860,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "f4b8645763e2",
+      "id": "cc6be5cc4f65",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-05-07",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "1b7330cc523d",
@@ -4361,44 +4936,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "d535bcb56acf",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-05-11",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "78f781f8f612",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-05-11",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "324bdadfcf4b",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-05-11",
@@ -4416,6 +4953,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "095e3e7bd7dc",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-05-11",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "f29305399e5f",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-05-11",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "f7c83c92a853",
@@ -4457,23 +5032,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "2d2f72099f4e",
+      "id": "3a3e213f85ed",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-05-14",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "2569f603157d",
@@ -4533,44 +5108,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "4867e01272b0",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-05-18",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "8d2d2be73649",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-05-18",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "aa69fca46654",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-05-18",
@@ -4588,6 +5125,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "5ce71c9b9955",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-05-18",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "4320aa85576d",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-05-18",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "f00ca6cbbe18",
@@ -4629,23 +5204,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "cdba509b804d",
+      "id": "a45c304de903",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-05-21",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "c9690ce409b3",
@@ -4705,44 +5280,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "251d67b9d1d1",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-05-25",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "7dc20edb1c03",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-05-25",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "bf538f421b13",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-05-25",
@@ -4760,6 +5297,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "e0c0ad1fb2ba",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-05-25",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "aac849b29e8c",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-05-25",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "e2300c157707",
@@ -4801,23 +5376,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "d4c06b7ccae7",
+      "id": "d1630550d821",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-05-28",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "0f9163a42de8",
@@ -4877,44 +5452,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "884ae414dec5",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-06-01",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "15cf0571a92c",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-06-01",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "f4254cfc6f6d",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-06-01",
@@ -4932,6 +5469,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "c44d626def0a",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-06-01",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "79753f69de61",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-06-01",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "4a5acffaa105",
@@ -4973,23 +5548,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "0fb6edae3bf8",
+      "id": "27e515f20cb6",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-06-04",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "bc5e30e58151",
@@ -5049,44 +5624,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "ee092bd004fc",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-06-08",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "d43c9dc3c6b6",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-06-08",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "5ac7dc6013df",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-06-08",
@@ -5104,6 +5641,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "98b5a1ae6b25",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-06-08",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "2afabd792474",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-06-08",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "49a6fec6b4dd",
@@ -5145,23 +5720,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "af3e26b64ee4",
+      "id": "9a1e94255d98",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-06-11",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "7cd7bfc9c12a",
@@ -5221,44 +5796,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "fab9e77c96f7",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-06-15",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "45822c28df05",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-06-15",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "5095b3b0f27e",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-06-15",
@@ -5276,6 +5813,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "8145e81232b7",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-06-15",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "795c256c842e",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-06-15",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "74c000ad10f8",
@@ -5317,23 +5892,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "40e7f988d655",
+      "id": "7934d16d5d18",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-06-18",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "caee91163b02",
@@ -5393,44 +5968,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "efcd3c44dac6",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-06-22",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "572f06485787",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-06-22",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "5c9bb0a96b6c",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-06-22",
@@ -5448,6 +5985,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "1c73cd68bf51",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-06-22",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "527c5303dc66",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-06-22",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "7d4e2dd5f27b",
@@ -5489,23 +6064,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "f048e3de5d92",
+      "id": "6f426077c6a5",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-06-25",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "ce4d249656ae",
@@ -5565,44 +6140,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "7ca3e97ab539",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-06-29",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "6160fbb474ed",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-06-29",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "2f4a88c5fe2a",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-06-29",
@@ -5620,6 +6157,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "abc19735c81d",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-06-29",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "d8b0b37eb708",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-06-29",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "3c3d51c45067",
@@ -5661,23 +6236,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "fd168e3f883d",
+      "id": "c205cbb8951c",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-07-02",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "253ef054cac8",
@@ -5737,44 +6312,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "76757e2e22ee",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-07-06",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "cee2a0f705c5",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-07-06",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "77dbeac6d914",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-07-06",
@@ -5792,6 +6329,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "7b47c93de69f",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-07-06",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "3fe15e686783",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-07-06",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "dd042cbdafce",
@@ -5833,23 +6408,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "497154d2f540",
+      "id": "0e3c2fcd1c37",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-07-09",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "6e5608661d04",
@@ -5909,44 +6484,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "94184773b771",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-07-13",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "b2207df975cd",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-07-13",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "6ca8ecdd75ef",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-07-13",
@@ -5964,6 +6501,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "df4154d017c0",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-07-13",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "87ea8030f629",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-07-13",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "c52b93cb26ac",
@@ -6005,23 +6580,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "24aee9a4ff6a",
+      "id": "aa8cd025bbd0",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-07-16",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "ed57c646a6b5",
@@ -6081,44 +6656,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "b478f32fc205",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-07-20",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "bc5f9f2478b0",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-07-20",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "a40cd85b902a",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-07-20",
@@ -6136,6 +6673,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "d2b9919fa783",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-07-20",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "2dd00e45d820",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-07-20",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "b00b9a02df10",
@@ -6177,23 +6752,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "f1319ac70ee5",
+      "id": "32306f613131",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-07-23",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "8ec42a9096a1",
@@ -6253,44 +6828,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "1500bb80d7a2",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-07-27",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "2a515420025f",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-07-27",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "6c251457bf20",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-07-27",
@@ -6308,6 +6845,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "a5ccbe00da90",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-07-27",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "f0396609b27f",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-07-27",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "4dd65198d028",
@@ -6349,23 +6924,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "c2fd139f69ca",
+      "id": "0dfa49c9025f",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-07-30",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "b2ebf4f58ac1",
@@ -6425,44 +7000,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "def91654f7e3",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-08-03",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "87f1713579e0",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-08-03",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "426c5b95d133",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-08-03",
@@ -6480,6 +7017,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "c36cf48b02fd",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-08-03",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "2756289f0fcc",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-08-03",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "b703440bd749",
@@ -6521,23 +7096,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "0be11bedd842",
+      "id": "5577ea6e2ebb",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-08-06",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "252c5e53e58f",
@@ -6597,44 +7172,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "c03e3da621d9",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-08-10",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "f1a4b555b8a7",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-08-10",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "76e5cf13caf3",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-08-10",
@@ -6652,6 +7189,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "657532a78193",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-08-10",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "b4820db6abd8",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-08-10",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "61b1225b56b1",
@@ -6693,23 +7268,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "2efe3a84fa6f",
+      "id": "85705a71ed87",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-08-13",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "5224c5601429",
@@ -6769,44 +7344,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "cb5ee8ea015d",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-08-17",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "2661638927e9",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-08-17",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "3ae6a6aa7d3c",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-08-17",
@@ -6824,6 +7361,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "ef3d38afaf31",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-08-17",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "e80f8e22927a",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-08-17",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "0a996bfde261",
@@ -6865,23 +7440,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "973ed45c46c1",
+      "id": "6028c46adf3d",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-08-20",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "6d13d5ff2e4b",
@@ -6941,44 +7516,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "f195f5ceed22",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-08-24",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "8d2ec4182d94",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-08-24",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "9a8cb0ec8a91",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-08-24",
@@ -6996,6 +7533,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "1bfdb967ea70",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-08-24",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "f53fff1e8f3f",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-08-24",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "28dcd217d082",
@@ -7037,23 +7612,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "1aed66113d5e",
+      "id": "43307fd2bf0d",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-08-27",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "71e1882047ba",
@@ -7113,44 +7688,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "3155955d16cb",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-08-31",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "9d412a8a2de1",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-08-31",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "af8f1efd83b9",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-08-31",
@@ -7168,6 +7705,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "4aeba3656837",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-08-31",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "32f9bbb90b71",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-08-31",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "bae13356b317",
@@ -7209,23 +7784,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "5068bb057218",
+      "id": "dbfc7040166b",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-09-03",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "be3c761f4cbc",
@@ -7285,44 +7860,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "4e23a464f38d",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-09-07",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "ecbb60e18f99",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-09-07",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "f6af28d2e831",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-09-07",
@@ -7340,6 +7877,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "875e62987af4",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-09-07",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "8e6fd779a564",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-09-07",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "416ba45c54f4",
@@ -7381,23 +7956,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "7147826db4b3",
+      "id": "dd2340ddd7ec",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-09-10",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "962c07b0efa4",
@@ -7457,44 +8032,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "3bc279b62345",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-09-14",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "dddea372d003",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-09-14",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "203a29b5bdc5",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-09-14",
@@ -7512,6 +8049,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "1352d57d9140",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-09-14",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "cea8287f8276",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-09-14",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "9a98ae2e9441",
@@ -7553,23 +8128,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "0f2c56c800c6",
+      "id": "0d4b522b6ce4",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-09-17",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "c68034a760c6",
@@ -7629,44 +8204,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "2f513bd89f00",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-09-21",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "fe64c89caa22",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-09-21",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "cd6a02941959",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-09-21",
@@ -7684,6 +8221,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "af0854542ad0",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-09-21",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "55763510803f",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-09-21",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "fdc5d91456c4",
@@ -7725,23 +8300,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "69124b1a2e55",
+      "id": "ff2c9c34fd07",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-09-24",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "978399640878",
@@ -7801,44 +8376,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "a0238b6eb69b",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-09-28",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "41c57a0731b4",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-09-28",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "fdb7cb4a1243",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-09-28",
@@ -7856,6 +8393,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "d44866a58697",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-09-28",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "6a75005433ee",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-09-28",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "105ba014bd8f",
@@ -7897,23 +8472,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "39a8dd51f2ea",
+      "id": "86d1f7e48962",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-10-01",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "e5a3a22613ae",
@@ -7973,44 +8548,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "839718cea753",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-10-05",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "d0998e54b710",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-10-05",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "b2397dd0ac1d",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-10-05",
@@ -8028,6 +8565,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "600b97055a0d",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-10-05",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "a61aa2147189",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-10-05",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "31c89c16a486",
@@ -8069,23 +8644,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "94c7cc6da112",
+      "id": "96b104285670",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-10-08",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "5aa46ff23d95",
@@ -8145,44 +8720,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "5a6218bf4e84",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-10-12",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "81b31b2f1459",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-10-12",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "c14858624ad9",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-10-12",
@@ -8200,6 +8737,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "826943065879",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-10-12",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "25a60b44aefe",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-10-12",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "cbea2d1182f9",
@@ -8241,23 +8816,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "a34a839717d6",
+      "id": "2adf63436810",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-10-15",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "6b3fa5a45cad",
@@ -8317,44 +8892,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "18dbb80a2ee3",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-10-19",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "e4ef71c0757a",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-10-19",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "c7eb8b4d757d",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-10-19",
@@ -8372,6 +8909,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "ba0612dd7f11",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-10-19",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "02f14a56ff73",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-10-19",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "a093a17d6472",
@@ -8413,23 +8988,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "799ac4b2bc0c",
+      "id": "f0e2ee60a6c6",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-10-22",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "c80b5d660966",
@@ -8489,44 +9064,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "75cc53e7e27d",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-10-26",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "82a2bf31401f",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-10-26",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "40f974483aa5",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-10-26",
@@ -8544,6 +9081,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "322cf00f588f",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-10-26",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "bbf656ad07a9",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-10-26",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "30c667251d68",
@@ -8585,23 +9160,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "f4c255edad2f",
+      "id": "572bea1a9b62",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-10-29",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "0a0b04d78e65",
@@ -8661,44 +9236,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "7aebe2fe3036",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-11-02",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "ab9fd976f266",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-11-02",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "872357964ec6",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-11-02",
@@ -8716,6 +9253,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "1c925a954839",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-11-02",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "8c41b3dca77b",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-11-02",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "6efa7c4ef308",
@@ -8757,23 +9332,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "95d89379b2c5",
+      "id": "450ae0af5c19",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-11-05",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "5130917a8f79",
@@ -8833,44 +9408,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "f8894306c65d",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-11-09",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "4f3d5dcf666d",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-11-09",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "07ec37df870f",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-11-09",
@@ -8888,6 +9425,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "9d1bcb2b02d9",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-11-09",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "b7778c894122",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-11-09",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "04de4157a30f",
@@ -8929,23 +9504,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "f0a6abf56059",
+      "id": "8645ca55f36a",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-11-12",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "3f55c7e8083f",
@@ -9005,44 +9580,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "bcb7ce3fbf33",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-11-16",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "95a5574804ac",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-11-16",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "04c3b6fca689",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-11-16",
@@ -9060,6 +9597,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "c87424a8960e",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-11-16",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "412ef1f8c92a",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-11-16",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "156d032f27a9",
@@ -9101,23 +9676,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "2988f0b0729b",
+      "id": "70caaa74fdd8",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-11-19",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "e72606f73531",
@@ -9177,44 +9752,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "8962e5f29fa8",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-11-23",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "ab172cb022a0",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-11-23",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "acf986d53f45",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-11-23",
@@ -9232,6 +9769,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "a10d28c371a8",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-11-23",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "6554c33d911c",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-11-23",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "1911b6a2fc4b",
@@ -9273,23 +9848,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "5f1f243ade19",
+      "id": "bc7853b65446",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-11-26",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "82a902b88301",
@@ -9349,44 +9924,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "4c8cc6aa2e1c",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-11-30",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "ad1961cec6fa",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-11-30",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "74f1dbf1d312",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-11-30",
@@ -9404,6 +9941,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "a988846e32ed",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-11-30",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "e79f7d8802c4",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-11-30",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "a2c8a792c456",
@@ -9445,23 +10020,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "0a22c96454ef",
+      "id": "1faac91871a2",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-12-03",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "5a48ad7bb841",
@@ -9521,44 +10096,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "3e157ca2f176",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-12-07",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "3885ad116f8f",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-12-07",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "b6edd26d9518",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-12-07",
@@ -9576,6 +10113,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "8b13558c56b8",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-12-07",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "aceeb0127ef6",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-12-07",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "326790a765f0",
@@ -9617,23 +10192,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "1b1373a4691d",
+      "id": "095ede54561a",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-12-10",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "ba27d85a8b16",
@@ -9693,44 +10268,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "23f34d3ca4e0",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-12-14",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "9a16fb3d9e3d",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-12-14",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "e2771ac96bcc",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-12-14",
@@ -9748,6 +10285,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "d0924ae505b3",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-12-14",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "8d3961542168",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-12-14",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "21cd6671b01b",
@@ -9789,23 +10364,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "7482bab4e8f1",
+      "id": "d412dd1cedf8",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-12-17",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "eab191a224f5",
@@ -9865,44 +10440,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "117837f482d5",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-12-21",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "67bb4fa5c2dc",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-12-21",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "ce7bff08f936",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-12-21",
@@ -9920,6 +10457,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "862de2c45e88",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-12-21",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "7d255eae9a70",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-12-21",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "c3d52c0eefe5",
@@ -9961,23 +10536,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "51024e5014ce",
+      "id": "7649a319bd00",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-12-24",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     },
     {
       "id": "496d99c00cb3",
@@ -10037,44 +10612,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "481540a10cd0",
-      "title": "テレビ朝日『ファンタスティックPARK』",
-      "date": "2027-12-28",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "テレビ朝日",
-      "members": [
-        "全員"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "8582b961b5c9",
-      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
-      "date": "2027-12-28",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週火曜日23:30~24:00\nFM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "44b0c3996b97",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-12-28",
@@ -10092,6 +10629,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』 常规播出",
       "url": "https://www.fmosaka.net/_sites/16783457"
+    },
+    {
+      "id": "880df445f970",
+      "title": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "date": "2027-12-28",
+      "end_date": "",
+      "start_time": "23:30",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM NACK5 / radiko",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』 常规播出",
+      "url": "https://www.nack5.co.jp/"
+    },
+    {
+      "id": "e7fd7626b1c5",
+      "title": "テレビ朝日『ファンタスティックPARK』",
+      "date": "2027-12-28",
+      "end_date": "",
+      "start_time": "25:02",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "Regular 常规节目",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
+      "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
       "id": "e74b62f98256",
@@ -10133,23 +10708,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "1a20b72c2276",
+      "id": "37e0bfc4796a",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-12-31",
       "end_date": "",
-      "start_time": "",
-      "end_time": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
       "timezone": "JST",
       "category": "RADIO",
       "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "source_handle": "Regular 常规节目",
+      "venue": "FM802 / radiko",
       "members": [
         "中島颯太"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "常规固定节目（已自动更新至 2027 年）",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』 常规播出",
+      "url": "https://funky802.com/"
     }
   ]
 };
