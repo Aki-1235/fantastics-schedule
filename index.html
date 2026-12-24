@@ -296,6 +296,8 @@
           <option value="全部">全部分类</option>
           <option value="LIVE">LIVE / 演唱会</option>
           <option value="EVENT">EVENT / 线下活动</option>
+          <option value="DRAMA">DRAMA / 电视剧</option>
+          <option value="MOVIE">MOVIE / 电影</option>
           <option value="TV">TV / 电视节目</option>
           <option value="RADIO">RADIO / 广播</option>
           <option value="RELEASE">RELEASE / 发行</option>
@@ -392,7 +394,8 @@
       </div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
         <select id="editCat">
-          <option value="TV">TV</option><option value="RADIO">RADIO</option><option value="LIVE">LIVE</option>
+          <option value="TV">TV</option><option value="DRAMA">DRAMA (电视剧)</option><option value="MOVIE">MOVIE (电影)</option>
+          <option value="RADIO">RADIO</option><option value="LIVE">LIVE</option>
           <option value="EVENT">EVENT</option><option value="RELEASE">RELEASE</option><option value="MAGAZINE">MAGAZINE</option>
           <option value="GOODS">GOODS</option><option value="WEB">WEB</option><option value="SNS">SNS</option>
         </select>
@@ -11145,7 +11148,7 @@
   <script src="data/schedules.js"></script>
   <script>
     const CAT_COLORS = {
-      LIVE: "#ef4444", EVENT: "#f97316", TV: "#3b82f6", RADIO: "#8b5cf6",
+      LIVE: "#ef4444", EVENT: "#f97316", DRAMA: "#0ea5e9", MOVIE: "#a855f7", TV: "#3b82f6", RADIO: "#8b5cf6",
       MAGAZINE: "#eab308", GOODS: "#ec4899", RELEASE: "#10b981", WEB: "#dc2626", SNS: "#6366f1"
     };
     const WEEKDAYS = ["日", "一", "二", "三", "四", "五", "六"];

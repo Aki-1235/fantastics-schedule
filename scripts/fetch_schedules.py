@@ -52,18 +52,22 @@ def detect_members(text: str, members: List[str]) -> List[str]:
 
 def detect_category(text: str) -> str:
     t = unicodedata.normalize("NFKC", text).upper()
-    if any(k in t for k in ["TV", "テレビ", "放送", "生放送", "ドラマ", "特番", "NTV", "TBS", "フジ", "テレ朝", "NHK", "Mステ", "ミュージックステーション", "DAYDAY", "NIPPON TV", "YOMIURI TV"]):
+    if any(k in t for k in ["ドラマ", "木ドラ", "月9", "火ドラ", "水ドラ", "金ドラ", "土ドラ", "日9", "大河", "連続テレビ小説", "DRAMA"]):
+        return "DRAMA"
+    if any(k in t for k in ["映画", "劇場版", "ロードショー", "MOVIE", "シネマ"]):
+        return "MOVIE"
+    if any(k in t for k in ["LIVE", "TOUR", "公演", "CONCERT", "FES", "フェス", "ファンミ", "FANMEETING", "FANTIME", "アリーナ", "ドーム", "対バン"]):
+        return "LIVE"
+    if any(k in t for k in ["リリースイベント", "発売記念イベント", "写真展", "展覧会", "展示", "イベント", "EVENT", "ハイタッチ", "お渡し会", "舞台挨拶", "トークショー", "発表会", "点灯式", "公開収録", "公開録音", "ブランド"]):
+        return "EVENT"
+    if any(k in t for k in ["TV", "テレビ", "放送", "生放送", "特番", "NTV", "TBS", "フジ", "テレ朝", "NHK", "Mステ", "ミュージックステーション", "DAYDAY", "NIPPON TV", "YOMIURI TV"]):
         return "TV"
     if any(k in t for k in ["RADIO", "ラジオ", "FM", "RADIKO"]):
         return "RADIO"
-    if any(k in t for k in ["リリースイベント", "発売記念イベント", "写真展", "展覧会", "展示", "イベント", "EVENT", "ハイタッチ", "お渡し会", "舞台挨拶", "トークショー"]):
-        return "EVENT"
     if any(k in t for k in ["屋外広告", "広告"]):
         return "SNS"
     if any(k in t for k in ["RELEASE", "SINGLE", "ALBUM", "発売", "リリース", "配信", "MV", "PRE-SAVE", "DVD", "BLU-RAY"]):
         return "RELEASE"
-    if any(k in t for k in ["LIVE", "TOUR", "公演", "CONCERT", "FES", "アリーナ", "ドーム"]):
-        return "LIVE"
     if any(k in t for k in ["GOODS", "グッズ", "抽選", "販売", "POPUP", "POP-UP", "コラボ"]):
         return "GOODS"
     if any(k in t for k in ["MAGAZINE", "雑誌", "表紙", "掲載", "写真集", "BOOKS", "GL-9"]):
@@ -252,11 +256,12 @@ def extract_clean_title(text: str, members: List[str]) -> str:
             continue
         content_lines.append(s)
 
-    # 0. 特殊场景优先：广播编号标题 / 屋外广告 / 演唱会DVD
+    # 0. 特殊场景优先：广播 【...】 标题 / 屋外广告 / 演唱会DVD
     joined_norm = clean_x_noise(text)
-    m_radio_hdr = re.search(r"(【[^】]*(?:FANTASTIC RADIO|ぼっちマイク|DESIGN YOUR FANTASTIC FUTURE)[^】]*】)", joined_norm, re.IGNORECASE)
-    if m_radio_hdr:
-        return m_radio_hdr.group(1).strip()
+    if detect_category(joined_norm) == "RADIO":
+        m_radio_hdr = re.search(r"(【[^】]{4,60}】)", joined_norm)
+        if m_radio_hdr and not any(g in m_radio_hdr.group(1) for g in ["お知らせ", "出演情報", "放送情報", "ラジオ"]):
+            return m_radio_hdr.group(1).strip()
     if "屋外広告" in joined_norm and "Spotify" in joined_norm:
         m_ep = re.search(r"(1st\s*EP\s*[『「][^』」]+[』」])", joined_norm)
         return f"Spotify屋外広告 {m_ep.group(1)}" if m_ep else "Spotify屋外広告"
@@ -832,6 +837,55 @@ def fetch_fc_schedule(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
     return events
 
 
+def fetch_bangumi_special(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """仅抓取 bangumi.org 上节目名为 'FANTASTICS スペシャル' 且内容含 'メッセージ' 的节目。"""
+    url = cfg.get("bangumi_url", "")
+    if not url:
+        return []
+    members = cfg["members"]
+    now_jst = datetime.now(JST)
+    events: List[Dict[str, Any]] = []
+    print(f"[Music Japan / 番组表] 正在读取 {url} ...")
+    try:
+        page.goto(url, wait_until="domcontentloaded", timeout=25000)
+        time.sleep(2)
+        items = page.locator("li, tr, article, .program_list > div, .list > div")
+        count = min(items.count(), 80)
+        seen = set()
+        for i in range(count):
+            raw = unicodedata.normalize("NFKC", items.nth(i).inner_text() or "").strip()
+            if not raw or raw in seen:
+                continue
+            if "FANTASTICS スペシャル" not in raw or "メッセージ" not in raw:
+                continue
+            seen.add(raw)
+            date_str, end_date_str, start_time, end_time = parse_jp_datetime(raw, now_jst)
+            if not date_str:
+                continue
+            title = "FANTASTICS スペシャル"
+            events.append({
+                "id": make_event_id("bangumi", date_str, f"{title}|{start_time}"),
+                "title": title,
+                "date": date_str,
+                "end_date": end_date_str,
+                "start_time": start_time,
+                "end_time": end_time,
+                "timezone": "JST",
+                "category": "TV",
+                "source": "official",
+                "source_handle": "bangumi.org",
+                "venue": detect_venue(raw),
+                "members": detect_members(raw, members),
+                "details": clean_x_noise(raw)[:120],
+                "description": clean_x_noise(raw, keep_newlines=True)[:400],
+                "url": url,
+            })
+        print(f"  -> 提取出 {len(events)} 条符合条件(FANTASTICS スペシャル + メッセージ)的节目")
+    except Exception as e:
+        print(f"[Music Japan / 番组表] 读取失败: {e}")
+    return events
+
+
 def fetch_x_and_ig_with_playwright(cfg: Dict[str, Any], visible: bool = False) -> List[Dict[str, Any]]:
     if not AUTH_DIR.exists():
         print("[提示] 未找到本地登录态 (.auth/browser_profile)，跳过 X / Instagram 抓取。")
@@ -847,9 +901,10 @@ def fetch_x_and_ig_with_playwright(cfg: Dict[str, Any], visible: bool = False) -
         ctx = launch_browser_context(p, headless=not visible)
         page = ctx.new_page()
 
-        # 0. 抓取官网新闻与 FC 日程
+        # 0. 抓取官网新闻、FC 日程与 bangumi.org 节目表
         collected.extend(fetch_tribe_mobile_news(page, cfg))
         collected.extend(fetch_fc_schedule(page, cfg))
+        collected.extend(fetch_bangumi_special(page, cfg))
 
         # 1. 抓取指定 X 账号
         for acc in cfg.get("x_accounts", []):
@@ -1002,6 +1057,15 @@ def merge_and_save(new_events: List[Dict[str, Any]]):
     if not merged:
         print("本次未抓取到新日程，保留现有 schedules.json。")
         return
+
+    # 电视剧 (DRAMA) 若未指定结束日期，默认从首播日期起持续 3 个月 (90 天)
+    for ev in merged.values():
+        if ev.get("category") == "DRAMA" and not ev.get("end_date") and ev.get("date"):
+            try:
+                start_d = datetime.strptime(ev["date"], "%Y-%m-%d").date()
+                ev["end_date"] = (start_d + timedelta(days=90)).strftime("%Y-%m-%d")
+            except Exception:
+                pass
 
     # 跨渠道统一去重（标题高度相似 / 包含，或同日同台同档期 -> 只保留 1 条）
     deduped: List[Dict[str, Any]] = []
