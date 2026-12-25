@@ -1,6 +1,6 @@
 window.FANTASTICS_SCHEDULES = {
   "group": "FANTASTICS from EXILE TRIBE",
-  "last_updated": "2026-12-25T15:17:05+09:00",
+  "last_updated": "2026-12-25T15:42:26+09:00",
   "is_demo_data": false,
   "excluded_ids": [],
   "events": [
@@ -82,7 +82,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "dd8086237012",
-      "title": "『anan 2522号』",
+      "title": "『anan』2026/12/09号 No.2522増刊 スペシャルエディション",
       "date": "2026-12-02",
       "end_date": "",
       "start_time": "",
@@ -93,10 +93,10 @@ window.FANTASTICS_SCHEDULES = {
       "source_handle": "FANTASTICS FC",
       "venue": "",
       "members": [
-        "全員"
+        "八木勇征"
       ],
-      "details": "",
-      "description": "『anan 2522号』",
+      "details": "掲載:八木勇征",
+      "description": "12/2(水)\n『anan』2026/12/09号 No.2522増刊 スペシャルエディション\n掲載:八木勇征",
       "url": "https://ananweb.jp/"
     },
     {
@@ -682,25 +682,6 @@ window.FANTASTICS_SCHEDULES = {
       "details": "出演:FANTASTICS",
       "description": "テレビ朝日『ファンタスティックPARK』",
       "url": "https://www.tv-asahi.co.jp/fantastics-park/"
-    },
-    {
-      "id": "56bd83eb9336",
-      "title": "『anan』2026/12/09号 No.2522増刊 スペシャルエディション",
-      "date": "2026-12-09",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "MAGAZINE",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "八木勇征"
-      ],
-      "details": "",
-      "description": "12/2(水)\n『anan』2026/12/09号 No.2522増刊 スペシャルエディション\n掲載:八木勇征",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
       "id": "b60eb2161559",

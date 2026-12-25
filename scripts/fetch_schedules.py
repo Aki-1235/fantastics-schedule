@@ -102,6 +102,8 @@ def parse_jp_datetime(text: str, fallback_dt: datetime) -> Tuple[Optional[str], 
     若未明确提到未来日程日期，则仅在文本像「出演/放送/配信/発売/公開」预告时回退到发帖日期，否则返回 None（过滤纯日常晒照）。
     """
     text = unicodedata.normalize("NFKC", text)
+    # 排除杂志刊号（如 2026/12/09号、12/9号、12月9日号），避免被误识别为发售日期
+    date_text = re.sub(r"(?:20\d{2}\s*[年/\-\.]\s*)?\d{1,2}\s*[月/\-\.]\s*\d{1,2}\s*日?\s*号", " ", text)
     year = fallback_dt.year
     date_str: Optional[str] = None
     end_date_str: str = ""
@@ -109,13 +111,13 @@ def parse_jp_datetime(text: str, fallback_dt: datetime) -> Tuple[Optional[str], 
     # 优先匹配跨日区间，如 12/25(金)10:00〜1/11(月・祝)23:59
     m_date_range = re.search(
         r"(?<!\d)(\d{1,2})\s*[月/]\s*(\d{1,2})\s*日?(?:\s*[\(（][^\)）]+[\)）])?(?:\s*\d{1,2}:\d{2})?\s*[〜~\-−–]\s*(\d{1,2})\s*[月/]\s*(\d{1,2})\s*日?",
-        text,
+        date_text,
     )
     # 匹配 2026年12月25日 或 26/12/15 (两位年份) 或 12月25日 或 12/25 或 12.25(金)
-    m_ymd = re.search(r"(20\d{2})\s*[年/\-\.]\s*(\d{1,2})\s*[月/\-\.]\s*(\d{1,2})\s*日?", text)
-    m_2digit_ymd = re.search(r"(?<!\d)(2[5-9])\s*/\s*(\d{1,2})\s*/\s*(\d{1,2})(?!\d)", text)
-    m_md = re.search(r"(?<!\d)(\d{1,2})\s*[月/]\s*(\d{1,2})\s*日?", text)
-    m_dot_md = re.search(r"(?<!\d)(\d{1,2})\.(\d{1,2})\s*[\(（][月火水木金土日]", text)
+    m_ymd = re.search(r"(20\d{2})\s*[年/\-\.]\s*(\d{1,2})\s*[月/\-\.]\s*(\d{1,2})\s*日?", date_text)
+    m_2digit_ymd = re.search(r"(?<!\d)(2[5-9])\s*/\s*(\d{1,2})\s*/\s*(\d{1,2})(?!\d)", date_text)
+    m_md = re.search(r"(?<!\d)(\d{1,2})\s*[月/]\s*(\d{1,2})\s*日?", date_text)
+    m_dot_md = re.search(r"(?<!\d)(\d{1,2})\.(\d{1,2})\s*[\(（][月火水木金土日]", date_text)
     if m_date_range:
         m1, d1, m2, d2 = int(m_date_range.group(1)), int(m_date_range.group(2)), int(m_date_range.group(3)), int(m_date_range.group(4))
         if 1 <= m1 <= 12 and 1 <= d1 <= 31 and 1 <= m2 <= 12 and 1 <= d2 <= 31:
