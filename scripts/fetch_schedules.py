@@ -52,12 +52,15 @@ def detect_members(text: str, members: List[str]) -> List[str]:
 
 def detect_category(text: str) -> str:
     t = unicodedata.normalize("NFKC", text).upper()
+    if any(k in t for k in ["FANTASTIC RADIO", "ファンラジ", "ぼっちマイク", "DESIGN YOUR FANTASTIC FUTURE", "WADAX RADIO"]):
+        return "RADIO"
     if any(k in t for k in ["DAYDAY", "Mステ", "ミュージックステーション", "CDTV", "ジョブチューン", "有吉ゼミ", "ファンタスティックPARK"]):
         return "TV"
     if any(k in t for k in ["抽選", "先行受付", "先行抽選", "チケットトレード", "エントリー受付", "当落", "シリアル応募", "観覧募集"]):
         return "LOTTERY"
-    # 物贩 / 周边 / PHOTO贩售 / 扭蛋 / POP-UP / ETS 线上贩售优先于 LIVE / EVENT / MAGAZINE（避免“LIVE PHOTO販売”“写真展グッズ”“GL-9グッズEC販売”被误判）
-    if any(k in t for k in [
+    # 物贩 / 周边 / PHOTO贩售 / 扭蛋 / POP-UP / ETS 线上贩售优先于 LIVE / EVENT / MAGAZINE（排除“番組グッズプレ”这类抽奖赠品）
+    t_no_giveaway = t.replace("グッズプレ", "")
+    if any(k in t_no_giveaway for k in [
         "GOODS", "グッズ", "物販", "PHOTO販売", "PHOTO発売", "TRIBE PHOTO", "TRIBEPHOTO",
         "CAPSULE", "カプセル", "受注販売", "事後販売", "EC販売", "グッズ販売", "販売決定", "販売スタート",
         "POPUP", "POP-UP", "ポップアップ", "EXILE TRIBE STATION", "トラステ", "ONLINE STORE",
@@ -287,7 +290,7 @@ def extract_clean_title(text: str, members: List[str]) -> str:
     # 0. 特殊场景优先：广播 【...】 标题 / 屋外广告 / 演唱会DVD
     joined_norm = clean_x_noise(text)
     if detect_category(joined_norm) == "RADIO":
-        m_radio_hdr = re.search(r"(【[^】]{4,60}】)", joined_norm)
+        m_radio_hdr = re.search(r"【([^】]{4,60})】", joined_norm)
         if m_radio_hdr and not any(g in m_radio_hdr.group(1) for g in ["お知らせ", "出演情報", "放送情報", "ラジオ"]):
             return m_radio_hdr.group(1).strip()
     if "屋外広告" in joined_norm and "Spotify" in joined_norm:
@@ -1425,6 +1428,12 @@ def extract_core_quotes(s: str) -> List[str]:
 def is_same_event(a: Dict[str, Any], b: Dict[str, Any]) -> bool:
     if a.get("date") != b.get("date"):
         return False
+    # 同日昼/夜两场 LIVE（开演时间不同）不合并
+    if a.get("category") == "LIVE" and b.get("category") == "LIVE":
+        ta = time_to_minutes(a.get("start_time", ""))
+        tb = time_to_minutes(b.get("start_time", ""))
+        if ta is not None and tb is not None and abs(ta - tb) >= 60:
+            return False
     na = norm_for_compare(a.get("title", ""))
     nb = norm_for_compare(b.get("title", ""))
     if na and nb:
