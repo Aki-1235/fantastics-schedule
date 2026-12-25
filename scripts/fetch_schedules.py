@@ -652,9 +652,10 @@ def parse_media_summary_page(body_text: str, detail_url: str, members: List[str]
                 wd = wd_map[m_weekly.group(1)]
                 _, _, start_time, end_time = parse_jp_datetime(sb, fallback_dt)
                 title = extract_clean_title(sb, members)
-                cat = section_cat or detect_category(sb)
+                cat = "DRAMA" if detect_category(sb) == "DRAMA" else (section_cat or detect_category(sb))
                 cur = fallback_dt.date()
-                until_day = datetime(2027, 12, 31).date()
+                # 日剧按一季（约 11 周）展开，常规综艺/广播展开至 2027 年底
+                until_day = (cur + timedelta(days=77)) if cat == "DRAMA" else datetime(2027, 12, 31).date()
                 while cur <= until_day:
                     if cur.weekday() == wd:
                         d_str = cur.strftime("%Y-%m-%d")
@@ -1417,6 +1418,10 @@ def norm_for_compare(s: str) -> str:
     return re.sub(r"[\s\.。、,!！?？「」『』()（）#【】\[\]〜~\-]", "", unicodedata.normalize("NFKC", s).lower())
 
 
+def extract_core_quotes(s: str) -> List[str]:
+    return [norm_for_compare(m) for m in re.findall(r"[『「]([^』」]{4,40})[』」]", s) if len(norm_for_compare(m)) >= 5]
+
+
 def is_same_event(a: Dict[str, Any], b: Dict[str, Any]) -> bool:
     if a.get("date") != b.get("date"):
         return False
@@ -1427,6 +1432,15 @@ def is_same_event(a: Dict[str, Any], b: Dict[str, Any]) -> bool:
             return True
         if SequenceMatcher(None, na, nb).ratio() >= 0.72:
             return True
+        # 同日且包含相同的书名号核心活动/剧名（如「超東京拡張展2.0」「ダウト -15年目の復讐-」）视为同一事件
+        qa = extract_core_quotes(a.get("title", ""))
+        qb = extract_core_quotes(b.get("title", ""))
+        for q in qa:
+            if q in nb:
+                return True
+        for q in qb:
+            if q in na:
+                return True
     if a.get("category") in ("TV", "RADIO") and a.get("category") == b.get("category"):
         if a.get("venue") and a.get("venue") == b.get("venue"):
             ta = time_to_minutes(a.get("start_time", ""))
@@ -1462,14 +1476,58 @@ def merge_and_save(new_events: List[Dict[str, Any]]):
         print("本次未抓取到新日程，保留现有 schedules.json。")
         return
 
-    # 电视剧 (DRAMA) 若未指定结束日期，默认从首播日期起持续 3 个月 (90 天)
+    # 电视剧 (DRAMA) 规则：
+    # 1) 不设为 90 天连续跨日 end_date，改为按“每周固定星期几”播出一季（约 11 集）；
+    # 2) 若检测到某部剧在某日标注了「最終話 / 最終回」，自动截断该日期之后所有自动展开的集数。
+    drama_final_dates: Dict[str, str] = {}
     for ev in merged.values():
-        if ev.get("category") == "DRAMA" and not ev.get("end_date") and ev.get("date"):
-            try:
-                start_d = datetime.strptime(ev["date"], "%Y-%m-%d").date()
-                ev["end_date"] = (start_d + timedelta(days=90)).strftime("%Y-%m-%d")
-            except Exception:
-                pass
+        hay = f"{ev.get('title', '')} {ev.get('details', '')} {ev.get('description', '')}"
+        if any(k in hay for k in ["最終話", "最終回"]) and ev.get("date"):
+            for q in extract_core_quotes(ev.get("title", "")):
+                if q not in drama_final_dates or ev["date"] < drama_final_dates[q]:
+                    drama_final_dates[q] = ev["date"]
+
+    # 清除所有 DRAMA 的误设跨日 end_date，并删除已完结日剧在最終話之后的自动展开条目
+    drama_seeds: Dict[str, Dict[str, Any]] = {}
+    for eid in list(merged.keys()):
+        ev = merged[eid]
+        if ev.get("category") == "DRAMA" or "ドラマ" in ev.get("title", ""):
+            if ev.get("category") == "DRAMA":
+                ev["end_date"] = ""
+            n_title = norm_for_compare(ev.get("title", ""))
+            cut_date = None
+            for q, fd in drama_final_dates.items():
+                if q in n_title:
+                    cut_date = fd
+                    break
+            if cut_date and ev.get("date", "") > cut_date:
+                del merged[eid]
+                continue
+            if ev.get("category") == "DRAMA" and not cut_date and ev.get("date"):
+                # 记录每部尚未完结新剧的最早首播集，用于按周展开一季（11集）
+                key = n_title
+                if key not in drama_seeds or ev["date"] < drama_seeds[key]["date"]:
+                    drama_seeds[key] = ev
+
+    for seed in drama_seeds.values():
+        try:
+            start_d = datetime.strptime(seed["date"], "%Y-%m-%d").date()
+        except Exception:
+            continue
+        # 若该剧目前仅有首播 1 集（如新番日剧），按同星期展开 11 集（一季）
+        same_drama_dates = [e["date"] for e in merged.values() if norm_for_compare(e.get("title", "")) == norm_for_compare(seed["title"])]
+        if len(same_drama_dates) == 1 and "大河ドラマ" not in seed.get("title", ""):
+            for wk in range(1, 11):
+                ep_d = (start_d + timedelta(days=7 * wk)).strftime("%Y-%m-%d")
+                ep_id = make_event_id("drama_weekly", ep_d, seed["title"])
+                if ep_id in excluded_ids or ep_id in merged:
+                    continue
+                ep = dict(seed)
+                ep["id"] = ep_id
+                ep["date"] = ep_d
+                ep["end_date"] = ""
+                ep["details"] = (seed.get("details") or "") + (" ・" if seed.get("details") else "") + f"每周固定播出（第{wk + 1}周 / 共一季）"
+                merged[ep_id] = ep
 
     # 跨渠道统一去重（标题高度相似 / 包含，或同日同台同档期 -> 只保留 1 条）
     deduped: List[Dict[str, Any]] = []
