@@ -72,7 +72,7 @@ def detect_category(text: str) -> str:
     # 杂志/封面/几月号优先判为 MAGAZINE（避免因正文含「発売」被判为唱片 RELEASE）
     if any(k in t for k in ["MAGAZINE", "雑誌", "表紙", "バックカバー", "巻頭", "巻末", "月号", "合併号", "増刊", "写真集", "BOOKS", "GL-9", "B-PASS", "BPASS", "JUNON", "ANAN", "PASH", "サンデー毎日"]):
         return "MAGAZINE"
-    if any(k in t for k in ["STATIONHEAD", "リスニングパーティ", "YOUTUBE", "生配信", "ABEMA", "CL", "TVER"]):
+    if any(k in t for k in ["STATIONHEAD", "リスニングパーティ", "YOUTUBE", "生配信", "ABEMA", "CL", "TVER", "AR WEB", "WEB", "インタビュー", "記事", "前編", "後編", "ENCORE"]):
         return "WEB"
     if any(k in t for k in ["ドラマ", "木ドラ", "月9", "火ドラ", "水ドラ", "金ドラ", "土ドラ", "日9", "大河", "連続テレビ小説", "DRAMA"]):
         return "DRAMA"
@@ -149,13 +149,17 @@ def parse_jp_datetime(text: str, fallback_dt: datetime) -> Tuple[Optional[str], 
     schedule_kw = [
         "出演", "生出演", "ゲスト", "放送", "生放送", "配信", "生配信",
         "発売", "リリース", "公開", "解禁", "開催", "公演", "開場", "開演",
-        "スタート", "開始", "ON AIR", "O.A", "OA"
+        "スタート", "開始", "ON AIR", "O.A", "OA",
+        "インタビュー", "記事", "前編", "後編", "ar web", "WEB"
     ]
+    web_pub_kw = ["インタビュー", "記事", "前編", "後編", "ar web", "公開中", "記事公開"]
     if not date_str:
         if any(k in text for k in schedule_kw):
             if "明日" in text:
                 date_str = (fallback_dt + timedelta(days=1)).strftime("%Y-%m-%d")
             elif "本日" in text or "今夜" in text or "今日" in text:
+                date_str = fallback_dt.strftime("%Y-%m-%d")
+            elif any(k.lower() in text.lower() for k in web_pub_kw):
                 date_str = fallback_dt.strftime("%Y-%m-%d")
         if not date_str:
             return None, "", "", ""
@@ -835,8 +839,15 @@ def parse_live_tour_page(body_text: str, detail_url: str, members: List[str], de
     i = 0
     while i < len(lines):
         ln = lines[i]
-        m_pref = re.match(r"^[\[【]([^\]】]{2,10})[\]】]$", ln)
-        if m_pref and not any(k in m_pref.group(1) for k in ["テレビ", "ラジオ", "雑誌", "注意", "詳細", "料金", "チケット"]):
+        m_pref_venue = re.match(r"^[\[【]([^\]】]{2,6})[\]】]\s+(.+)$", ln)
+        if m_pref_venue and not any(k in m_pref_venue.group(1) for k in ["テレビ", "ラジオ", "雑誌", "注意", "詳細", "料金", "チケット", "公演", "スケジュール", "全席", "お問"]):
+            current_pref = m_pref_venue.group(1).strip()
+            current_venue = m_pref_venue.group(2).replace("★追加公演★", "").strip()
+            i += 1
+            continue
+
+        m_pref = re.match(r"^[\[【]([^\]】]{2,6})[\]】]$", ln)
+        if m_pref and not any(k in m_pref.group(1) for k in ["テレビ", "ラジオ", "雑誌", "注意", "詳細", "料金", "チケット", "公演", "スケジュール", "全席", "お問"]):
             current_pref = m_pref.group(1).strip()
             i += 1
             continue
@@ -1322,7 +1333,9 @@ def fetch_x_and_ig_with_playwright(cfg: Dict[str, Any], visible: bool = False) -
             try:
                 page.goto(url, wait_until="domcontentloaded", timeout=25000)
                 time.sleep(3)
-                collected.extend(extract_x_tweets_from_page(page, "X Tag检索", members, limit=10))
+                page.mouse.wheel(0, 1200)
+                time.sleep(1.2)
+                collected.extend(extract_x_tweets_from_page(page, "X Tag检索", members, limit=20))
             except Exception as e:
                 print(f"[X 搜索] 失败: {e}")
 

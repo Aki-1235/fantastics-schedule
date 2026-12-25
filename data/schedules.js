@@ -1,9 +1,29 @@
 window.FANTASTICS_SCHEDULES = {
   "group": "FANTASTICS from EXILE TRIBE",
-  "last_updated": "2026-12-25T15:51:54+09:00",
+  "last_updated": "2026-12-25T16:15:26+09:00",
   "is_demo_data": false,
   "excluded_ids": [],
   "events": [
+    {
+      "id": "de9659eb82f3",
+      "title": "ワンエン",
+      "date": "2026-11-28",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "x",
+      "source_handle": "X Tag检索",
+      "venue": "",
+      "members": [
+        "八木勇征",
+        "中島颯太"
+      ],
+      "details": "11月28日発売",
+      "description": "//\n11月28日発売\n別冊カドカワScene 19|x.gd/izb42\n\\\\\n🔻表紙\n#八木勇征 × #中島颯太 #FANTASTICS\n🔻裏表紙\nONE N’ ONLY #ワンエン #ONENONLY\n#神木隆之介 #ゴジラマイナスゼロ\n#鈴木伸之 × #柏木悠 #超特急 #羊の皮を着たケモノ\n#水瀬いのり #melody_flag #吉村界人",
+      "url": "https://x.com/betsukado_scene/status/2125559048741544246/photo/1"
+    },
     {
       "id": "2afd46bb5f8c",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
@@ -20,7 +40,7 @@ window.FANTASTICS_SCHEDULES = {
         "全員"
       ],
       "details": "出演:FANTASTICSメンバー(週替わり)",
-      "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
+      "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』\n出演:FANTASTICSメンバー(週替わり)",
       "url": "https://www.fmosaka.net/_ct/17224312"
     },
     {
@@ -39,7 +59,7 @@ window.FANTASTICS_SCHEDULES = {
         "佐藤大樹"
       ],
       "details": "出演:佐藤大樹",
-      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
       "url": "https://www.nack5.co.jp/program/bocchi/"
     },
     {
@@ -58,7 +78,7 @@ window.FANTASTICS_SCHEDULES = {
         "全員"
       ],
       "details": "出演:FANTASTICS",
-      "description": "テレビ朝日『ファンタスティックPARK』",
+      "description": "テレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS",
       "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
@@ -82,7 +102,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "dd8086237012",
-      "title": "『anan』2026/12/09号 No.2522増刊 スペシャルエディション",
+      "title": "『anan 2522号』",
       "date": "2026-12-02",
       "end_date": "",
       "start_time": "",
@@ -93,11 +113,30 @@ window.FANTASTICS_SCHEDULES = {
       "source_handle": "FANTASTICS FC",
       "venue": "",
       "members": [
+        "全員"
+      ],
+      "details": "",
+      "description": "『anan 2522号』\nスペシャルエディション版表紙:八木勇征",
+      "url": "https://ananweb.jp/"
+    },
+    {
+      "id": "ace1a5862def",
+      "title": "『anan』2026/12/09号 No.2522増刊 スペシャルエディション",
+      "date": "2026-12-02",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
         "八木勇征"
       ],
-      "details": "掲載:八木勇征",
+      "details": "",
       "description": "12/2(水)\n『anan』2026/12/09号 No.2522増刊 スペシャルエディション\n掲載:八木勇征",
-      "url": "https://ananweb.jp/"
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
       "id": "93eed33559eb",
@@ -153,7 +192,7 @@ window.FANTASTICS_SCHEDULES = {
         "全員"
       ],
       "details": "",
-      "description": "『FOD ORIGINAL SHOWCASE 26-27』",
+      "description": "『FOD ORIGINAL SHOWCASE 26-27』\n登壇:木村慧人",
       "url": "https://news.fod.fujitv.co.jp/article/15002"
     },
     {
@@ -198,11 +237,11 @@ window.FANTASTICS_SCHEDULES = {
       "id": "4bc212d54f77",
       "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
       "date": "2026-12-03",
-      "end_date": "",
+      "end_date": "2027-03-03",
       "start_time": "23:59",
       "end_time": "24:54",
       "timezone": "JST",
-      "category": "TV",
+      "category": "DRAMA",
       "source": "official",
       "source_handle": "FANTASTICS FC",
       "venue": "日本テレビ",
@@ -211,7 +250,7 @@ window.FANTASTICS_SCHEDULES = {
         "木村慧人"
       ],
       "details": "出演:佐藤大樹、木村慧人",
-      "description": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
+      "description": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
       "url": "https://www.ytv.co.jp/doubt/"
     },
     {
@@ -222,7 +261,7 @@ window.FANTASTICS_SCHEDULES = {
       "start_time": "",
       "end_time": "",
       "timezone": "JST",
-      "category": "SNS",
+      "category": "OTHER",
       "source": "official",
       "source_handle": "FANTASTICS FC",
       "venue": "CL",
@@ -281,7 +320,7 @@ window.FANTASTICS_SCHEDULES = {
       "start_time": "",
       "end_time": "",
       "timezone": "JST",
-      "category": "SNS",
+      "category": "ANNIVERSARY",
       "source": "official",
       "source_handle": "FANTASTICS FC",
       "venue": "",
@@ -642,7 +681,7 @@ window.FANTASTICS_SCHEDULES = {
         "全員"
       ],
       "details": "出演:FANTASTICSメンバー(週替わり)",
-      "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
+      "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』\n出演:FANTASTICSメンバー(週替わり)",
       "url": "https://www.fmosaka.net/_ct/17224312"
     },
     {
@@ -661,7 +700,7 @@ window.FANTASTICS_SCHEDULES = {
         "佐藤大樹"
       ],
       "details": "出演:佐藤大樹",
-      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
       "url": "https://www.nack5.co.jp/program/bocchi/"
     },
     {
@@ -680,7 +719,7 @@ window.FANTASTICS_SCHEDULES = {
         "全員"
       ],
       "details": "出演:FANTASTICS",
-      "description": "テレビ朝日『ファンタスティックPARK』",
+      "description": "テレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS",
       "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
@@ -738,7 +777,7 @@ window.FANTASTICS_SCHEDULES = {
         "全員"
       ],
       "details": "",
-      "description": "『encore』",
+      "description": "『encore』\n掲載:世界、佐藤大樹、澤本夏輝、中島颯太",
       "url": "https://e.usen.com/interview/interview-original/fantastics-echoes.html"
     },
     {
@@ -765,11 +804,11 @@ window.FANTASTICS_SCHEDULES = {
       "id": "f3ce44e4ceef",
       "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
       "date": "2026-12-10",
-      "end_date": "",
+      "end_date": "2027-03-10",
       "start_time": "23:59",
       "end_time": "24:54",
       "timezone": "JST",
-      "category": "TV",
+      "category": "DRAMA",
       "source": "official",
       "source_handle": "FANTASTICS FC",
       "venue": "日本テレビ",
@@ -778,7 +817,7 @@ window.FANTASTICS_SCHEDULES = {
         "木村慧人"
       ],
       "details": "出演:佐藤大樹、木村慧人",
-      "description": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
+      "description": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
       "url": "https://www.ytv.co.jp/doubt/"
     },
     {
@@ -857,7 +896,7 @@ window.FANTASTICS_SCHEDULES = {
         "中島颯太"
       ],
       "details": "出演:中島颯太",
-      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
       "url": "https://funky802.com/future/"
     },
     {
@@ -942,11 +981,11 @@ window.FANTASTICS_SCHEDULES = {
       "id": "86265f3882ce",
       "title": "NHK 大河ドラマ『豊臣兄弟』",
       "date": "2026-12-13",
-      "end_date": "",
+      "end_date": "2027-03-13",
       "start_time": "20:00",
       "end_time": "",
       "timezone": "JST",
-      "category": "TV",
+      "category": "DRAMA",
       "source": "official",
       "source_handle": "FANTASTICS FC",
       "venue": "NHK",
@@ -954,7 +993,7 @@ window.FANTASTICS_SCHEDULES = {
         "中島颯太"
       ],
       "details": "出演:中島颯太",
-      "description": "NHK 大河ドラマ『豊臣兄弟』",
+      "description": "NHK 大河ドラマ『豊臣兄弟』\n出演:中島颯太",
       "url": "https://www.nhk.jp/g/ts/P52L88MYXY/"
     },
     {
@@ -997,6 +1036,26 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "3899f0c94e95",
+      "title": "FM大阪澤本夏輝&八木勇征でお届けする今夜は、「ふつメル📨」 &「ファンタのあるあるあいうえお🎓」 勇征くんの1st EP「Puzzle」より「Just Chaos」ラジオ初OA!🚀 サイン入り番組グッズプレも🎁 #422",
+      "date": "2026-12-15",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "GOODS",
+      "source": "x",
+      "source_handle": "@fanta_radio_851",
+      "venue": "FM大阪",
+      "members": [
+        "澤本夏輝",
+        "八木勇征"
+      ],
+      "details": "",
+      "description": "【26/12/15 FANTASTIC RADIO #422】\n澤本夏輝&八木勇征でお届けする今夜は、「ふつメル📨」 &「ファンタのあるあるあいうえお🎓」 勇征くんの1st EP「Puzzle」より「Just Chaos」ラジオ初OA!🚀 サイン入り番組グッズプレも🎁\n📻radiko ⇒ radiko.jp/share/?t 20261...\n#FANTASTICS #ファンラジ #FM大阪",
+      "url": "https://x.com/fanta_radio_851/status/2132747499043692743"
+    },
+    {
       "id": "2c23c5e69600",
       "title": "FM大阪12/15(火)の放送にて実施しましたプレゼント「サイン入りクリアポーチ」へのたくさんのエントリー ありがとうございました!",
       "date": "2026-12-15",
@@ -1031,7 +1090,7 @@ window.FANTASTICS_SCHEDULES = {
         "全員"
       ],
       "details": "出演:FANTASTICSメンバー(週替わり)",
-      "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
+      "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』\n出演:FANTASTICSメンバー(週替わり)",
       "url": "https://www.fmosaka.net/_ct/17224312"
     },
     {
@@ -1050,7 +1109,7 @@ window.FANTASTICS_SCHEDULES = {
         "佐藤大樹"
       ],
       "details": "出演:佐藤大樹",
-      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
       "url": "https://www.nack5.co.jp/program/bocchi/"
     },
     {
@@ -1069,7 +1128,7 @@ window.FANTASTICS_SCHEDULES = {
         "全員"
       ],
       "details": "出演:FANTASTICS",
-      "description": "テレビ朝日『ファンタスティックPARK』",
+      "description": "テレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS",
       "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
@@ -1114,11 +1173,11 @@ window.FANTASTICS_SCHEDULES = {
       "id": "a59c8e3d1b41",
       "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
       "date": "2026-12-17",
-      "end_date": "",
+      "end_date": "2027-03-17",
       "start_time": "23:59",
       "end_time": "24:54",
       "timezone": "JST",
-      "category": "TV",
+      "category": "DRAMA",
       "source": "official",
       "source_handle": "FANTASTICS FC",
       "venue": "日本テレビ",
@@ -1127,7 +1186,7 @@ window.FANTASTICS_SCHEDULES = {
         "木村慧人"
       ],
       "details": "出演:佐藤大樹、木村慧人",
-      "description": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
+      "description": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
       "url": "https://www.ytv.co.jp/doubt/"
     },
     {
@@ -1204,7 +1263,7 @@ window.FANTASTICS_SCHEDULES = {
         "中島颯太"
       ],
       "details": "出演:中島颯太",
-      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
       "url": "https://funky802.com/future/"
     },
     {
@@ -1234,7 +1293,7 @@ window.FANTASTICS_SCHEDULES = {
       "start_time": "22:00",
       "end_time": "",
       "timezone": "JST",
-      "category": "SNS",
+      "category": "OTHER",
       "source": "x",
       "source_handle": "@yuseiyagi_YY",
       "venue": "",
@@ -1281,7 +1340,7 @@ window.FANTASTICS_SCHEDULES = {
         "全員"
       ],
       "details": "出演:FANTASTICSメンバー(週替わり)",
-      "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
+      "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』\n出演:FANTASTICSメンバー(週替わり)",
       "url": "https://www.fmosaka.net/_ct/17224312"
     },
     {
@@ -1300,7 +1359,7 @@ window.FANTASTICS_SCHEDULES = {
         "佐藤大樹"
       ],
       "details": "出演:佐藤大樹",
-      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹",
       "url": "https://www.nack5.co.jp/program/bocchi/"
     },
     {
@@ -1342,6 +1401,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://x.com/ETS__OFFICIAL/status/2135646591872901453"
     },
     {
+      "id": "dce4c992d25d",
+      "title": "Stationhead「Echoesリスニングパーティ」",
+      "date": "2026-12-24",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "WEB",
+      "source": "x",
+      "source_handle": "X Tag检索",
+      "venue": "Stationhead",
+      "members": [
+        "全員"
+      ],
+      "details": "",
+      "description": "📱23:00~\nStationhead「Echoesリスニングパーティ」\n#Echoes\n#FANTASTICS",
+      "url": "https://x.com/fantastics_fext/status/2135742305583968675"
+    },
+    {
       "id": "853a1f398fea",
       "title": "三井ショッピングパーク ららぽーと名古屋みなとアクルス屋外イベントスペース「デカゴン」1st EP「Puzzle」発売記念 スペシャルリリースイベント",
       "date": "2026-12-24",
@@ -1362,7 +1440,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "4d98cb127988",
-      "title": "EXILE TRIBE STATION『FANTASTICS VOCALIST LIVE 2026 \"山羊と犬\"』TRIBE PHOTO販売",
+      "title": "EXILE TRIBE STATION『FANTASTICS VOCALIST LIVE 2026 \"山羊と犬\"』",
       "date": "2026-12-24",
       "end_date": "",
       "start_time": "18:00",
@@ -1402,11 +1480,11 @@ window.FANTASTICS_SCHEDULES = {
       "id": "a00224551683",
       "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
       "date": "2026-12-24",
-      "end_date": "",
+      "end_date": "2027-03-24",
       "start_time": "23:59",
       "end_time": "24:54",
       "timezone": "JST",
-      "category": "TV",
+      "category": "DRAMA",
       "source": "official",
       "source_handle": "FANTASTICS FC",
       "venue": "日本テレビ",
@@ -1415,8 +1493,27 @@ window.FANTASTICS_SCHEDULES = {
         "木村慧人"
       ],
       "details": "出演:佐藤大樹、木村慧人",
-      "description": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
+      "description": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
       "url": "https://www.ytv.co.jp/doubt/"
+    },
+    {
+      "id": "5d375a433fa7",
+      "title": "日本テレビ『ダウト -15年目の復讐-』最終話は",
+      "date": "2026-12-24",
+      "end_date": "",
+      "start_time": "23:59",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "x",
+      "source_handle": "X Tag检索",
+      "venue": "日本テレビ",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "ゲスト🌟 / 本日よる11時59分より放送です🦇",
+      "description": "\\12月24日(木)の #DayDay./\nゲスト🌟\n̅ ̅ ̅ ̅ ̅ ̅\n🕺#佐藤大樹 さん(#FANTASTICS)\n@fantastics_fext @taiki__official\n『ダウト -15年目の復讐-』最終話は\n本日よる11時59分より放送です🦇\n#木ドラダウト@doubt_ytv",
+      "url": "https://x.com/ntv_DayDay/status/2135918070166434075"
     },
     {
       "id": "1d94a03d1831",
@@ -1455,6 +1552,44 @@ window.FANTASTICS_SCHEDULES = {
       "details": "表紙：八木勇征（12月25日(金)発売）",
       "description": "B-PASS 2027年2月号\n12月25日（金）発売\n表紙：八木勇征（@yuseiyagi_YY）",
       "url": "https://www.shinko-music.co.jp/item/pid217557/"
+    },
+    {
+      "id": "43ecb7e76719",
+      "title": "東京・新宿マルイ本館で開幕した展覧会「BATTLE OF TOKYO 超東京拡張展2.0」のメディア発表会に登場した、THE RAMPAGEの陣さん・川村壱馬さん・山本彰吾さん、FANTASTICSの世界さんら",
+      "date": "2026-12-25",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "EVENT",
+      "source": "x",
+      "source_handle": "X Tag检索",
+      "venue": "",
+      "members": [
+        "世界"
+      ],
+      "details": "",
+      "description": "12月25日付デイリースポーツは【#BATTLEOFTOKYO #LDH】を掲載🗞\nご購入はこちら☟\ndaily-sports.jp/product/6135\n東京・新宿マルイ本館で開幕した展覧会「BATTLE OF TOKYO 超東京拡張展2.0」のメディア発表会に登場した、THE RAMPAGEの陣さん・川村壱馬さん・山本彰吾さん、FANTASTICSの世界さんら",
+      "url": "https://x.com/oshikatsu_daily/status/2136262347388059882"
+    },
+    {
+      "id": "39e633d2ad5d",
+      "title": "CLBATTLE OF TOKYO『超東京拡張展2.0』開幕!THE RAMPAGE・FANTASTICS・BALLISTIK BOYZメンバー6名が発表会で45名クリエイターとのコラボ見どころを語る",
+      "date": "2026-12-25",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "EVENT",
+      "source": "x",
+      "source_handle": "X Tag检索",
+      "venue": "CL",
+      "members": [
+        "全員"
+      ],
+      "details": "BATTLE OF TOKYO『超東京拡張展2.0』開幕!THE RAMPAGE・FANTASTICS・BALLISTIK BOYZメンバー6名が発表会で45名クリエイターとのコラボ見どころを語る",
+      "description": "BATTLE OF TOKYO『超東京拡張展2.0』開幕!THE RAMPAGE・FANTASTICS・BALLISTIK BOYZメンバー6名が発表会で45名クリエイターとのコラボ見どころを語る\n📎記事を読む🍀\nentameclip.com/news/499622/\n#BATTLEOFTOKYO #超東京拡張展 #LDH",
+      "url": "https://x.com/entameclipnews/status/2136217200776315377"
     },
     {
       "id": "b763a6441b43",
@@ -1496,6 +1631,26 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11362?ima=0000"
     },
     {
+      "id": "07797f43ef62",
+      "title": "EXILE TRIBE STATION堀夏喜・中島颯太 合同写真展「LIVING / SELF」",
+      "date": "2026-12-25",
+      "end_date": "2026-12-29",
+      "start_time": "12:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "GOODS",
+      "source": "x",
+      "source_handle": "@ETS__OFFICIAL",
+      "venue": "EXILE TRIBE STATION",
+      "members": [
+        "堀夏喜",
+        "中島颯太"
+      ],
+      "details": "",
+      "description": "堀夏喜・中島颯太 合同写真展「LIVING / SELF」\n開催記念グッズ 販売START\n̄V ̄ ̄ ̄ ̄ ̄ ̄ ̄ ̄ ̄ ̄ ̄ ̄ ̄ ̄ ̄ ̄ ̄ ̄ ̄ ̄ ̄\n🛒EXILE TRIBE STATION ONLINE STORE\n販売期間:12/25(金)12:00~12/29(火)23:59\n🔗exiletribestation.jp/item?category_...\n※TOKYO/OSAKA/by Tree Village",
+      "url": "https://x.com/ETS__OFFICIAL/status/2136295876297621904"
+    },
+    {
       "id": "3f6d200b2173",
       "title": "テレビ朝日系『ミュージックステーション SUPERLIVE 2026』",
       "date": "2026-12-25",
@@ -1530,7 +1685,7 @@ window.FANTASTICS_SCHEDULES = {
         "中島颯太"
       ],
       "details": "出演:中島颯太",
-      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
+      "description": "FM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
       "url": "https://funky802.com/future/"
     },
     {
@@ -1598,7 +1753,7 @@ window.FANTASTICS_SCHEDULES = {
       "start_time": "",
       "end_time": "",
       "timezone": "JST",
-      "category": "SNS",
+      "category": "OTHER",
       "source": "x",
       "source_handle": "@yuseiyagi_YY",
       "venue": "",
@@ -1675,7 +1830,7 @@ window.FANTASTICS_SCHEDULES = {
       "start_time": "17:00",
       "end_time": "",
       "timezone": "JST",
-      "category": "WEB",
+      "category": "LOTTERY",
       "source": "x",
       "source_handle": "@fantastics_fext",
       "venue": "",
@@ -1702,7 +1857,7 @@ window.FANTASTICS_SCHEDULES = {
         "全員"
       ],
       "details": "出演:FANTASTICSメンバー(週替わり)",
-      "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
+      "description": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』\n出演:FANTASTICSメンバー(週替わり)",
       "url": "https://www.fmosaka.net/_ct/17224312"
     },
     {
@@ -1716,12 +1871,12 @@ window.FANTASTICS_SCHEDULES = {
       "category": "RADIO",
       "source": "official",
       "source_handle": "FANTASTICS FC",
-      "venue": "",
+      "venue": "YouTube",
       "members": [
         "佐藤大樹"
       ],
       "details": "出演:佐藤大樹",
-      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』",
+      "description": "FM NACK5『FANTASTICS 佐藤大樹のぼっちマイク』\n出演:佐藤大樹\n2026.11\n2027.01\nOFFICIAL SNS\ninstagram\nX\nYoutube\nTikTok\nMY PAGE\nログイン\n会員登録\n推奨環境\nプライバシーポリシー\n会員規約\n特定商取引法に基づく表記\nお問い合わせ\nクッキーの詳細\nJASRAC許諾番号\n第6709411275Y45037号\nNexTone 許諾番号\nID000008148",
       "url": "https://www.nack5.co.jp/program/bocchi/"
     },
     {
@@ -1917,6 +2072,44 @@ window.FANTASTICS_SCHEDULES = {
       "url": ""
     },
     {
+      "id": "c461c57245c3",
+      "title": "勇征くんのサンデー毎日表紙が解禁! アザーカットも公開されてる 🆕表紙解禁 📖サンデー毎日...",
+      "date": "2027-01-04",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "x",
+      "source_handle": "X Tag检索",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "📖サンデー毎日 2027年1/17・24合併号 (2027/1/4発売)",
+      "description": "勇征くんのサンデー毎日表紙が解禁!\nアザーカットも公開されてる\n🆕表紙解禁\n📖サンデー毎日 2027年1/17・24合併号 (2027/1/4発売)\n【表紙&巻頭グラビア】\n#八木勇征 (FANTASTICS)\n#FANTASTICS 1月17日 24日号 予約受付中",
+      "url": "https://x.com/akane00akane/status/2136342273973764318"
+    },
+    {
+      "id": "488c6e21f35d",
+      "title": "Puzzle",
+      "date": "2027-01-04",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "x",
+      "source_handle": "X Tag检索",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "2027.1.4(月)発売",
+      "description": "2027.1.4(月)発売\nゆせくん3回目の表紙登場👑\n新曲についてしっかりとお話しくださったほか、自身を信頼し慕ってくれる大事な後輩たちとの向き合い方についてなど、八木さん自身のパーソナリティーに迫る話もたっぷり\n#八木勇征 #Puzzle #FANTSTICS #サンデー毎日",
+      "url": "https://x.com/XPVJZL51kv83326/status/2136351026047558106"
+    },
+    {
       "id": "e8268fb8b8c3",
       "title": "メ~テレ『ホリナツのカンムリ』",
       "date": "2027-01-05",
@@ -2089,7 +2282,7 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "85761890b1f8",
+      "id": "1ba9c43a4db6",
       "title": "フジテレビ『逃走中』",
       "date": "2027-01-09",
       "end_date": "",
@@ -2099,12 +2292,12 @@ window.FANTASTICS_SCHEDULES = {
       "category": "TV",
       "source": "official",
       "source_handle": "FANTASTICS FC",
-      "venue": "",
+      "venue": "フジテレビ",
       "members": [
         "木村慧人"
       ],
-      "details": "出演：木村慧人",
-      "description": "フジテレビ『逃走中』\n出演：木村慧人",
+      "details": "出演:木村慧人",
+      "description": "フジテレビ『逃走中』\n出演:木村慧人",
       "url": "https://www.fujitv.co.jp/tosochu/top.html"
     },
     {
@@ -2244,7 +2437,7 @@ window.FANTASTICS_SCHEDULES = {
       "id": "70e299576a92",
       "title": "フジテレビ『あいまい弁護士 相原舞』",
       "date": "2027-01-13",
-      "end_date": "",
+      "end_date": "2027-04-13",
       "start_time": "22:00",
       "end_time": "",
       "timezone": "JST",
@@ -4418,7 +4611,7 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://fantastage.com/blu-ray/matsuri/"
     },
     {
-      "id": "4188c3099f87",
+      "id": "e0b572d4c1e9",
       "title": "映画『ENJU エンジュ』",
       "date": "2027-03-26",
       "end_date": "",
@@ -4428,12 +4621,12 @@ window.FANTASTICS_SCHEDULES = {
       "category": "MOVIE",
       "source": "official",
       "source_handle": "FANTASTICS FC",
-      "venue": "",
+      "venue": "YouTube",
       "members": [
         "八木勇征"
       ],
-      "details": "出演：八木勇征",
-      "description": "映画『ENJU エンジュ』\n出演：八木勇征",
+      "details": "出演:八木勇征",
+      "description": "映画『ENJU エンジュ』\n出演:八木勇征\n2027.02\n2027.04\nOFFICIAL SNS\ninstagram\nX\nYoutube\nTikTok\nMY PAGE\nログイン\n会員登録\n推奨環境\nプライバシーポリシー\n会員規約\n特定商取引法に基づく表記\nお問い合わせ\nクッキーの詳細\nJASRAC許諾番号\n第6709411275Y45037号\nNexTone 許諾番号\nID000008148",
       "url": "https://www.enju-movie.com/"
     },
     {
@@ -5619,26 +5812,6 @@ window.FANTASTICS_SCHEDULES = {
       ],
       "details": "開場 11:00 / 開演 12:00",
       "description": "LDHが贈るキッズエンタテインメント『EXILE B HAPPY SHOW 〜ワンダーヤード〜 2027』昼公演\n会場：立川ステージガーデン\n日程：2027/5/5(水・祝) 開場11:00 / 開演12:00\nチケット：大人 ￥12,100 / こども ￥4,400（税込）",
-      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11322?ima=0000"
-    },
-    {
-      "id": "e06760e90164",
-      "title": "『EXILE B HAPPY SHOW 〜ワンダーヤード〜 2027』（夜公演）",
-      "date": "2027-05-05",
-      "end_date": "",
-      "start_time": "17:00",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "LIVE",
-      "source": "official",
-      "source_handle": "FANTASTICS FC",
-      "venue": "立川ステージガーデン",
-      "members": [
-        "木村慧人",
-        "中島颯太"
-      ],
-      "details": "開場 16:00 / 開演 17:00",
-      "description": "LDHが贈るキッズエンタテインメント『EXILE B HAPPY SHOW 〜ワンダーヤード〜 2027』夜公演\n会場：立川ステージガーデン\n日程：2027/5/5(水・祝) 開場16:00 / 開演17:00\nチケット：大人 ￥12,100 / こども ￥4,400（税込）",
       "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11322?ima=0000"
     },
     {
@@ -8754,7 +8927,7 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
-      "id": "11750c45667b",
+      "id": "69fb80a503fa",
       "title": "HAPPY BIRTHDAY 中島颯太",
       "date": "2027-08-18",
       "end_date": "",
@@ -8764,12 +8937,12 @@ window.FANTASTICS_SCHEDULES = {
       "category": "ANNIVERSARY",
       "source": "official",
       "source_handle": "FANTASTICS FC",
-      "venue": "",
+      "venue": "YouTube",
       "members": [
         "中島颯太"
       ],
       "details": "",
-      "description": "HAPPY BIRTHDAY 中島颯太",
+      "description": "HAPPY BIRTHDAY 中島颯太\n2027.07\n2027.09\nOFFICIAL SNS\ninstagram\nX\nYoutube\nTikTok\nMY PAGE\nログイン\n会員登録\n推奨環境\nプライバシーポリシー\n会員規約\n特定商取引法に基づく表記\nお問い合わせ\nクッキーの詳細\nJASRAC許諾番号\n第6709411275Y45037号\nNexTone 許諾番号\nID000008148",
       "url": "https://fnt.exfamily.jp/s/ldh06/page/schedule?ima=0000&date=2027-08-18"
     },
     {
@@ -11867,7 +12040,7 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "ad82aa742aea",
+      "id": "0e2526e85b5b",
       "title": "FANTASTICSデビュー日",
       "date": "2027-12-05",
       "end_date": "",
@@ -11877,12 +12050,12 @@ window.FANTASTICS_SCHEDULES = {
       "category": "ANNIVERSARY",
       "source": "official",
       "source_handle": "FANTASTICS FC",
-      "venue": "",
+      "venue": "YouTube",
       "members": [
         "全員"
       ],
       "details": "",
-      "description": "FANTASTICSデビュー日",
+      "description": "FANTASTICSデビュー日\n2027.11\n2028.01\nOFFICIAL SNS\ninstagram\nX\nYoutube\nTikTok\nMY PAGE\nログイン\n会員登録\n推奨環境\nプライバシーポリシー\n会員規約\n特定商取引法に基づく表記\nお問い合わせ\nクッキーの詳細\nJASRAC許諾番号\n第6709411275Y45037号\nNexTone 許諾番号\nID000008148",
       "url": "https://fnt.exfamily.jp/s/ldh06/page/schedule?ima=0000&date=2027-12-05"
     },
     {

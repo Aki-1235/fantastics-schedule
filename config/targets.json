@@ -27,12 +27,14 @@
     "中島颯太"
   ],
   "x_search_queries": [
-    "(#FANTASTICS OR FANTASTICS) (出演 OR ゲスト)",
-    "(#世界 OR #佐藤大樹 OR #澤本夏輝 OR #瀬口黎弥) (出演 OR ゲスト)",
-    "(#堀夏喜 OR #木村慧人 OR #八木勇征 OR #中島颯太) (出演 OR ゲスト)",
-    "(#FANTASTICS OR FANTASTICS) (表紙 OR 掲載 OR 雑誌 OR 増刊 OR 合併号)",
-    "(#世界 OR #佐藤大樹 OR #澤本夏輝 OR #瀬口黎弥) (表紙 OR 掲載 OR 雑誌 OR 増刊 OR 合併号)",
-    "(#堀夏喜 OR #木村慧人 OR #八木勇征 OR #中島颯太) (表紙 OR 掲載 OR 雑誌 OR 増刊 OR 合併号)"
+    "(#FANTASTICS OR FANTASTICS) (出演 OR ゲスト) -filter:retweets",
+    "(#世界 OR #佐藤大樹 OR #澤本夏輝 OR #瀬口黎弥) (出演 OR ゲスト) -filter:retweets",
+    "(#堀夏喜 OR #木村慧人 OR #八木勇征 OR #中島颯太) (出演 OR ゲスト) -filter:retweets",
+    "(#FANTASTICS OR FANTASTICS) (表紙 OR 掲載 OR 雑誌 OR 増刊 OR 合併号) -filter:retweets",
+    "(#世界 OR #佐藤大樹 OR #澤本夏輝 OR #瀬口黎弥) (表紙 OR 掲載 OR 雑誌 OR 増刊 OR 合併号) -filter:retweets",
+    "(#堀夏喜 OR #木村慧人 OR #八木勇征 OR #中島颯太) (表紙 OR 掲載 OR 雑誌 OR 増刊 OR 合併号) -filter:retweets",
+    "(#FANTASTICS OR FANTASTICS) (インタビュー OR 記事 OR WEB OR 配信 OR 特集 OR 前編 OR 後編) -filter:retweets",
+    "(#世界 OR #佐藤大樹 OR #澤本夏輝 OR #瀬口黎弥 OR #堀夏喜 OR #木村慧人 OR #八木勇征 OR #中島颯太) (インタビュー OR 記事 OR WEB OR 配信) -filter:retweets"
   ],
   "youtube_channel_id": "",
   "official_urls": [
