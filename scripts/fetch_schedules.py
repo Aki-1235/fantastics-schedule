@@ -54,6 +54,10 @@ def detect_category(text: str) -> str:
     t = unicodedata.normalize("NFKC", text).upper()
     if any(k in t for k in ["DAYDAY", "Mステ", "ミュージックステーション", "CDTV", "ジョブチューン", "有吉ゼミ", "ファンタスティックPARK"]):
         return "TV"
+    if any(k in t for k in ["抽選", "先行受付", "先行抽選", "チケットトレード", "エントリー受付", "当落", "シリアル応募"]):
+        return "LOTTERY"
+    if any(k in t for k in ["誕生日", "BIRTHDAY", "ANNIVERSARY", "デビュー日", "記念日", "結成"]):
+        return "ANNIVERSARY"
     # 先行试映会、制作发表会、发售纪念活动、写真展等优先判为 EVENT（避免因正文提到ドラマ/発売被误判）
     if any(k in t for k in ["試写会", "制作発表", "発表会", "リリースイベント", "発売記念イベント", "写真展", "展覧会", "展示", "ハイタッチ", "お渡し会", "舞台挨拶", "トークショー", "点灯式", "公開収録", "公開録音"]):
         return "EVENT"
@@ -75,12 +79,12 @@ def detect_category(text: str) -> str:
     if any(k in t for k in ["RADIO", "ラジオ", "FM", "RADIKO"]):
         return "RADIO"
     if any(k in t for k in ["屋外広告", "広告"]):
-        return "SNS"
-    if any(k in t for k in ["GOODS", "グッズ", "抽選", "販売", "POPUP", "POP-UP", "トラステ"]):
+        return "OTHER"
+    if any(k in t for k in ["GOODS", "グッズ", "販売", "受注販売", "事後販売", "POPUP", "POP-UP", "ポップアップ", "トラステ"]):
         return "GOODS"
     if any(k in t for k in ["RELEASE", "SINGLE", "ALBUM", "発売", "リリース", "配信", "MV", "PRE-SAVE", "DVD", "BLU-RAY"]):
         return "RELEASE"
-    return "SNS"
+    return "OTHER"
 
 
 NOISE_KEYWORDS = ["お譲り", "譲ります", "求めています", "チケット譲", "同行者募集", "交換希望", "定価以下"]
@@ -801,151 +805,357 @@ def fetch_tribe_mobile_news(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
     return events
 
 
+def parse_live_tour_page(body_text: str, detail_url: str, members: List[str], default_year: int = 2027) -> List[Dict[str, Any]]:
+    """解析巡演特设页/公演日程汇总页（如 FANTASTICS LIVE TOUR 2027），提取每一场公演日期、会场与开场/开演时间。"""
+    norm = unicodedata.normalize("NFKC", body_text)
+    events: List[Dict[str, Any]] = []
+
+    # 提取巡演主标题
+    m_tour_title = re.search(r"(FANTASTICS\s+(?:LIVE\s+TOUR|ARENA\s+TOUR|FAN\s*CLUB\s+EVENT)[^\n『』「」]{0,45})", norm, re.IGNORECASE)
+    m_br_title = re.search(r"[『「]([^』」]*?(?:LIVE|TOUR|PROMISE|FANTASTICS)[^』」]*)[』」]", norm, re.IGNORECASE)
+    base_title = m_br_title.group(1).strip() if m_br_title else (m_tour_title.group(1).strip() if m_tour_title else "FANTASTICS LIVE")
+    if not base_title.startswith("『"):
+        base_title = f"『{base_title}』"
+
+    if "2027" in norm:
+        default_year = 2027
+
+    lines = [ln.strip() for ln in norm.splitlines() if ln.strip()]
+    current_pref = ""
+    current_venue = ""
+
+    i = 0
+    while i < len(lines):
+        ln = lines[i]
+        m_pref = re.match(r"^[\[【]([^\]】]{2,10})[\]】]$", ln)
+        if m_pref and not any(k in m_pref.group(1) for k in ["テレビ", "ラジオ", "雑誌", "注意", "詳細", "料金", "チケット"]):
+            current_pref = m_pref.group(1).strip()
+            i += 1
+            continue
+
+        m_v_line = re.match(r"^(?:会場|場所)\s*[:：]\s*(.+)$", ln)
+        if m_v_line:
+            current_venue = m_v_line.group(1).strip()
+
+        # 匹配公演日期行：2027/2/21(日) 或 2/21(日) 或 6月13日(日)
+        m_dt = re.search(r"(?:(202[6-8])\s*[年/\-\.])?\s*(\d{1,2})\s*[月/\.]\s*(\d{1,2})\s*日?\s*[\(（][月火水木金土日][^\)）]*[\)）]", ln)
+        if m_dt:
+            y = int(m_dt.group(1)) if m_dt.group(1) else default_year
+            mo, da = int(m_dt.group(2)), int(m_dt.group(3))
+            if 1 <= mo <= 12 and 1 <= da <= 31:
+                # 观察当前行及后续 3 行提取 開場/開演 与 会場
+                window_lines = lines[i:min(i + 4, len(lines))]
+                window_text = "\n".join(window_lines)
+                if any(k in window_text for k in ["開場", "開演", "ホール", "アリーナ", "ドーム", "会館", "劇場", "メッセ", "スタジアム"]):
+                    date_str = f"{y:04d}-{mo:02d}-{da:02d}"
+                    m_open = re.search(r"開場\s*(\d{1,2}:\d{2})", window_text)
+                    m_start = re.search(r"開演\s*(\d{1,2}:\d{2})", window_text)
+                    start_t = m_start.group(1) if m_start else (m_open.group(1) if m_open else "")
+                    if start_t and len(start_t.split(":")[0]) == 1:
+                        start_t = "0" + start_t
+
+                    v_found = ""
+                    m_v2 = re.search(r"(?:会場|場所)\s*[:：]\s*([^\n]+)", window_text)
+                    if m_v2:
+                        v_found = m_v2.group(1).strip()
+                    else:
+                        for wln in window_lines:
+                            if any( suffix in wln for suffix in ["ホール", "アリーナ", "ドーム", "会館", "劇場", "メッセ", "スタジアム", "パシフィコ", "武道館", "ガーデン"]):
+                                if not re.search(r"\d{1,2}:\d{2}", wln):
+                                    v_found = re.sub(r"^(?:会場|場所)\s*[:：]\s*", "", wln).strip()
+                                    break
+                    final_venue = v_found or current_venue or current_pref
+                    if current_pref and final_venue and current_pref not in final_venue:
+                        final_venue = f"{current_pref}・{final_venue}"
+
+                    open_start_note = " / ".join(filter(None, [
+                        f"開場 {m_open.group(1)}" if m_open else "",
+                        f"開演 {m_start.group(1)}" if m_start else ""
+                    ]))
+                    ev_title = f"{base_title} ({current_pref})" if current_pref and current_pref not in base_title else base_title
+                    desc_full = "\n".join(filter(None, [ev_title, f"日程：{date_str}", open_start_note, f"会場：{final_venue}" if final_venue else "", window_text]))
+                    events.append({
+                        "id": make_event_id("tour", date_str, f"{base_title}|{start_t}"),
+                        "title": ev_title,
+                        "date": date_str,
+                        "end_date": "",
+                        "start_time": start_t,
+                        "end_time": "",
+                        "timezone": "JST",
+                        "category": "LIVE",
+                        "source": "official",
+                        "source_handle": "LDH / LIVE TOUR",
+                        "venue": final_venue,
+                        "members": ["全員"],
+                        "details": open_start_note,
+                        "description": desc_full[:800],
+                        "url": detail_url,
+                    })
+        i += 1
+    return events
+
+
+def fetch_official_2027_tours(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """扫描 LDH 官网、EXILE TRIBE mobile LIVE 页与 FC 新闻列表，抓取已公布的 2027 巡演及大型日程。"""
+    members = cfg["members"]
+    events: List[Dict[str, Any]] = []
+    entry_pages = [
+        "https://www.ldh.co.jp/management/fantastics/",
+        "https://m.tribe-m.jp/live",
+        "https://fnt.exfamily.jp/s/ldh06/page/live?ima=0000",
+        "https://fnt.exfamily.jp/s/ldh06/news/list?ima=0000",
+    ]
+    tour_urls: List[str] = []
+    seen = set()
+    print("[2027 巡演/官方日程] 正在扫描官网与 FC 巡演公告 ...")
+
+    for ep in entry_pages:
+        try:
+            page.goto(ep, wait_until="domcontentloaded", timeout=25000)
+            time.sleep(2.5)
+            links = page.locator("a[href]")
+            cnt = min(links.count(), 200)
+            for idx in range(cnt):
+                el = links.nth(idx)
+                href = el.get_attribute("href") or ""
+                txt = unicodedata.normalize("NFKC", el.inner_text() or "").strip()
+                if not href or href.startswith("javascript"):
+                    continue
+                full = urllib.parse.urljoin(ep, href)
+                if full in seen:
+                    continue
+                # 匹配包含 2027 / LIVE TOUR / PROMISE / ARENA / HALL 的相关链接
+                hay_link = (txt + " " + href).upper()
+                if any(k in hay_link for k in ["2027", "LIVE TOUR", "LIVE_TOUR", "PROMISE", "TOUR", "ARENA", "公演", "スケジュール"]) and (
+                    "fnt.exfamily.jp" in ep or "fantastics" in ep or "fantastics" in full.lower() or is_fantastics_related(txt, members)
+                ):
+                    seen.add(full)
+                    tour_urls.append(full)
+                if len(tour_urls) >= 30:
+                    break
+        except Exception:
+            continue
+
+    for t_url in tour_urls:
+        try:
+            page.goto(t_url, wait_until="domcontentloaded", timeout=20000)
+            time.sleep(2)
+            body_text = unicodedata.normalize("NFKC", page.locator("body").inner_text(timeout=4000))
+            if "FANTASTICS" not in body_text.upper() and "fnt.exfamily.jp" not in t_url:
+                continue
+            parsed = parse_live_tour_page(body_text, t_url, members)
+            if parsed:
+                events.extend(parsed)
+        except Exception:
+            continue
+
+    print(f"  -> 从巡演/公告页提取出 {len(events)} 场公演日程")
+    return events
+
+
 def fetch_fc_schedule(page, cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
     base_url = cfg.get("fc_schedule_base_url", "")
     if not base_url:
         return []
     members = cfg["members"]
     now_jst = datetime.now(JST)
-    print(f"[FC 日程] 正在读取 {base_url} ...")
+    print(f"[FC 日程] 正在按月读取 {base_url} (覆盖至 2027年12月) ...")
+
+    # 构建从当月到 2027年12月 的所有月份列表
+    months_to_fetch: List[Tuple[int, int]] = []
+    cy, cm = now_jst.year, now_jst.month
+    while (cy, cm) <= (2027, 12):
+        months_to_fetch.append((cy, cm))
+        cm += 1
+        if cm > 12:
+            cm = 1
+            cy += 1
 
     events: List[Dict[str, Any]] = []
-    target_url = f"{base_url}?ima=0000&date={now_jst.strftime('%Y-%m-%d')}"
-    try:
-        page.goto(target_url, wait_until="networkidle", timeout=25000)
-        time.sleep(3)
-        body_text = unicodedata.normalize("NFKC", page.locator("body").inner_text(timeout=5000))
-    except Exception as e:
-        print(f"[FC 日程] 读取失败: {e}")
-        return events
-
-    lines = [ln.strip() for ln in body_text.splitlines() if ln.strip()]
-    known_cats = {"TV", "RADIO", "LIVE", "EVENT", "MAGAZINE", "RELEASE", "WEB", "GOODS", "OTHER", "STAGE", "MOVIE", "BIRTHDAY", "ANNIVERSARY", "FANCLUB"}
+    known_cats = {"TV", "RADIO", "LIVE", "EVENT", "MAGAZINE", "RELEASE", "WEB", "GOODS", "OTHER", "STAGE", "MOVIE", "BIRTHDAY", "ANNIVERSARY", "FANCLUB", "TICKET"}
     weekdays = {"MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"}
-    current_date = ""
-    current_ev: Optional[Dict[str, Any]] = None
 
-    def flush_current():
-        nonlocal current_ev
-        if current_ev and current_ev.get("title"):
-            events.append(current_ev)
-        current_ev = None
-
-    i = 0
-    while i < len(lines):
-        ln = lines[i]
-
-        # 1. 识别拆成 4 行的日期头: ['12', '.', '01', 'TUE']
-        if (
-            i + 3 < len(lines)
-            and re.match(r"^\d{1,2}$", ln)
-            and lines[i + 1] == "."
-            and re.match(r"^\d{1,2}$", lines[i + 2])
-            and lines[i + 3].upper() in weekdays
-        ):
-            flush_current()
-            m_num, d_num = int(ln), int(lines[i + 2])
-            if 1 <= m_num <= 12 and 1 <= d_num <= 31:
-                y = now_jst.year + 1 if (now_jst.month == 12 and m_num == 1) else now_jst.year
-                current_date = f"{y:04d}-{m_num:02d}-{d_num:02d}"
-            i += 4
+    for idx_m, (target_year, target_month) in enumerate(months_to_fetch):
+        target_url = f"{base_url}?ima=0000&date={target_year:04d}-{target_month:02d}-01"
+        before_cnt = len(events)
+        try:
+            page.goto(target_url, wait_until="networkidle", timeout=25000)
+            time.sleep(1.6)
+            body_text = unicodedata.normalize("NFKC", page.locator("body").inner_text(timeout=5000))
+        except Exception as e:
+            print(f"[FC 日程] {target_year}-{target_month:02d} 读取失败: {e}")
             continue
 
-        # 兼容单行日期头 "12.24 THU"
-        m_date_hdr = re.match(r"^(\d{1,2})\.(\d{1,2})\s+(?:MON|TUE|WED|THU|FRI|SAT|SUN)\b", ln, re.IGNORECASE)
-        if m_date_hdr:
-            flush_current()
-            m_num, d_num = int(m_date_hdr.group(1)), int(m_date_hdr.group(2))
-            if 1 <= m_num <= 12 and 1 <= d_num <= 31:
-                y = now_jst.year + 1 if (now_jst.month == 12 and m_num == 1) else now_jst.year
-                current_date = f"{y:04d}-{m_num:02d}-{d_num:02d}"
+        lines = [ln.strip() for ln in body_text.splitlines() if ln.strip()]
+        # 校验页面实际显示的年月，若 date= 未触发翻月则用 dy= 参数或次月按钮兜底
+        sched_idx = lines.index("SCHEDULE") if "SCHEDULE" in lines else -1
+        if sched_idx >= 0 and sched_idx + 2 < len(lines):
+            shown_y, shown_m = lines[sched_idx + 1], lines[sched_idx + 2]
+            if shown_y.isdigit() and shown_m.isdigit() and (int(shown_y), int(shown_m)) != (target_year, target_month):
+                try:
+                    ym_compact = f"{target_year:04d}{target_month:02d}"
+                    page.goto(f"{base_url}?ima=0000&dy={ym_compact}", wait_until="networkidle", timeout=20000)
+                    time.sleep(1.5)
+                    body_text = unicodedata.normalize("NFKC", page.locator("body").inner_text(timeout=5000))
+                    lines = [ln.strip() for ln in body_text.splitlines() if ln.strip()]
+                except Exception:
+                    pass
+        current_date = ""
+        current_ev: Optional[Dict[str, Any]] = None
+        extra_desc_lines: List[str] = []
+
+        def flush_current():
+            nonlocal current_ev, extra_desc_lines
+            if current_ev and current_ev.get("title"):
+                if extra_desc_lines:
+                    full_desc = "\n".join([current_ev["title"]] + extra_desc_lines)
+                    current_ev["description"] = full_desc[:800]
+                    if not current_ev["venue"]:
+                        current_ev["venue"] = detect_venue(full_desc)
+                events.append(current_ev)
+            current_ev = None
+            extra_desc_lines = []
+
+        i = 0
+        while i < len(lines):
+            ln = lines[i]
+
+            # 1. 识别拆成 4 行的日期头: ['12', '.', '01', 'TUE']
+            if (
+                i + 3 < len(lines)
+                and re.match(r"^\d{1,2}$", ln)
+                and lines[i + 1] == "."
+                and re.match(r"^\d{1,2}$", lines[i + 2])
+                and lines[i + 3].upper() in weekdays
+            ):
+                flush_current()
+                m_num, d_num = int(ln), int(lines[i + 2])
+                if m_num == target_month and 1 <= d_num <= 31:
+                    current_date = f"{target_year:04d}-{m_num:02d}-{d_num:02d}"
+                else:
+                    current_date = ""
+                i += 4
+                continue
+
+            # 兼容单行日期头 "12.24 THU"
+            m_date_hdr = re.match(r"^(\d{1,2})\.(\d{1,2})\s+(?:MON|TUE|WED|THU|FRI|SAT|SUN)\b", ln, re.IGNORECASE)
+            if m_date_hdr:
+                flush_current()
+                m_num, d_num = int(m_date_hdr.group(1)), int(m_date_hdr.group(2))
+                if m_num == target_month and 1 <= d_num <= 31:
+                    current_date = f"{target_year:04d}-{m_num:02d}-{d_num:02d}"
+                else:
+                    current_date = ""
+                i += 1
+                continue
+
+            if not current_date:
+                i += 1
+                continue
+
+            # 页脚结束标志
+            if any(nav in ln for nav in ["EXILE TRIBE MAGAZINE", "PRIVACY", "利用規約", "Copyright", "©"]):
+                flush_current()
+                break
+
+            # 2. 分类标签行代表新的一条日程开始
+            if ln.upper() in known_cats:
+                flush_current()
+                raw_cat = ln.upper()
+                if raw_cat == "MOVIE":
+                    cat = "MOVIE"
+                elif raw_cat == "STAGE":
+                    cat = "EVENT"
+                elif raw_cat in ("BIRTHDAY", "ANNIVERSARY"):
+                    cat = "ANNIVERSARY"
+                elif raw_cat == "TICKET":
+                    cat = "LOTTERY"
+                elif raw_cat in ("FANCLUB", "OTHER"):
+                    cat = "OTHER"
+                else:
+                    cat = raw_cat
+                current_ev = {
+                    "id": "",
+                    "title": "",
+                    "date": current_date,
+                    "end_date": "",
+                    "start_time": "",
+                    "end_time": "",
+                    "timezone": "JST",
+                    "category": cat,
+                    "source": "official",
+                    "source_handle": "FANTASTICS FC",
+                    "venue": "",
+                    "members": ["全員"],
+                    "details": "",
+                    "description": "",
+                    "url": f"{base_url}?ima=0000&date={current_date}",
+                }
+                i += 1
+                continue
+
+            if current_ev is None:
+                i += 1
+                continue
+
+            # 3. 时间行
+            m_tr = re.match(r"^(\d{1,2}:\d{2})\s*[〜~\-−–]\s*(\d{1,2}:\d{2})$", ln)
+            if m_tr:
+                h1, m1 = m_tr.group(1).split(":")
+                h2, m2 = m_tr.group(2).split(":")
+                current_ev["start_time"] = f"{int(h1):02d}:{m1}"
+                current_ev["end_time"] = f"{int(h2):02d}:{m2}"
+                i += 1
+                continue
+            m_ts = re.match(r"^(\d{1,2}:\d{2})\s*[〜~]?$", ln)
+            if m_ts:
+                h1, m1 = m_ts.group(1).split(":")
+                current_ev["start_time"] = f"{int(h1):02d}:{m1}"
+                i += 1
+                continue
+
+            # 4. 详情/URL/标题及补充说明行
+            if ln in ("+", "-", "×", ">", "詳細はこちら"):
+                i += 1
+                continue
+            if ln.startswith("http://") or ln.startswith("https://"):
+                current_ev["url"] = ln
+                i += 1
+                continue
+            if ln.startswith("出演:") or ln.startswith("出演："):
+                current_ev["details"] = ln
+                current_ev["members"] = detect_members(ln, members)
+                extra_desc_lines.append(ln)
+                i += 1
+                continue
+
+            if not current_ev["title"]:
+                ev_venue = detect_venue(ln)
+                formatted = format_unified_title(ln, ev_venue, ln)
+                # 细分 FC 里的电视剧或抽选分类
+                refined_cat = detect_category(ln)
+                if current_ev["category"] == "TV" and refined_cat == "DRAMA":
+                    current_ev["category"] = "DRAMA"
+                elif current_ev["category"] in ("OTHER", "EVENT") and refined_cat == "LOTTERY":
+                    current_ev["category"] = "LOTTERY"
+                current_ev["title"] = formatted
+                current_ev["id"] = make_event_id("fc", current_date, formatted)
+                current_ev["venue"] = ev_venue
+                current_ev["members"] = detect_members(ln, members)
+                current_ev["description"] = ln
+            else:
+                extra_desc_lines.append(ln)
+                if "開演" in ln and not current_ev["start_time"]:
+                    m_st = re.search(r"開演\s*(\d{1,2}:\d{2})", ln)
+                    if m_st:
+                        h1, m1 = m_st.group(1).split(":")
+                        current_ev["start_time"] = f"{int(h1):02d}:{m1}"
+
             i += 1
-            continue
 
-        if not current_date:
-            i += 1
-            continue
+        flush_current()
 
-        # 页脚结束标志
-        if any(nav in ln for nav in ["EXILE TRIBE MAGAZINE", "PRIVACY", "利用規約", "Copyright", "©"]):
-            flush_current()
-            break
-
-        # 2. 分类标签行代表新的一条日程开始
-        if ln.upper() in known_cats:
-            flush_current()
-            cat = ln.upper()
-            if cat in ("STAGE", "MOVIE"):
-                cat = "EVENT"
-            elif cat in ("BIRTHDAY", "ANNIVERSARY", "FANCLUB", "OTHER"):
-                cat = "SNS"
-            current_ev = {
-                "id": "",
-                "title": "",
-                "date": current_date,
-                "end_date": "",
-                "start_time": "",
-                "end_time": "",
-                "timezone": "JST",
-                "category": cat,
-                "source": "official",
-                "source_handle": "FANTASTICS FC",
-                "venue": "",
-                "members": ["全員"],
-                "details": "",
-                "description": "",
-                "url": f"{base_url}?ima=0000&date={current_date}",
-            }
-            i += 1
-            continue
-
-        if current_ev is None:
-            i += 1
-            continue
-
-        # 3. 时间行
-        m_tr = re.match(r"^(\d{1,2}:\d{2})\s*[〜~\-−–]\s*(\d{1,2}:\d{2})$", ln)
-        if m_tr:
-            h1, m1 = m_tr.group(1).split(":")
-            h2, m2 = m_tr.group(2).split(":")
-            current_ev["start_time"] = f"{int(h1):02d}:{m1}"
-            current_ev["end_time"] = f"{int(h2):02d}:{m2}"
-            i += 1
-            continue
-        m_ts = re.match(r"^(\d{1,2}:\d{2})\s*[〜~]?$", ln)
-        if m_ts:
-            h1, m1 = m_ts.group(1).split(":")
-            current_ev["start_time"] = f"{int(h1):02d}:{m1}"
-            i += 1
-            continue
-
-        # 4. 详情/URL/标题行
-        if ln in ("+", "-", "×", ">", "詳細はこちら"):
-            i += 1
-            continue
-        if ln.startswith("http://") or ln.startswith("https://"):
-            current_ev["url"] = ln
-            i += 1
-            continue
-        if ln.startswith("出演:") or ln.startswith("出演："):
-            current_ev["details"] = ln
-            current_ev["members"] = detect_members(ln, members)
-            i += 1
-            continue
-
-        if not current_ev["title"]:
-            ev_venue = detect_venue(ln)
-            formatted = format_unified_title(ln, ev_venue, ln)
-            current_ev["title"] = formatted
-            current_ev["id"] = make_event_id("fc", current_date, formatted)
-            current_ev["venue"] = ev_venue
-            current_ev["members"] = detect_members(ln, members)
-            current_ev["description"] = ln
-
-        i += 1
-
-    flush_current()
-    print(f"  -> 从 FC 日程页提取出 {len(events)} 条日程")
+    print(f"  -> 从 FC 日程页 (至 2027-12) 共提取出 {len(events)} 条日程")
     return events
 
 
@@ -1071,8 +1281,9 @@ def fetch_x_and_ig_with_playwright(cfg: Dict[str, Any], visible: bool = False) -
         ctx = launch_browser_context(p, headless=not visible)
         page = ctx.new_page()
 
-        # 0. 抓取官网新闻、FC 日程与 bangumi.org 节目表
+        # 0. 抓取官网新闻、2027 巡演页、FC 全年日程与 bangumi.org 节目表
         collected.extend(fetch_tribe_mobile_news(page, cfg))
+        collected.extend(fetch_official_2027_tours(page, cfg))
         collected.extend(fetch_fc_schedule(page, cfg))
         collected.extend(fetch_bangumi_special(page, cfg))
 

@@ -1,6 +1,6 @@
 window.FANTASTICS_SCHEDULES = {
   "group": "FANTASTICS from EXILE TRIBE",
-  "last_updated": "2026-12-25T11:43:54+09:00",
+  "last_updated": "2026-12-25T15:09:25+09:00",
   "is_demo_data": false,
   "excluded_ids": [],
   "events": [
@@ -1399,6 +1399,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://x.com/ETS__OFFICIAL/status/2136029441952190893"
     },
     {
+      "id": "0bf36e368918",
+      "title": "『FANTASTICS 年末ドリームビッグくじ』販売・抽選受付",
+      "date": "2026-12-24",
+      "end_date": "2026-12-29",
+      "start_time": "20:30",
+      "end_time": "17:30",
+      "timezone": "JST",
+      "category": "LOTTERY",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "win2win / FANTASTICS FC会員限定販売サイト",
+      "members": [
+        "全員"
+      ],
+      "details": "写真(抽選番号付き)1枚550円 / 12/29(火)17:00 YouTube生配信で抽選会",
+      "description": "FANTASTICSのオンライン企画『FANTASTICS 年末ドリームビッグくじ』。\n販売期間：2026/12/24(木)20:30〜12/29(火)17:30予定\n抽選会オンライン配信：2026/12/29(火)17:00〜(YouTube)\nFC限定SS賞〜A賞（PROMISE最前列購入権利・終演後記念撮影会など）あり。",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11358?ima=0000"
+    },
+    {
       "id": "a00224551683",
       "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
       "date": "2026-12-24",
@@ -1475,6 +1494,26 @@ window.FANTASTICS_SCHEDULES = {
       "details": "",
       "description": "//\n堀夏喜・中島颯太 合同写真展「LIVING / SELF」\n開催記念グッズ ONLINE STORE販売決定📷\n\\\\\nご来場が叶わなかった方も、会場でお買い求めいただけなかった方も、この機会をどうぞお見逃しなく\n🛒EXILE TRIBE STATION ONLINE STORE\n販売期間:12/25(金)12:00~12/29(火)23:59",
       "url": "https://x.com/ETS__OFFICIAL/status/2136054287939854751"
+    },
+    {
+      "id": "a8372a40f049",
+      "title": "『堀夏喜・中島颯太 合同写真展「LIVING / SELF」』開催記念グッズ ONLINE STORE販売",
+      "date": "2026-12-25",
+      "end_date": "2026-12-29",
+      "start_time": "12:00",
+      "end_time": "23:59",
+      "timezone": "JST",
+      "category": "GOODS",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "EXILE TRIBE STATION ONLINE STORE",
+      "members": [
+        "堀夏喜",
+        "中島颯太"
+      ],
+      "details": "販売期間：12/25(金)12:00〜12/29(火)23:59（数量限定・1商品3点まで）",
+      "description": "『堀夏喜・中島颯太 合同写真展「LIVING / SELF」』開催記念グッズのONLINE STORE販売。\n販売期間：2026/12/25(金)12:00〜12/29(火)23:59\nお届け予定：2027年1月中旬〜下旬頃\n商品：ポストカード4枚セット、トートバッグ、Tシャツ、ステッカー、ポスター。",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11362?ima=0000"
     },
     {
       "id": "3f6d200b2173",
@@ -1975,6 +2014,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "57ea017273a4",
+      "title": "フジテレビ『あいまい弁護士 相原舞』第1話先行試写＆制作発表会見",
+      "date": "2027-01-07",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "EVENT",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "都内某所",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "2027/1/13(水)スタート フジテレビ系オリジナルドラマ 先行試写＆制作発表会見",
+      "description": "2027/1/13(水)22:00スタート フジテレビ系オリジナルドラマ『あいまい弁護士 相原舞』第1話先行試写＆制作発表会見。\n出演：八木勇征",
+      "url": "https://m.tribe-m.jp/Artist/index/168"
+    },
+    {
       "id": "bb908f451cae",
       "title": "日本テレビ『DayDay.』",
       "date": "2027-01-08",
@@ -2030,6 +2088,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週土曜日10:25~\nNST新潟総合テレビ『八千代コースター』\n出演:瀬口黎弥",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "85761890b1f8",
+      "title": "フジテレビ『逃走中』",
+      "date": "2027-01-09",
+      "end_date": "",
+      "start_time": "21:00",
+      "end_time": "23:10",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "木村慧人"
+      ],
+      "details": "出演：木村慧人",
+      "description": "フジテレビ『逃走中』\n出演：木村慧人",
+      "url": "https://www.fujitv.co.jp/tosochu/top.html"
     },
     {
       "id": "1f5b5ba93ec7",
@@ -2163,6 +2240,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
       "url": "https://www.tv-asahi.co.jp/fantastics-park/"
+    },
+    {
+      "id": "70e299576a92",
+      "title": "フジテレビ『あいまい弁護士 相原舞』",
+      "date": "2027-01-13",
+      "end_date": "",
+      "start_time": "22:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "DRAMA",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "出演：八木勇征",
+      "description": "フジテレビ『あいまい弁護士 相原舞』\n出演：八木勇征",
+      "url": "https://www.fujitv.co.jp/aimai-bengoshi/"
     },
     {
       "id": "389640a38016",
@@ -2299,6 +2395,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "68799aebf237",
+      "title": "HAPPY BIRTHDAY 澤本夏輝",
+      "date": "2027-01-19",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "ANNIVERSARY",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "澤本夏輝"
+      ],
+      "details": "",
+      "description": "HAPPY BIRTHDAY 澤本夏輝",
+      "url": "https://fnt.exfamily.jp/s/ldh06/page/schedule?ima=0000&date=2027-01-19"
+    },
+    {
       "id": "835853e7f416",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-01-19",
@@ -2374,6 +2489,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週木曜日23:59~24:54\n読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "6c86b43c78ad",
+      "title": "『超英雄祭 ALL HEROES LIVE & SHOW 2027』",
+      "date": "2027-01-21",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "EVENT",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "全員"
+      ],
+      "details": "出演：FANTASTICS",
+      "description": "『超英雄祭 ALL HEROES LIVE & SHOW 2027』\n出演：FANTASTICS",
+      "url": "https://www.tv-asahi.co.jp/my-th/eiyusai2027/"
     },
     {
       "id": "8d201c30e578",
@@ -2469,6 +2603,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週日曜日13:00~13:30\nTOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』\n出演:世界\n※セミレギュラー出演",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "01e2cb8c6602",
+      "title": "HAPPY BIRTHDAY 佐藤大樹",
+      "date": "2027-01-25",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "ANNIVERSARY",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "",
+      "description": "HAPPY BIRTHDAY 佐藤大樹",
+      "url": "https://fnt.exfamily.jp/s/ldh06/page/schedule?ima=0000&date=2027-01-25"
     },
     {
       "id": "c36a83343ea2",
@@ -2622,6 +2775,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週土曜日10:25~\nNST新潟総合テレビ『八千代コースター』\n出演:瀬口黎弥",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "c55fb2955dee",
+      "title": "『三代目 J SOUL BROTHERS 山下健二郎のZERO BASE presents 超★山フェス2027 〜HYPER EAST～ / 〜SUPER WEST～』 [東京] 東京国際フォーラム ホールA",
+      "date": "2027-01-30",
+      "end_date": "",
+      "start_time": "16:30",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[東京] 東京国際フォーラム ホールA",
+      "members": [
+        "澤本夏輝"
+      ],
+      "details": "開場 15:30 / 開演 16:30 ・出演：澤本夏輝",
+      "description": "『三代目 J SOUL BROTHERS 山下健二郎のZERO BASE presents 超★山フェス2027 〜HYPER EAST～ / 〜SUPER WEST～』 [東京] 東京国際フォーラム ホールA\n会場：東京国際フォーラム ホールA\n開場 15:30 / 開演 16:30\n出演：山下健二郎(三代目 J SOUL BROTHERS)、岩谷翔吾(THE RAMPAGE)、澤本夏輝(FANTASTICS)、THE JET BOY BANGERZ、TRF、ハナコ\nチケット料金：全席指定 ￥11,000（税込）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11309?ima=0000"
     },
     {
       "id": "ab4dd5eea9d4",
@@ -3216,6 +3388,44 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "bb81ce5cd6cf",
+      "title": "HAPPY BIRTHDAY 世界",
+      "date": "2027-02-21",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "ANNIVERSARY",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "世界"
+      ],
+      "details": "",
+      "description": "HAPPY BIRTHDAY 世界",
+      "url": "https://fnt.exfamily.jp/s/ldh06/page/schedule?ima=0000&date=2027-02-21"
+    },
+    {
+      "id": "65969ae4e638",
+      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [和歌山] 和歌山県民文化会館 大ホール",
+      "date": "2027-02-21",
+      "end_date": "",
+      "start_time": "16:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[和歌山] 和歌山県民文化会館 大ホール",
+      "members": [
+        "全員"
+      ],
+      "details": "開場 15:15 / 開演 16:00",
+      "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』\n会場：[和歌山] 和歌山県民文化会館 大ホール\n日程：2027-02-21　開場 15:15 / 開演 16:00\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
+    },
+    {
       "id": "5107b3095b7f",
       "title": "『JUNON』",
       "date": "2027-02-22",
@@ -3348,6 +3558,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "▶レギュラー・連載情報\n【テレビ】\n毎週月~木曜日9:00~11:10\n毎週金曜日9:00~10:25\n日本テレビ『DayDay.』\n出演:佐藤大樹\n※不定期レギュラーとして出演\n※出演日は決まり次第、お知らせします。\n※生放送\n※一部地域ではご覧いただけない場合があります。",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "a34d304611ed",
+      "title": "『三代目 J SOUL BROTHERS 山下健二郎のZERO BASE presents 超★山フェス2027 〜HYPER EAST～ / 〜SUPER WEST～』 [大阪] 大阪国際会議場(グランキューブ大阪) メインホール",
+      "date": "2027-02-26",
+      "end_date": "",
+      "start_time": "18:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[大阪] 大阪国際会議場(グランキューブ大阪) メインホール",
+      "members": [
+        "澤本夏輝"
+      ],
+      "details": "開場 17:00 / 開演 18:00 ・出演：澤本夏輝",
+      "description": "『三代目 J SOUL BROTHERS 山下健二郎のZERO BASE presents 超★山フェス2027 〜HYPER EAST～ / 〜SUPER WEST～』 [大阪] 大阪国際会議場(グランキューブ大阪) メインホール\n会場：大阪国際会議場(グランキューブ大阪) メインホール\n開場 17:00 / 開演 18:00\n出演：山下健二郎(三代目 J SOUL BROTHERS)、岩谷翔吾(THE RAMPAGE)、澤本夏輝(FANTASTICS)、モナキ、ミルクボーイ\nチケット料金：全席指定 ￥11,000（税込）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11309?ima=0000"
     },
     {
       "id": "c9427d5a4f8a",
@@ -3541,6 +3770,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "286972cfb2b9",
+      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [群馬] 高崎芸術劇場 大劇場",
+      "date": "2027-03-05",
+      "end_date": "",
+      "start_time": "18:30",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[群馬] 高崎芸術劇場 大劇場",
+      "members": [
+        "全員"
+      ],
+      "details": "開場 17:45 / 開演 18:30 ★追加公演★",
+      "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 ★追加公演★\n会場：[群馬] 高崎芸術劇場 大劇場\n日程：2027-03-05　開場 17:45 / 開演 18:30\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
+    },
+    {
       "id": "90615c33acc5",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-03-05",
@@ -3596,6 +3844,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週日曜日13:00~13:30\nTOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』\n出演:世界\n※セミレギュラー出演",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "14ce2dc6bea2",
+      "title": "NEW SINGLE『Echoes』スペシャルリリースイベント（関東会場）",
+      "date": "2027-03-07",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "EVENT",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "関東会場（詳細は後日案内）",
+      "members": [
+        "全員"
+      ],
+      "details": "全員撮影会・ハイタッチ会・個別2ショット撮影会・サイン会・ユニット別3ショット撮影会",
+      "description": "FANTASTICS NEW SINGLE『Echoes』ユニークQRコード応募特典スペシャルリリースイベント（関東会場）。\n出演：FANTASTICS全員\n特典会内容：全員記念撮影会 / 全員ハイタッチ会 / 個別2ショット撮影会 / 個別サイン＆宛名入れ会 / ユニット別3ショット撮影会。",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11306?ima=0000"
     },
     {
       "id": "50da06f8b149",
@@ -3711,6 +3978,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週木曜日23:59~24:54\n読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "4b38a945473d",
+      "title": "HAPPY BIRTHDAY 瀬口黎弥",
+      "date": "2027-03-11",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "ANNIVERSARY",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "瀬口黎弥"
+      ],
+      "details": "",
+      "description": "HAPPY BIRTHDAY 瀬口黎弥",
+      "url": "https://fnt.exfamily.jp/s/ldh06/page/schedule?ima=0000&date=2027-03-11"
     },
     {
       "id": "512b9405b9a0",
@@ -3904,6 +4190,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "18d2e3d39dd6",
+      "title": "映画『マッシュル』",
+      "date": "2027-03-19",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MOVIE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "出演：佐藤大樹",
+      "description": "映画『マッシュル』\n出演：佐藤大樹",
+      "url": "https://mashle.toho-movie.jp/"
+    },
+    {
       "id": "41eb96467688",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-03-19",
@@ -4095,6 +4400,44 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "4f33411eb0f9",
+      "title": "ライブステージ『BACK TO THE MEMORIES 祭』Blu-ray",
+      "date": "2027-03-26",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "RELEASE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "全員"
+      ],
+      "details": "",
+      "description": "ライブステージ『BACK TO THE MEMORIES 祭』Blu-ray",
+      "url": "https://fantastage.com/blu-ray/matsuri/"
+    },
+    {
+      "id": "4188c3099f87",
+      "title": "映画『ENJU エンジュ』",
+      "date": "2027-03-26",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MOVIE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "出演：八木勇征",
+      "description": "映画『ENJU エンジュ』\n出演：八木勇征",
+      "url": "https://www.enju-movie.com/"
+    },
+    {
       "id": "31e9e04d62c8",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-03-26",
@@ -4226,6 +4569,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
       "url": "https://www.tv-asahi.co.jp/fantastics-park/"
+    },
+    {
+      "id": "14ca46dd10f0",
+      "title": "DVD/Blu-ray Disc『LDH LIVE-EXPO 2026 -PERFECT YEAR BEST-』発売",
+      "date": "2027-03-31",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "RELEASE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "全員"
+      ],
+      "details": "DVD2枚組 / Blu-ray2枚組（早期予約特典は2027/1/31まで）",
+      "description": "2026年11月MUFGスタジアム(国立競技場)で開催された『LDH LIVE-EXPO 2026 -PERFECT YEAR BEST-』のLIVE映像作品をリリース。\n一般流通商品：￥11,000(税込) / オフィシャルSHOP限定商品：￥15,400(税込)\n※早期予約特典『別冊ブックレット』は2027/1/31(日)23:59まで。",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11339?ima=0000"
     },
     {
       "id": "336c062ff53e",
@@ -4515,6 +4877,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "726d33e1bafb",
+      "title": "NEW SINGLE『Echoes』スペシャルリリースイベント（関西会場）",
+      "date": "2027-04-10",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "EVENT",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "関西会場（詳細は後日案内）",
+      "members": [
+        "全員"
+      ],
+      "details": "全員撮影会・ハイタッチ会・個別2ショット撮影会・サイン会・ユニット別3ショット撮影会",
+      "description": "FANTASTICS NEW SINGLE『Echoes』ユニークQRコード応募特典スペシャルリリースイベント（関西会場）。\n出演：FANTASTICS全員\n特典会内容：全員記念撮影会 / 全員ハイタッチ会 / 個別2ショット撮影会 / 個別サイン＆宛名入れ会 / ユニット別3ショット撮影会。",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11306?ima=0000"
+    },
+    {
       "id": "768894aa4ada",
       "title": "TOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』",
       "date": "2027-04-11",
@@ -4647,6 +5028,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週木曜日23:59~24:54\n読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "9acb3d21adb1",
+      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [山梨] YCC県民文化ホール (山梨県立県民文化ホール)",
+      "date": "2027-04-15",
+      "end_date": "",
+      "start_time": "18:30",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[山梨] YCC県民文化ホール (山梨県立県民文化ホール)",
+      "members": [
+        "全員"
+      ],
+      "details": "開場 17:45 / 開演 18:30",
+      "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』\n会場：[山梨] YCC県民文化ホール (山梨県立県民文化ホール)\n日程：2027-04-15　開場 17:45 / 開演 18:30\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
     },
     {
       "id": "47df35db11b6",
@@ -5126,6 +5526,26 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "a66a87613107",
+      "title": "『EXILE B HAPPY SHOW 〜ワンダーヤード〜 2027』",
+      "date": "2027-05-04",
+      "end_date": "",
+      "start_time": "17:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "立川ステージガーデン",
+      "members": [
+        "木村慧人",
+        "中島颯太"
+      ],
+      "details": "開場 16:00 / 開演 17:00",
+      "description": "LDHが贈るキッズエンタテインメント『EXILE B HAPPY SHOW 〜ワンダーヤード〜 2027』\n会場：立川ステージガーデン\n日程：2027/5/4(火・祝) 開場16:00 / 開演17:00\nチケット：大人 ￥12,100 / こども ￥4,400（税込）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11322?ima=0000"
+    },
+    {
       "id": "5b9f28b66bf5",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-05-04",
@@ -5183,6 +5603,46 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
+      "id": "20d560027172",
+      "title": "『EXILE B HAPPY SHOW 〜ワンダーヤード〜 2027』（昼公演）",
+      "date": "2027-05-05",
+      "end_date": "",
+      "start_time": "12:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "立川ステージガーデン",
+      "members": [
+        "木村慧人",
+        "中島颯太"
+      ],
+      "details": "開場 11:00 / 開演 12:00",
+      "description": "LDHが贈るキッズエンタテインメント『EXILE B HAPPY SHOW 〜ワンダーヤード〜 2027』昼公演\n会場：立川ステージガーデン\n日程：2027/5/5(水・祝) 開場11:00 / 開演12:00\nチケット：大人 ￥12,100 / こども ￥4,400（税込）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11322?ima=0000"
+    },
+    {
+      "id": "e06760e90164",
+      "title": "『EXILE B HAPPY SHOW 〜ワンダーヤード〜 2027』（夜公演）",
+      "date": "2027-05-05",
+      "end_date": "",
+      "start_time": "17:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "立川ステージガーデン",
+      "members": [
+        "木村慧人",
+        "中島颯太"
+      ],
+      "details": "開場 16:00 / 開演 17:00",
+      "description": "LDHが贈るキッズエンタテインメント『EXILE B HAPPY SHOW 〜ワンダーヤード〜 2027』夜公演\n会場：立川ステージガーデン\n日程：2027/5/5(水・祝) 開場16:00 / 開演17:00\nチケット：大人 ￥12,100 / こども ￥4,400（税込）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11322?ima=0000"
+    },
+    {
       "id": "7c50ed8eabab",
       "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
       "date": "2027-05-06",
@@ -5201,6 +5661,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週木曜日23:59~24:54\n読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "e805779b9d26",
+      "title": "HAPPY BIRTHDAY 八木勇征",
+      "date": "2027-05-06",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "ANNIVERSARY",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "",
+      "description": "HAPPY BIRTHDAY 八木勇征",
+      "url": "https://fnt.exfamily.jp/s/ldh06/page/schedule?ima=0000&date=2027-05-06"
     },
     {
       "id": "5ccbe675990f",
@@ -5260,6 +5739,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "940f7970e83d",
+      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [愛媛] 松山市民会館 大ホール",
+      "date": "2027-05-08",
+      "end_date": "",
+      "start_time": "17:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[愛媛] 松山市民会館 大ホール",
+      "members": [
+        "全員"
+      ],
+      "details": "開場 16:15 / 開演 17:00",
+      "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』\n会場：[愛媛] 松山市民会館 大ホール\n日程：2027-05-08　開場 16:15 / 開演 17:00\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
+    },
+    {
       "id": "a4f2f5277256",
       "title": "TOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』",
       "date": "2027-05-09",
@@ -5277,6 +5775,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週日曜日13:00~13:30\nTOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』\n出演:世界\n※セミレギュラー出演",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "d62c143b3eca",
+      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [高知] 新来島高知重工ホール(高知県立県民文化ホール) オレンジホール",
+      "date": "2027-05-09",
+      "end_date": "",
+      "start_time": "17:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[高知] 新来島高知重工ホール(高知県立県民文化ホール) オレンジホール",
+      "members": [
+        "全員"
+      ],
+      "details": "開場 16:15 / 開演 17:00 ★追加公演★",
+      "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 ★追加公演★\n会場：[高知] 新来島高知重工ホール(高知県立県民文化ホール) オレンジホール\n日程：2027-05-09　開場 16:15 / 開演 17:00\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
     },
     {
       "id": "cc21b9c9d4cb",
@@ -5814,6 +6331,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "2ab2aaf4d739",
+      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [広島] 広島文化学園HBGホール",
+      "date": "2027-05-29",
+      "end_date": "",
+      "start_time": "19:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[広島] 広島文化学園HBGホール",
+      "members": [
+        "全員"
+      ],
+      "details": "開場 18:15 / 開演 19:00",
+      "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』\n会場：[広島] 広島文化学園HBGホール\n日程：2027-05-29　開場 18:15 / 開演 19:00\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
+    },
+    {
       "id": "89f89b756f02",
       "title": "TOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』",
       "date": "2027-05-30",
@@ -5850,6 +6386,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週火曜日24:57~\nメ~テレ『ホリナツのカンムリ』\n出演:堀夏喜\nYouTube:",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "e542d3a2687b",
+      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [熊本] 熊本城ホール メインホール",
+      "date": "2027-06-01",
+      "end_date": "",
+      "start_time": "19:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[熊本] 熊本城ホール メインホール",
+      "members": [
+        "全員"
+      ],
+      "details": "開場 18:15 / 開演 19:00",
+      "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』\n会場：[熊本] 熊本城ホール メインホール\n日程：2027-06-01　開場 18:15 / 開演 19:00\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
     },
     {
       "id": "f4254cfc6f6d",
@@ -5965,6 +6520,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "毎月4日発売（自动展开至 2027 年）",
       "description": "【雑誌連載】\n毎月4日発売\n『日経エンタテインメント!』\n「The Only One ~with entertainment!」\n掲載:八木勇征",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "3639f25bfa41",
+      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [静岡] アクトシティ浜松 大ホール",
+      "date": "2027-06-04",
+      "end_date": "",
+      "start_time": "19:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[静岡] アクトシティ浜松 大ホール",
+      "members": [
+        "全員"
+      ],
+      "details": "開場 18:15 / 開演 19:00",
+      "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』\n会場：[静岡] アクトシティ浜松 大ホール\n日程：2027-06-04　開場 18:15 / 開演 19:00\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
     },
     {
       "id": "27e515f20cb6",
@@ -6232,6 +6806,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週日曜日13:00~13:30\nTOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』\n出演:世界\n※セミレギュラー出演",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "f54bb66ad578",
+      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [秋田] あきた芸術劇場ミルハス 大ホール",
+      "date": "2027-06-13",
+      "end_date": "",
+      "start_time": "17:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[秋田] あきた芸術劇場ミルハス 大ホール",
+      "members": [
+        "全員"
+      ],
+      "details": "開場 16:15 / 開演 17:00",
+      "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』\n会場：[秋田] あきた芸術劇場ミルハス 大ホール\n日程：2027-06-13　開場 16:15 / 開演 17:00\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
     },
     {
       "id": "eea8d41b2ce0",
@@ -6540,6 +7133,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "2d900c9fa383",
+      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [岐阜] 長良川国際会議場",
+      "date": "2027-06-25",
+      "end_date": "",
+      "start_time": "19:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[岐阜] 長良川国際会議場",
+      "members": [
+        "全員"
+      ],
+      "details": "開場 18:15 / 開演 19:00",
+      "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』\n会場：[岐阜] 長良川国際会議場\n日程：2027-06-25　開場 18:15 / 開演 19:00\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
+    },
+    {
       "id": "6f426077c6a5",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-06-25",
@@ -6595,6 +7207,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週日曜日13:00~13:30\nTOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』\n出演:世界\n※セミレギュラー出演",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "87751d7ba503",
+      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [北海道] 札幌文化芸術劇場 hitaru",
+      "date": "2027-06-28",
+      "end_date": "",
+      "start_time": "18:30",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[北海道] 札幌文化芸術劇場 hitaru",
+      "members": [
+        "全員"
+      ],
+      "details": "開場 17:45 / 開演 18:30 ★追加公演★",
+      "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 ★追加公演★\n会場：[北海道] 札幌文化芸術劇場 hitaru\n日程：2027-06-28　開場 17:45 / 開演 18:30\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
     },
     {
       "id": "05ac718ae9e4",
@@ -6882,6 +7513,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週木曜日23:59~24:54\n読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "a51a4c00ce17",
+      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [神奈川] よこすか芸術劇場",
+      "date": "2027-07-08",
+      "end_date": "",
+      "start_time": "18:30",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[神奈川] よこすか芸術劇場",
+      "members": [
+        "全員"
+      ],
+      "details": "開場 17:45 / 開演 18:30 ★追加公演★",
+      "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 ★追加公演★\n会場：[神奈川] よこすか芸術劇場\n日程：2027-07-08　開場 17:45 / 開演 18:30\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
     },
     {
       "id": "bd687b5051c3",
@@ -7285,6 +7935,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "4bb3994fcc30",
+      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [岡山] 岡山芸術創造劇場ハレノワ",
+      "date": "2027-07-23",
+      "end_date": "",
+      "start_time": "18:30",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[岡山] 岡山芸術創造劇場ハレノワ",
+      "members": [
+        "全員"
+      ],
+      "details": "開場 17:45 / 開演 18:30",
+      "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』\n会場：[岡山] 岡山芸術創造劇場ハレノワ\n日程：2027-07-23　開場 17:45 / 開演 18:30\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
+    },
+    {
       "id": "32306f613131",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-07-23",
@@ -7340,6 +8009,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週日曜日13:00~13:30\nTOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』\n出演:世界\n※セミレギュラー出演",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "7de10e2640ab",
+      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [鳥取] 米子コンベンションセンター BiG SHiP",
+      "date": "2027-07-25",
+      "end_date": "",
+      "start_time": "17:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[鳥取] 米子コンベンションセンター BiG SHiP",
+      "members": [
+        "全員"
+      ],
+      "details": "開場 16:15 / 開演 17:00",
+      "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』\n会場：[鳥取] 米子コンベンションセンター BiG SHiP\n日程：2027-07-25　開場 16:15 / 開演 17:00\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
     },
     {
       "id": "7381a06d53bf",
@@ -7457,6 +8145,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "69e814582618",
+      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [愛知] 名古屋国際会議場センチュリーホール",
+      "date": "2027-07-30",
+      "end_date": "",
+      "start_time": "18:30",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[愛知] 名古屋国際会議場センチュリーホール",
+      "members": [
+        "全員"
+      ],
+      "details": "開場 17:45 / 開演 18:30",
+      "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』\n会場：[愛知] 名古屋国際会議場センチュリーホール\n日程：2027-07-30　開場 17:45 / 開演 18:30\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
+    },
+    {
       "id": "0dfa49c9025f",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-07-30",
@@ -7493,6 +8200,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週土曜日10:25~\nNST新潟総合テレビ『八千代コースター』\n出演:瀬口黎弥",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "a805661cfd40",
+      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [愛知] 名古屋国際会議場センチュリーホール",
+      "date": "2027-07-31",
+      "end_date": "",
+      "start_time": "17:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[愛知] 名古屋国際会議場センチュリーホール",
+      "members": [
+        "全員"
+      ],
+      "details": "開場 16:15 / 開演 17:00",
+      "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』\n会場：[愛知] 名古屋国際会議場センチュリーホール\n日程：2027-07-31　開場 16:15 / 開演 17:00\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
     },
     {
       "id": "9628fa1b0121",
@@ -7646,6 +8372,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "▶レギュラー・連載情報\n【テレビ】\n毎週月~木曜日9:00~11:10\n毎週金曜日9:00~10:25\n日本テレビ『DayDay.』\n出演:佐藤大樹\n※不定期レギュラーとして出演\n※出演日は決まり次第、お知らせします。\n※生放送\n※一部地域ではご覧いただけない場合があります。",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "785b4f26ef88",
+      "title": "HAPPY BIRTHDAY 堀夏喜",
+      "date": "2027-08-06",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "ANNIVERSARY",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "堀夏喜"
+      ],
+      "details": "",
+      "description": "HAPPY BIRTHDAY 堀夏喜",
+      "url": "https://fnt.exfamily.jp/s/ldh06/page/schedule?ima=0000&date=2027-08-06"
     },
     {
       "id": "5577ea6e2ebb",
@@ -7915,6 +8660,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "4fa7e41eda13",
+      "title": "HAPPY BIRTHDAY 木村慧人",
+      "date": "2027-08-16",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "ANNIVERSARY",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "木村慧人"
+      ],
+      "details": "",
+      "description": "HAPPY BIRTHDAY 木村慧人",
+      "url": "https://fnt.exfamily.jp/s/ldh06/page/schedule?ima=0000&date=2027-08-16"
+    },
+    {
       "id": "f1a297b3201b",
       "title": "メ~テレ『ホリナツのカンムリ』",
       "date": "2027-08-17",
@@ -7989,6 +8753,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
       "url": "https://www.tv-asahi.co.jp/fantastics-park/"
+    },
+    {
+      "id": "11750c45667b",
+      "title": "HAPPY BIRTHDAY 中島颯太",
+      "date": "2027-08-18",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "ANNIVERSARY",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "中島颯太"
+      ],
+      "details": "",
+      "description": "HAPPY BIRTHDAY 中島颯太",
+      "url": "https://fnt.exfamily.jp/s/ldh06/page/schedule?ima=0000&date=2027-08-18"
     },
     {
       "id": "0a996bfde261",
@@ -8565,6 +9348,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "870014587df4",
+      "title": "FANTARO DAY",
+      "date": "2027-09-09",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "ANNIVERSARY",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "全員"
+      ],
+      "details": "",
+      "description": "FANTARO DAY",
+      "url": "https://fnt.exfamily.jp/s/ldh06/page/schedule?ima=0000&date=2027-09-09"
+    },
+    {
       "id": "f06a171d8122",
       "title": "日本テレビ『DayDay.』",
       "date": "2027-09-10",
@@ -8736,6 +9538,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
+      "id": "b9a4c1a191c0",
+      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [新潟] 新潟県民会館 大ホール",
+      "date": "2027-09-15",
+      "end_date": "",
+      "start_time": "18:30",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[新潟] 新潟県民会館 大ホール",
+      "members": [
+        "全員"
+      ],
+      "details": "開場 17:45 / 開演 18:30 ★追加公演★",
+      "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 ★追加公演★\n会場：[新潟] 新潟県民会館 大ホール\n日程：2027-09-15　開場 17:45 / 開演 18:30\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
+    },
+    {
       "id": "9a98ae2e9441",
       "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
       "date": "2027-09-16",
@@ -8775,6 +9596,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "95a6c3061132",
+      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [福井] フェニックス・プラザ エルピス大ホール",
+      "date": "2027-09-17",
+      "end_date": "",
+      "start_time": "18:30",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[福井] フェニックス・プラザ エルピス大ホール",
+      "members": [
+        "全員"
+      ],
+      "details": "開場 17:45 / 開演 18:30 ★追加公演★",
+      "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 ★追加公演★\n会場：[福井] フェニックス・プラザ エルピス大ホール\n日程：2027-09-17　開場 17:45 / 開演 18:30\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
+    },
+    {
       "id": "0d4b522b6ce4",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-09-17",
@@ -8811,6 +9651,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週土曜日10:25~\nNST新潟総合テレビ『八千代コースター』\n出演:瀬口黎弥",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "420f4c72f9e9",
+      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [石川] 本多の森 北電ホール",
+      "date": "2027-09-18",
+      "end_date": "",
+      "start_time": "17:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[石川] 本多の森 北電ホール",
+      "members": [
+        "全員"
+      ],
+      "details": "開場 16:15 / 開演 17:00 ★追加公演★",
+      "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 ★追加公演★\n会場：[石川] 本多の森 北電ホール\n日程：2027-09-18　開場 16:15 / 開演 17:00\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
     },
     {
       "id": "4dcd372ea365",
@@ -9233,6 +10092,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "bb184652e6e8",
+      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [京都] ロームシアター京都 メインホール",
+      "date": "2027-10-05",
+      "end_date": "",
+      "start_time": "18:30",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[京都] ロームシアター京都 メインホール",
+      "members": [
+        "全員"
+      ],
+      "details": "開場 17:45 / 開演 18:30 ★追加公演★",
+      "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 ★追加公演★\n会場：[京都] ロームシアター京都 メインホール\n日程：2027-10-05　開場 17:45 / 開演 18:30\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
+    },
+    {
       "id": "b2397dd0ac1d",
       "title": "FM大阪『みんなでつくるラジオ「FANTASTIC RADIO」』",
       "date": "2027-10-05",
@@ -9288,6 +10166,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（已自动更新至 2027 年）",
       "description": "テレビ朝日『ファンタスティックPARK』 常规播出",
       "url": "https://www.tv-asahi.co.jp/fantastics-park/"
+    },
+    {
+      "id": "eff3dfde5cb8",
+      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [奈良] なら100年会館 大ホール",
+      "date": "2027-10-06",
+      "end_date": "",
+      "start_time": "19:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[奈良] なら100年会館 大ホール",
+      "members": [
+        "全員"
+      ],
+      "details": "開場 18:15 / 開演 19:00 ★追加公演★",
+      "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 ★追加公演★\n会場：[奈良] なら100年会館 大ホール\n日程：2027-10-06　開場 18:15 / 開演 19:00\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
     },
     {
       "id": "31c89c16a486",
@@ -9787,6 +10684,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "3567a4086ee3",
+      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [大分] 大分 iichiko グランシアタ",
+      "date": "2027-10-24",
+      "end_date": "",
+      "start_time": "17:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[大分] 大分 iichiko グランシアタ",
+      "members": [
+        "全員"
+      ],
+      "details": "開場 16:15 / 開演 17:00 ★追加公演★",
+      "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 ★追加公演★\n会場：[大分] 大分 iichiko グランシアタ\n日程：2027-10-24　開場 16:15 / 開演 17:00\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
+    },
+    {
       "id": "7688bbb07d15",
       "title": "メ~テレ『ホリナツのカンムリ』",
       "date": "2027-10-26",
@@ -9804,6 +10720,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週火曜日24:57~\nメ~テレ『ホリナツのカンムリ』\n出演:堀夏喜\nYouTube:",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "f95df040562a",
+      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [佐賀] ミズ ウェルビー ホール(佐賀市文化会館)",
+      "date": "2027-10-26",
+      "end_date": "",
+      "start_time": "18:30",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[佐賀] ミズ ウェルビー ホール(佐賀市文化会館)",
+      "members": [
+        "全員"
+      ],
+      "details": "開場 17:45 / 開演 18:30 ★追加公演★",
+      "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 ★追加公演★\n会場：[佐賀] ミズ ウェルビー ホール(佐賀市文化会館)\n日程：2027-10-26　開場 17:45 / 開演 18:30\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
     },
     {
       "id": "40f974483aa5",
@@ -9957,6 +10892,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週日曜日13:00~13:30\nTOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』\n出演:世界\n※セミレギュラー出演",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "fbf78c10d1f0",
+      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [茨城] 水戸市民会館 グロービスホール",
+      "date": "2027-11-01",
+      "end_date": "",
+      "start_time": "18:30",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[茨城] 水戸市民会館 グロービスホール",
+      "members": [
+        "全員"
+      ],
+      "details": "開場 17:45 / 開演 18:30 ★追加公演★",
+      "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 ★追加公演★\n会場：[茨城] 水戸市民会館 グロービスホール\n日程：2027-11-01　開場 17:45 / 開演 18:30\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
     },
     {
       "id": "e0c7a84cdc11",
@@ -10819,6 +11773,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "467c9a550649",
+      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [山形] やまぎん県民ホール（山形県総合文化芸術館）",
+      "date": "2027-12-03",
+      "end_date": "",
+      "start_time": "18:30",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "[山形] やまぎん県民ホール(山形県総合文化芸術館)",
+      "members": [
+        "全員"
+      ],
+      "details": "開場 17:45 / 開演 18:30 ★追加公演★",
+      "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 ★追加公演★\n会場：[山形] やまぎん県民ホール(山形県総合文化芸術館)\n日程：2027-12-03　開場 17:45 / 開演 18:30\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
+      "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
+    },
+    {
       "id": "1faac91871a2",
       "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
       "date": "2027-12-03",
@@ -10893,6 +11866,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週日曜日13:00~13:30\nTOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』\n出演:世界\n※セミレギュラー出演",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "ad82aa742aea",
+      "title": "FANTASTICSデビュー日",
+      "date": "2027-12-05",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "ANNIVERSARY",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "全員"
+      ],
+      "details": "",
+      "description": "FANTASTICSデビュー日",
+      "url": "https://fnt.exfamily.jp/s/ldh06/page/schedule?ima=0000&date=2027-12-05"
     },
     {
       "id": "cbe03cd5f7ab",
