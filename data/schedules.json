@@ -1,6 +1,6 @@
 {
   "group": "FANTASTICS from EXILE TRIBE",
-  "last_updated": "2026-12-25T15:09:25+09:00",
+  "last_updated": "2026-12-25T15:17:05+09:00",
   "is_demo_data": false,
   "excluded_ids": [],
   "events": [
@@ -1349,7 +1349,7 @@
       "start_time": "17:00",
       "end_time": "",
       "timezone": "JST",
-      "category": "EVENT",
+      "category": "GOODS",
       "source": "x",
       "source_handle": "@ETS__OFFICIAL",
       "venue": "EXILE TRIBE STATION",
@@ -1381,13 +1381,13 @@
     },
     {
       "id": "4d98cb127988",
-      "title": "EXILE TRIBE STATION『FANTASTICS VOCALIST LIVE 2026 \"山羊と犬\"』",
+      "title": "EXILE TRIBE STATION『FANTASTICS VOCALIST LIVE 2026 \"山羊と犬\"』TRIBE PHOTO販売",
       "date": "2026-12-24",
       "end_date": "",
       "start_time": "18:00",
       "end_time": "",
       "timezone": "JST",
-      "category": "LIVE",
+      "category": "GOODS",
       "source": "x",
       "source_handle": "@ETS__OFFICIAL",
       "venue": "EXILE TRIBE STATION",
@@ -1464,7 +1464,7 @@
       "start_time": "10:00",
       "end_time": "",
       "timezone": "JST",
-      "category": "MAGAZINE",
+      "category": "GOODS",
       "source": "x",
       "source_handle": "@GL9_FB",
       "venue": "HMV&BOOKS online",
@@ -1474,26 +1474,6 @@
       "details": "12/25(金)10時から、HMV&BOOKS onlineにて、",
       "description": "/\nGL-9 FANTASTICS MUSEUM\nグッズEC販売決定!!\n\\\n12/25(金)10時から、HMV&BOOKS onlineにて、\n開催記念グッズの事後販売が決定いたしました\n販売期間\n12/25(金)10:00~1/11(月・祝)23:59\n先着順の販売となります。\n▼詳細はこちら\nhmv.co.jp/news/article/2...\n#FANTASTICS\n@fantastics_fext",
       "url": "https://x.com/GL9_FB/status/2135571230506021239"
-    },
-    {
-      "id": "692253773b36",
-      "title": "EXILE TRIBE STATION堀夏喜・中島颯太 合同写真展「LIVING / SELF」",
-      "date": "2026-12-25",
-      "end_date": "2026-12-29",
-      "start_time": "12:00",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "EVENT",
-      "source": "x",
-      "source_handle": "@ETS__OFFICIAL",
-      "venue": "EXILE TRIBE STATION",
-      "members": [
-        "堀夏喜",
-        "中島颯太"
-      ],
-      "details": "",
-      "description": "//\n堀夏喜・中島颯太 合同写真展「LIVING / SELF」\n開催記念グッズ ONLINE STORE販売決定📷\n\\\\\nご来場が叶わなかった方も、会場でお買い求めいただけなかった方も、この機会をどうぞお見逃しなく\n🛒EXILE TRIBE STATION ONLINE STORE\n販売期間:12/25(金)12:00~12/29(火)23:59",
-      "url": "https://x.com/ETS__OFFICIAL/status/2136054287939854751"
     },
     {
       "id": "a8372a40f049",

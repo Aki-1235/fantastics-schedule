@@ -54,9 +54,17 @@ def detect_category(text: str) -> str:
     t = unicodedata.normalize("NFKC", text).upper()
     if any(k in t for k in ["DAYDAY", "Mステ", "ミュージックステーション", "CDTV", "ジョブチューン", "有吉ゼミ", "ファンタスティックPARK"]):
         return "TV"
-    if any(k in t for k in ["抽選", "先行受付", "先行抽選", "チケットトレード", "エントリー受付", "当落", "シリアル応募"]):
+    if any(k in t for k in ["抽選", "先行受付", "先行抽選", "チケットトレード", "エントリー受付", "当落", "シリアル応募", "観覧募集"]):
         return "LOTTERY"
-    if any(k in t for k in ["誕生日", "BIRTHDAY", "ANNIVERSARY", "デビュー日", "記念日", "結成"]):
+    # 物贩 / 周边 / PHOTO贩售 / 扭蛋 / POP-UP / ETS 线上贩售优先于 LIVE / EVENT / MAGAZINE（避免“LIVE PHOTO販売”“写真展グッズ”“GL-9グッズEC販売”被误判）
+    if any(k in t for k in [
+        "GOODS", "グッズ", "物販", "PHOTO販売", "PHOTO発売", "TRIBE PHOTO", "TRIBEPHOTO",
+        "CAPSULE", "カプセル", "受注販売", "事後販売", "EC販売", "グッズ販売", "販売決定", "販売スタート",
+        "POPUP", "POP-UP", "ポップアップ", "EXILE TRIBE STATION", "トラステ", "ONLINE STORE",
+        "アクスタ", "アクリルスタンド", "フォトカード", "キーホルダー"
+    ]):
+        return "GOODS"
+    if any(k in t for k in ["HAPPY BIRTHDAY", "誕生日", "デビュー日", "FANTARO DAY", "結成記念日"]):
         return "ANNIVERSARY"
     # 先行试映会、制作发表会、发售纪念活动、写真展等优先判为 EVENT（避免因正文提到ドラマ/発売被误判）
     if any(k in t for k in ["試写会", "制作発表", "発表会", "リリースイベント", "発売記念イベント", "写真展", "展覧会", "展示", "ハイタッチ", "お渡し会", "舞台挨拶", "トークショー", "点灯式", "公開収録", "公開録音"]):
@@ -80,8 +88,6 @@ def detect_category(text: str) -> str:
         return "RADIO"
     if any(k in t for k in ["屋外広告", "広告"]):
         return "OTHER"
-    if any(k in t for k in ["GOODS", "グッズ", "販売", "受注販売", "事後販売", "POPUP", "POP-UP", "ポップアップ", "トラステ"]):
-        return "GOODS"
     if any(k in t for k in ["RELEASE", "SINGLE", "ALBUM", "発売", "リリース", "配信", "MV", "PRE-SAVE", "DVD", "BLU-RAY"]):
         return "RELEASE"
     return "OTHER"
