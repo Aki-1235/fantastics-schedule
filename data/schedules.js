@@ -1,6 +1,6 @@
 window.FANTASTICS_SCHEDULES = {
   "group": "FANTASTICS from EXILE TRIBE",
-  "last_updated": "2026-12-25T15:42:26+09:00",
+  "last_updated": "2026-12-25T15:51:54+09:00",
   "is_demo_data": false,
   "excluded_ids": [],
   "events": [
@@ -1438,6 +1438,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "86a2bef56efd",
+      "title": "『B-PASS 2027年2月号』",
+      "date": "2026-12-25",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "x",
+      "source_handle": "@BP_40th",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "表紙：八木勇征（12月25日(金)発売）",
+      "description": "B-PASS 2027年2月号\n12月25日（金）発売\n表紙：八木勇征（@yuseiyagi_YY）",
+      "url": "https://www.shinko-music.co.jp/item/pid217557/"
+    },
+    {
       "id": "b763a6441b43",
       "title": "HMV&BOOKS online『GL-9 FANTASTICS MUSEUM グッズEC販売決定!! 12/25(金)10...』",
       "date": "2026-12-25",
@@ -1877,6 +1896,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "毎月4日発売（自动展开至 2027 年）",
       "description": "【雑誌連載】\n毎月4日発売\n『日経エンタテインメント!』\n「The Only One ~with entertainment!」\n掲載:八木勇征",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "7796be7e1a57",
+      "title": "『サンデー毎日 2027年1/17・24合併号』",
+      "date": "2027-01-04",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "x",
+      "source_handle": "X 雑誌公式",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "表紙・インタビュー掲載（2027/1/4(月)発売）",
+      "description": "2027/1/4(月)発売\n『サンデー毎日 2027年1/17･24合併号』表紙解禁",
+      "url": ""
     },
     {
       "id": "e8268fb8b8c3",

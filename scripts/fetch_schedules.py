@@ -70,7 +70,7 @@ def detect_category(text: str) -> str:
     if any(k in t for k in ["試写会", "制作発表", "発表会", "リリースイベント", "発売記念イベント", "写真展", "展覧会", "展示", "ハイタッチ", "お渡し会", "舞台挨拶", "トークショー", "点灯式", "公開収録", "公開録音"]):
         return "EVENT"
     # 杂志/封面/几月号优先判为 MAGAZINE（避免因正文含「発売」被判为唱片 RELEASE）
-    if any(k in t for k in ["MAGAZINE", "雑誌", "表紙", "巻頭", "月号", "写真集", "BOOKS", "GL-9", "B-PASS", "JUNON", "ANAN", "PASH"]):
+    if any(k in t for k in ["MAGAZINE", "雑誌", "表紙", "バックカバー", "巻頭", "巻末", "月号", "合併号", "増刊", "写真集", "BOOKS", "GL-9", "B-PASS", "BPASS", "JUNON", "ANAN", "PASH", "サンデー毎日"]):
         return "MAGAZINE"
     if any(k in t for k in ["STATIONHEAD", "リスニングパーティ", "YOUTUBE", "生配信", "ABEMA", "CL", "TVER"]):
         return "WEB"
@@ -102,8 +102,8 @@ def parse_jp_datetime(text: str, fallback_dt: datetime) -> Tuple[Optional[str], 
     若未明确提到未来日程日期，则仅在文本像「出演/放送/配信/発売/公開」预告时回退到发帖日期，否则返回 None（过滤纯日常晒照）。
     """
     text = unicodedata.normalize("NFKC", text)
-    # 排除杂志刊号（如 2026/12/09号、12/9号、12月9日号），避免被误识别为发售日期
-    date_text = re.sub(r"(?:20\d{2}\s*[年/\-\.]\s*)?\d{1,2}\s*[月/\-\.]\s*\d{1,2}\s*日?\s*号", " ", text)
+    # 排除杂志刊号（如 2026/12/09号、12/9号、12月9日号、2027年1/17・24合併号），避免被误识别为发售日期
+    date_text = re.sub(r"(?:20\d{2}\s*[年/\-\.]\s*)?\d{1,2}\s*[月/\-\.]\s*\d{1,2}(?:\s*[・･/〜~\-]\s*\d{1,2})?\s*日?\s*(?:合併|増刊)?号", " ", text)
     year = fallback_dt.year
     date_str: Optional[str] = None
     end_date_str: str = ""

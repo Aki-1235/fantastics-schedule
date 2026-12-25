@@ -29,7 +29,10 @@
   "x_search_queries": [
     "(#FANTASTICS OR FANTASTICS) (出演 OR ゲスト)",
     "(#世界 OR #佐藤大樹 OR #澤本夏輝 OR #瀬口黎弥) (出演 OR ゲスト)",
-    "(#堀夏喜 OR #木村慧人 OR #八木勇征 OR #中島颯太) (出演 OR ゲスト)"
+    "(#堀夏喜 OR #木村慧人 OR #八木勇征 OR #中島颯太) (出演 OR ゲスト)",
+    "(#FANTASTICS OR FANTASTICS) (表紙 OR 掲載 OR 雑誌 OR 増刊 OR 合併号)",
+    "(#世界 OR #佐藤大樹 OR #澤本夏輝 OR #瀬口黎弥) (表紙 OR 掲載 OR 雑誌 OR 増刊 OR 合併号)",
+    "(#堀夏喜 OR #木村慧人 OR #八木勇征 OR #中島颯太) (表紙 OR 掲載 OR 雑誌 OR 増刊 OR 合併号)"
   ],
   "youtube_channel_id": "",
   "official_urls": [
