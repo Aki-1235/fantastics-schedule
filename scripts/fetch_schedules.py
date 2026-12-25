@@ -69,13 +69,18 @@ def detect_category(text: str) -> str:
         return "GOODS"
     if any(k in t for k in ["HAPPY BIRTHDAY", "誕生日", "デビュー日", "FANTARO DAY", "結成記念日"]):
         return "ANNIVERSARY"
+    # 明确为线上报道/采访文章（如「記事を読む」「レポート記事」）优先判为 WEB，避免因标题提到「発表会」「展覧会」被误判为线下 EVENT
+    if any(k in t for k in ["記事を読む", "記事はこちら", "インタビュー記事", "レポート記事", "レポ公開", "WEB記事"]):
+        return "WEB"
     # 先行试映会、制作发表会、发售纪念活动、写真展等优先判为 EVENT（避免因正文提到ドラマ/発売被误判）
     if any(k in t for k in ["試写会", "制作発表", "発表会", "リリースイベント", "発売記念イベント", "写真展", "展覧会", "展示", "ハイタッチ", "お渡し会", "舞台挨拶", "トークショー", "点灯式", "公開収録", "公開録音"]):
         return "EVENT"
     # 杂志/封面/几月号优先判为 MAGAZINE（避免因正文含「発売」被判为唱片 RELEASE）
     if any(k in t for k in ["MAGAZINE", "雑誌", "表紙", "バックカバー", "巻頭", "巻末", "月号", "合併号", "増刊", "写真集", "BOOKS", "GL-9", "B-PASS", "BPASS", "JUNON", "ANAN", "PASH", "サンデー毎日"]):
         return "MAGAZINE"
-    if any(k in t for k in ["STATIONHEAD", "リスニングパーティ", "YOUTUBE", "生配信", "ABEMA", "CL", "TVER", "AR WEB", "WEB", "インタビュー", "記事", "前編", "後編", "ENCORE"]):
+    if any(k in t for k in ["DVD/BLU-RAY", "BLU-RAY", "LIVE DVD", "NEW SINGLE", "NEW ALBUM"]):
+        return "RELEASE"
+    if any(k in t for k in ["STATIONHEAD", "リスニングパーティ", "YOUTUBE", "生配信", "ABEMA", "TVER", "AR WEB", "インタビュー", "記事", "前編", "後編", "ENCORE"]) or re.search(r"(?<![A-Z0-9])(?:CL|WEB)(?![A-Z0-9])", t):
         return "WEB"
     if any(k in t for k in ["ドラマ", "木ドラ", "月9", "火ドラ", "水ドラ", "金ドラ", "土ドラ", "日9", "大河", "連続テレビ小説", "DRAMA"]):
         return "DRAMA"
@@ -236,8 +241,12 @@ def detect_venue(text: str) -> str:
             v = v[:42] + "..."
         return v
     for venue_name, kws in VENUE_PATTERNS:
-        if any(k.lower() in norm.lower() for k in kws):
-            return venue_name
+        for k in kws:
+            if k.isascii() and len(k) <= 3:
+                if re.search(rf"(?<![A-Za-z0-9]){re.escape(k)}(?![A-Za-z0-9])", norm):
+                    return venue_name
+            elif k.lower() in norm.lower():
+                return venue_name
     return ""
 
 

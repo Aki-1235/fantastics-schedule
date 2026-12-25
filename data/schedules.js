@@ -1,6 +1,6 @@
 window.FANTASTICS_SCHEDULES = {
   "group": "FANTASTICS from EXILE TRIBE",
-  "last_updated": "2026-12-25T16:34:37+09:00",
+  "last_updated": "2026-12-25T16:51:07+09:00",
   "is_demo_data": false,
   "excluded_ids": [
     "005852b8af77",
@@ -235,7 +235,7 @@ window.FANTASTICS_SCHEDULES = {
       "category": "EVENT",
       "source": "official",
       "source_handle": "FANTASTICS FC",
-      "venue": "CL",
+      "venue": "",
       "members": [
         "全員"
       ],
@@ -1135,10 +1135,10 @@ window.FANTASTICS_SCHEDULES = {
       "start_time": "20:00",
       "end_time": "",
       "timezone": "JST",
-      "category": "WEB",
+      "category": "DRAMA",
       "source": "official",
       "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
+      "venue": "FOD",
       "members": [
         "木村慧人"
       ],
@@ -1280,6 +1280,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://x.com/fantastics_fext/status/2135742305583968675"
     },
     {
+      "id": "e361b514c712",
+      "title": "BATTLE OF TOKYO『超東京拡張展2.0』メディア発表会",
+      "date": "2026-12-24",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "EVENT",
+      "source": "official",
+      "source_handle": "X / メディア報道",
+      "venue": "東京・新宿マルイ本館",
+      "members": [
+        "世界"
+      ],
+      "details": "展覧会「BATTLE OF TOKYO 超東京拡張展2.0」メディア発表会に世界が登壇",
+      "description": "東京・新宿マルイ本館で開幕した展覧会「BATTLE OF TOKYO 超東京拡張展2.0」メディア発表会。\n登壇：THE RAMPAGE（陣・川村壱馬・山本彰吾）、FANTASTICS（世界）、BALLISTIK BOYZメンバー",
+      "url": "https://entameclip.com/news/499622/"
+    },
+    {
       "id": "853a1f398fea",
       "title": "三井ショッピングパーク ららぽーと名古屋みなとアクルス屋外イベントスペース「デカゴン」1st EP「Puzzle」発売記念 スペシャルリリースイベント",
       "date": "2026-12-24",
@@ -1396,20 +1415,20 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "39e633d2ad5d",
-      "title": "BATTLE OF TOKYO『超東京拡張展2.0』メディア発表会",
+      "title": "entameclip『BATTLE OF TOKYO 超東京拡張展2.0』開幕レポート記事",
       "date": "2026-12-25",
       "end_date": "",
       "start_time": "",
       "end_time": "",
       "timezone": "JST",
-      "category": "EVENT",
+      "category": "WEB",
       "source": "x",
       "source_handle": "X Tag检索",
-      "venue": "CL",
+      "venue": "entameclip",
       "members": [
         "世界"
       ],
-      "details": "BATTLE OF TOKYO『超東京拡張展2.0』開幕!THE RAMPAGE・FANTASTICS・BALLISTIK BOYZメンバー6名が発表会で45名クリエイターとのコラボ見どころを語る",
+      "details": "発表会レポート記事（世界 登壇）",
       "description": "BATTLE OF TOKYO『超東京拡張展2.0』開幕!THE RAMPAGE・FANTASTICS・BALLISTIK BOYZメンバー6名が発表会で45名クリエイターとのコラボ見どころを語る\n📎記事を読む🍀\nentameclip.com/news/499622/\n#BATTLEOFTOKYO #超東京拡張展 #LDH",
       "url": "https://x.com/entameclipnews/status/2136217200776315377"
     },
@@ -2224,7 +2243,7 @@ window.FANTASTICS_SCHEDULES = {
       "category": "WEB",
       "source": "x",
       "source_handle": "@sekai_official_",
-      "venue": "CL",
+      "venue": "",
       "members": [
         "世界"
       ],
@@ -4295,7 +4314,7 @@ window.FANTASTICS_SCHEDULES = {
       "category": "MOVIE",
       "source": "official",
       "source_handle": "FANTASTICS FC",
-      "venue": "YouTube",
+      "venue": "",
       "members": [
         "八木勇征"
       ],
