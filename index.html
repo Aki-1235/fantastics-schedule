@@ -12515,13 +12515,32 @@
       render();
     }
 
+    function toICSDateTime(dateStr, timeStr, fallbackTime) {
+      const t = timeStr || fallbackTime || "00:00";
+      const [hRaw, mRaw] = t.split(":").map(n => parseInt(n, 10) || 0);
+      const dt = new Date(dateStr + "T00:00:00");
+      const extraDays = Math.floor(hRaw / 24);
+      if (extraDays > 0) dt.setDate(dt.getDate() + extraDays);
+      const hh = String(hRaw % 24).padStart(2, "0");
+      const mm = String(mRaw).padStart(2, "0");
+      const y = dt.getFullYear();
+      const mo = String(dt.getMonth() + 1).padStart(2, "0");
+      const da = String(dt.getDate()).padStart(2, "0");
+      return `${y}${mo}${da}T${hh}${mm}00`;
+    }
+
     function downloadICS(ev) {
-      const d = ev.date.replace(/-/g, "");
-      const s = (ev.start_time || "00:00").replace(":", "") + "00";
-      const e = (ev.end_time || ev.start_time || "23:59").replace(":", "") + "00";
+      const dtStart = toICSDateTime(ev.date, ev.start_time, "09:00");
+      let endDateStr = ev.end_date || ev.date;
+      let endTimeStr = ev.end_time;
+      if (!endTimeStr && ev.start_time) {
+        const [h, m] = ev.start_time.split(":").map(n => parseInt(n, 10) || 0);
+        endTimeStr = `${h + 1}:${String(m).padStart(2, "0")}`;
+      }
+      const dtEnd = toICSDateTime(endDateStr, endTimeStr, ev.start_time ? "10:00" : "23:59");
       const ics = [
         "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//FANTASTICS Schedule//CN", "BEGIN:VEVENT",
-        `UID:${ev.id}@fantastics`, `DTSTART;TZID=Asia/Tokyo:${d}T${s}`, `DTEND;TZID=Asia/Tokyo:${d}T${e}`,
+        `UID:${ev.id}@fantastics`, `DTSTART;TZID=Asia/Tokyo:${dtStart}`, `DTEND;TZID=Asia/Tokyo:${dtEnd}`,
         `SUMMARY:${ev.title}`, `LOCATION:${ev.venue || ""}`,
         `DESCRIPTION:${(ev.description || "").replace(/\n/g, " ")} ${ev.url || ""}`,
         "END:VEVENT", "END:VCALENDAR"
