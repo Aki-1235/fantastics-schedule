@@ -2278,8 +2278,7 @@
       "source_handle": "EXILE TRIBE mobile",
       "venue": "TBS",
       "members": [
-        "世界",
-        "八木勇征"
+        "全員"
       ],
       "details": "出演:FANTASTICS、八木勇征 / ※世界は「踊ってみた企画」にも出演",
       "description": "12/31(木)23:45~29:00\nTBS『CDTVライブ!ライブ!年越しカウントダウンFes.2026→2027』\n出演:FANTASTICS、八木勇征\n※世界は「踊ってみた企画」にも出演",
@@ -12258,7 +12257,7 @@
     let state = {
       events: [],
       excludedIds: [],
-      admin: new URLSearchParams(location.search).get("admin") === "1",
+      admin: sessionStorage.getItem("fnt_admin_unlocked") === "1",
       year: 2026,
       month: 11,
       selectedDate: "",
@@ -12783,8 +12782,34 @@
       `;
     }
 
-    function toggleAdmin(force) {
-      state.admin = typeof force === "boolean" ? force : !state.admin;
+    const ADMIN_PASS_HASH = "214c29d75e5d839d7d72ad65b11be8c503bcaa847a67341a3e40908d5bb5a481";
+
+    async function sha256Hex(str) {
+      const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(str));
+      return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
+    }
+
+    async function toggleAdmin(force) {
+      if (force === false || (typeof force !== "boolean" && state.admin)) {
+        state.admin = false;
+        sessionStorage.removeItem("fnt_admin_unlocked");
+        render();
+        return;
+      }
+      if (sessionStorage.getItem("fnt_admin_unlocked") === "1") {
+        state.admin = true;
+        render();
+        return;
+      }
+      const pwd = prompt("请输入管理员密码：");
+      if (pwd === null) return;
+      const hash = await sha256Hex(pwd.trim());
+      if (hash !== ADMIN_PASS_HASH) {
+        alert("密码错误，无法进入管理员模式。");
+        return;
+      }
+      sessionStorage.setItem("fnt_admin_unlocked", "1");
+      state.admin = true;
       render();
     }
 
