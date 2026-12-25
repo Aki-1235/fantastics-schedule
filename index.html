@@ -12912,7 +12912,7 @@
       ];
       try {
         for (const f of files) {
-          const api = `https://api.github.com/repos/Aki-1235/fantastics-schedule/contents/${f.path}`;
+          const api = `https://api.github.com/repos/fantamainichi/fantastics-schedule/contents/${f.path}`;
           const getRes = await fetch(api, { headers: { Authorization: `Bearer ${token}` } });
           if (getRes.status === 401) { localStorage.removeItem("fnt_gh_token"); alert("Token 无效，请重试"); return; }
           const meta = getRes.ok ? await getRes.json() : {};
