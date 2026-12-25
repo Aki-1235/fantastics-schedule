@@ -1,6 +1,6 @@
 window.FANTASTICS_SCHEDULES = {
   "group": "FANTASTICS from EXILE TRIBE",
-  "last_updated": "2026-12-24T18:43:46+09:00",
+  "last_updated": "2026-12-25T11:43:54+09:00",
   "is_demo_data": false,
   "excluded_ids": [],
   "events": [
@@ -939,8 +939,8 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "7169baad3f99",
-      "title": "日テレジータス『八木勇征を振り向かせろ!全国高校サッカー選手権 優勝校徹底討論SP』",
+      "id": "a7e83eb85978",
+      "title": "日本テレビ日テレジータス『八木勇征を振り向かせろ!全国高校サッカー選手権 優勝校徹底討論SP』",
       "date": "2026-12-13",
       "end_date": "",
       "start_time": "20:00",
@@ -1246,6 +1246,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://x.com/yuseiyagi_YY/status/2134272539316863389"
     },
     {
+      "id": "58a51ee1b001",
+      "title": "12月19日 22時",
+      "date": "2026-12-19",
+      "end_date": "",
+      "start_time": "22:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "SNS",
+      "source": "x",
+      "source_handle": "@yuseiyagi_YY",
+      "venue": "",
+      "members": [
+        "全員"
+      ],
+      "details": "",
+      "description": "12月19日\n22時",
+      "url": "https://x.com/yuseiyagi_YY/status/2134203295401193610"
+    },
+    {
       "id": "477a7c3566d4",
       "title": "FM大阪下記の番組メールフォームからメッセージ欄に「クリアポーチ希望」と書いて送ってください🙌",
       "date": "2026-12-20",
@@ -1323,44 +1342,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "a59937fa5ef7",
-      "title": "FM大阪『【26/12/15 FANTASTIC RADIO #422】』",
-      "date": "2026-12-24",
+      "id": "3d6bc9196952",
+      "title": "EXILE TRIBE STATION「HiGH&LOW THE 戦国」PHOTO発売",
+      "date": "2026-12-23",
       "end_date": "",
-      "start_time": "",
+      "start_time": "17:00",
       "end_time": "",
       "timezone": "JST",
-      "category": "RADIO",
+      "category": "EVENT",
       "source": "x",
-      "source_handle": "@fanta_radio_851",
-      "venue": "FM大阪",
+      "source_handle": "@ETS__OFFICIAL",
+      "venue": "EXILE TRIBE STATION",
       "members": [
-        "澤本夏輝",
-        "八木勇征"
+        "全員"
       ],
-      "details": "",
-      "description": "【26/12/15 FANTASTIC RADIO #422】\n澤本夏輝&八木勇征でお届けする今夜は、「ふつメル📨」 &「ファンタのあるあるあいうえお🎓」 勇征くんの1st EP「Puzzle」より「Just Chaos」ラジオ初OA!🚀 サイン入り番組グッズプレも🎁\n📻radiko ⇒ radiko.jp/share/?t 20261...\n#FANTASTICS #ファンラジ #FM大阪",
-      "url": "https://x.com/fanta_radio_851/status/2132747499043692743"
-    },
-    {
-      "id": "89edb8fdf126",
-      "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
-      "date": "2026-12-24",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "日本テレビ",
-      "members": [
-        "佐藤大樹",
-        "木村慧人"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週木曜日23:59~24:54\n読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+      "details": "「HiGH&LOW THE 戦国」PHOTO発売",
+      "description": "【#TRIBEPHOTO】\n/\n「HiGH&LOW THE 戦国」PHOTO発売\n\\\nステージ上とはひと味違った魅力が詰まったカットを、ぜひお手元でお楽しみください\n🛒EXILE TRIBE STATION ONLINE STORE\n:12/23(水)17:00\n【TRIBE PHOTO】\n🔗exiletribestation.jp/eventphoto\n▼詳細はこちら\n🔗exiletribestation.jp/news/2598\n@therampagefext\n@fantastics_fext\n@tjbb_\n@HiGH_LOW_PR\n#THERAMPAGE\n#FANTASTICS\n#THEJETBOYBANGERZ\n#EXILETRIBESTATION\n#ETS\n#トラステ",
+      "url": "https://x.com/ETS__OFFICIAL/status/2135646591872901453"
     },
     {
       "id": "853a1f398fea",
@@ -1380,6 +1378,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "",
       "description": "\\本日開催 /\n#八木勇征 1st EP「Puzzle」発売記念\nスペシャルリリースイベント\n日時:12/24(木)15:00開始\n会場:三井ショッピングパーク ららぽーと名古屋みなとアクルス屋外イベントスペース「デカゴン」\n素敵な時間を一緒に過ごしましょう!🎄\n#YY_Puzzle",
       "url": "https://x.com/yuseiyagi_YY/status/2135922110082232441"
+    },
+    {
+      "id": "4d98cb127988",
+      "title": "EXILE TRIBE STATION『FANTASTICS VOCALIST LIVE 2026 \"山羊と犬\"』",
+      "date": "2026-12-24",
+      "end_date": "",
+      "start_time": "18:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "x",
+      "source_handle": "@ETS__OFFICIAL",
+      "venue": "EXILE TRIBE STATION",
+      "members": [
+        "全員"
+      ],
+      "details": "",
+      "description": "【#TRIBEPHOTO】\n/\n「FANTASTICS VOCALIST LIVE 2026 \"山羊と犬\"」\nPHOTO販売決定🐐🐶\n\\\nグッズに使用された写真のアザーカットや、LIVEの舞台裏で撮影された貴重なカットがラインナップ!!\n🛒EXILE TRIBE STATION ONLINE STORE\n:12/24(木)18:00\n【TRIBE PHOTO】",
+      "url": "https://x.com/ETS__OFFICIAL/status/2136029441952190893"
     },
     {
       "id": "a00224551683",
@@ -1421,25 +1438,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "8e7390f1e798",
-      "title": "FM大阪『【26/12/15 FANTASTIC RADIO #422】』",
-      "date": "2026-12-25",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "x",
-      "source_handle": "@fanta_radio_851",
-      "venue": "FM大阪",
-      "members": [
-        "全員"
-      ],
-      "details": "「Just Chaos」も収録の勇征くんの1st EP『Puzzle』 は明日発売!全曲最高間違いなし!🚀そして「あるあるあいうえお by FANTASISTA🎓」ではメールの下読みの時点で2人とも「みんなわかってくれてるー」と嬉しそうにしていました🙌",
-      "description": "【26/12/15 FANTASTIC RADIO #422】\n「Just Chaos」も収録の勇征くんの1st EP『Puzzle』 は明日発売!全曲最高間違いなし!🚀そして「あるあるあいうえお by FANTASISTA🎓」ではメールの下読みの時点で2人とも「みんなわかってくれてるー」と嬉しそうにしていました🙌\n#FANTASTICS #ファンラジ #FM大阪",
-      "url": "https://x.com/fanta_radio_851/status/2132812010303955157"
-    },
-    {
       "id": "b763a6441b43",
       "title": "HMV&BOOKS online『GL-9 FANTASTICS MUSEUM グッズEC販売決定!! 12/25(金)10...』",
       "date": "2026-12-25",
@@ -1447,7 +1445,7 @@ window.FANTASTICS_SCHEDULES = {
       "start_time": "10:00",
       "end_time": "",
       "timezone": "JST",
-      "category": "RELEASE",
+      "category": "MAGAZINE",
       "source": "x",
       "source_handle": "@GL9_FB",
       "venue": "HMV&BOOKS online",
@@ -1457,6 +1455,26 @@ window.FANTASTICS_SCHEDULES = {
       "details": "12/25(金)10時から、HMV&BOOKS onlineにて、",
       "description": "/\nGL-9 FANTASTICS MUSEUM\nグッズEC販売決定!!\n\\\n12/25(金)10時から、HMV&BOOKS onlineにて、\n開催記念グッズの事後販売が決定いたしました\n販売期間\n12/25(金)10:00~1/11(月・祝)23:59\n先着順の販売となります。\n▼詳細はこちら\nhmv.co.jp/news/article/2...\n#FANTASTICS\n@fantastics_fext",
       "url": "https://x.com/GL9_FB/status/2135571230506021239"
+    },
+    {
+      "id": "692253773b36",
+      "title": "EXILE TRIBE STATION堀夏喜・中島颯太 合同写真展「LIVING / SELF」",
+      "date": "2026-12-25",
+      "end_date": "2026-12-29",
+      "start_time": "12:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "EVENT",
+      "source": "x",
+      "source_handle": "@ETS__OFFICIAL",
+      "venue": "EXILE TRIBE STATION",
+      "members": [
+        "堀夏喜",
+        "中島颯太"
+      ],
+      "details": "",
+      "description": "//\n堀夏喜・中島颯太 合同写真展「LIVING / SELF」\n開催記念グッズ ONLINE STORE販売決定📷\n\\\\\nご来場が叶わなかった方も、会場でお買い求めいただけなかった方も、この機会をどうぞお見逃しなく\n🛒EXILE TRIBE STATION ONLINE STORE\n販売期間:12/25(金)12:00~12/29(火)23:59",
+      "url": "https://x.com/ETS__OFFICIAL/status/2136054287939854751"
     },
     {
       "id": "3f6d200b2173",
@@ -1629,6 +1647,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週火曜日24:57~\nメ~テレ『ホリナツのカンムリ』\n出演:堀夏喜\nYouTube:",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "3f9f3d3b31a9",
+      "title": "『FANTASTICS 年末ドリームビッグくじ』",
+      "date": "2026-12-29",
+      "end_date": "",
+      "start_time": "17:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "WEB",
+      "source": "x",
+      "source_handle": "@fantastics_fext",
+      "venue": "",
+      "members": [
+        "全員"
+      ],
+      "details": "&12/29(火)17:00~生配信の開催が決定",
+      "description": "/\nFANTASTICSのオンライン企画\n『FANTASTICS 年末ドリームビッグくじ』\n&12/29(火)17:00~生配信の開催が決定\n\\\n2026年、1年間の感謝の気持ちを込めた\nスペシャル企画を実施します🎊\n📸写真を1枚ご購入いただくごとに、\n抽選番号を1つ発行。\n12/29(火)17:00スタート予定の",
+      "url": "https://x.com/fantastics_fext/status/2136062040376762508/photo/1"
     },
     {
       "id": "cd6e24eddbab",
