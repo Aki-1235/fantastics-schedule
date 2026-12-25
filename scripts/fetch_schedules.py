@@ -1538,6 +1538,15 @@ def merge_and_save(new_events: List[Dict[str, Any]]):
                 ep["details"] = (seed.get("details") or "") + (" ・" if seed.get("details") else "") + f"每周固定播出（第{wk + 1}周 / 共一季）"
                 merged[ep_id] = ep
 
+    # 成员字段自检：若标记为「全員」但标题/说明中明确写了具体成员（如 登壇:木村慧人 / 掲載:世界…），自动修正为具体成员
+    all_members = ["世界", "佐藤大樹", "澤本夏輝", "瀬口黎弥", "堀夏喜", "木村慧人", "八木勇征", "中島颯太"]
+    for ev in merged.values():
+        if ev.get("members") == ["全員"]:
+            hay = f"{ev.get('title', '')}\n{ev.get('details', '')}\n{ev.get('description', '')}"
+            found_m = [m for m in all_members if m in hay]
+            if 0 < len(found_m) < 8 and not any(k in hay for k in ["出演:FANTASTICS", "出演：FANTASTICS", "FANTASTICS（全員）", "FANTASTICS全員", "FANTASTICSメンバー"]):
+                ev["members"] = found_m
+
     # 跨渠道统一去重（标题高度相似 / 包含，或同日同台同档期 -> 只保留 1 条）
     deduped: List[Dict[str, Any]] = []
     for ev in merged.values():

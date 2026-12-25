@@ -1,8 +1,9 @@
 {
   "group": "FANTASTICS from EXILE TRIBE",
-  "last_updated": "2026-12-25T16:31:28+09:00",
+  "last_updated": "2026-12-25T16:34:37+09:00",
   "is_demo_data": false,
   "excluded_ids": [
+    "005852b8af77",
     "2c23c5e69600",
     "477a7c3566d4",
     "488c6e21f35d",
@@ -159,7 +160,7 @@
       "source_handle": "FANTASTICS FC",
       "venue": "",
       "members": [
-        "全員"
+        "木村慧人"
       ],
       "details": "",
       "description": "『FOD ORIGINAL SHOWCASE 26-27』\n登壇:木村慧人",
@@ -314,30 +315,12 @@
       "source_handle": "FANTASTICS FC",
       "venue": "京セラドーム大阪",
       "members": [
-        "全員"
+        "世界",
+        "佐藤大樹"
       ],
       "details": "",
       "description": "『\"EXILE 25th ANNIVERSARY BEST LIVE\" 〜LDH PERFECT YEAR 2026〜』 [大阪] 京セラドーム大阪",
       "url": "https://fnt.exfamily.jp/s/ldh06/page/schedule?ima=0000&date=2026-12-05"
-    },
-    {
-      "id": "005852b8af77",
-      "title": "12/5(土)8:54~8:58、16:45~16:49",
-      "date": "2026-12-05",
-      "end_date": "",
-      "start_time": "08:54",
-      "end_time": "08:58",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "",
-      "members": [
-        "全員"
-      ],
-      "details": "",
-      "description": "12/5(土)8:54~8:58、16:45~16:49",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
       "id": "3cc993fa72c3",
@@ -392,7 +375,8 @@
       "source_handle": "FANTASTICS FC",
       "venue": "京セラドーム大阪",
       "members": [
-        "全員"
+        "世界",
+        "佐藤大樹"
       ],
       "details": "",
       "description": "『\"EXILE 25th ANNIVERSARY BEST LIVE\" 〜LDH PERFECT YEAR 2026〜』 [大阪] 京セラドーム大阪",
@@ -744,7 +728,10 @@
       "source_handle": "FANTASTICS FC",
       "venue": "",
       "members": [
-        "全員"
+        "世界",
+        "佐藤大樹",
+        "澤本夏輝",
+        "中島颯太"
       ],
       "details": "",
       "description": "『encore』\n掲載:世界、佐藤大樹、澤本夏輝、中島颯太",
@@ -832,7 +819,7 @@
     },
     {
       "id": "87a9691f7b4f",
-      "title": "12/11(金)17:05~19:00 JOY FM『Super Friday DJ Po...",
+      "title": "JOY FM『Super Friday DJ Pocky’s Radio Show! WEEKEND JAM』",
       "date": "2026-12-11",
       "end_date": "",
       "start_time": "17:05",
@@ -1004,26 +991,6 @@
       "details": "出演:木村慧人",
       "description": "12/14(月)24:45~25:15\nフジテレビ『次から次へ、好きが溢れ出す。FOD SHOWCASE 黒崎くん&ホスト万葉集』\n出演:木村慧人\n※関東ローカル",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "3899f0c94e95",
-      "title": "26/12/15 FANTASTIC RADIO #422",
-      "date": "2026-12-15",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "x",
-      "source_handle": "@fanta_radio_851",
-      "venue": "FM大阪",
-      "members": [
-        "澤本夏輝",
-        "八木勇征"
-      ],
-      "details": "",
-      "description": "【26/12/15 FANTASTIC RADIO #422】\n澤本夏輝&八木勇征でお届けする今夜は、「ふつメル📨」 &「ファンタのあるあるあいうえお🎓」 勇征くんの1st EP「Puzzle」より「Just Chaos」ラジオ初OA!🚀 サイン入り番組グッズプレも🎁\n📻radiko ⇒ radiko.jp/share/?t 20261...\n#FANTASTICS #ファンラジ #FM大阪",
-      "url": "https://x.com/fanta_radio_851/status/2132747499043692743"
     },
     {
       "id": "99b185fccd02",
@@ -1200,7 +1167,7 @@
     },
     {
       "id": "8e301a80010b",
-      "title": "YouTube1st EP「Puzzle」収録曲",
+      "title": "YouTube 1st EP『Puzzle』収録曲",
       "date": "2026-12-19",
       "end_date": "",
       "start_time": "22:00",
@@ -1429,7 +1396,7 @@
     },
     {
       "id": "39e633d2ad5d",
-      "title": "CLBATTLE OF TOKYO『超東京拡張展2.0』開幕!THE RAMPAGE・FANTASTICS・BALLISTIK BOYZメンバー6名が発表会で45名クリエイターとのコラボ見どころを語る",
+      "title": "BATTLE OF TOKYO『超東京拡張展2.0』メディア発表会",
       "date": "2026-12-25",
       "end_date": "",
       "start_time": "",
@@ -1440,7 +1407,7 @@
       "source_handle": "X Tag检索",
       "venue": "CL",
       "members": [
-        "全員"
+        "世界"
       ],
       "details": "BATTLE OF TOKYO『超東京拡張展2.0』開幕!THE RAMPAGE・FANTASTICS・BALLISTIK BOYZメンバー6名が発表会で45名クリエイターとのコラボ見どころを語る",
       "description": "BATTLE OF TOKYO『超東京拡張展2.0』開幕!THE RAMPAGE・FANTASTICS・BALLISTIK BOYZメンバー6名が発表会で45名クリエイターとのコラボ見どころを語る\n📎記事を読む🍀\nentameclip.com/news/499622/\n#BATTLEOFTOKYO #超東京拡張展 #LDH",
@@ -1448,7 +1415,7 @@
     },
     {
       "id": "b763a6441b43",
-      "title": "HMV&BOOKS online『GL-9 FANTASTICS MUSEUM グッズEC販売決定!! 12/25(金)10...』",
+      "title": "HMV&BOOKS online『GL-9 FANTASTICS MUSEUM』グッズEC販売",
       "date": "2026-12-25",
       "end_date": "2027-01-11",
       "start_time": "10:00",
@@ -2249,7 +2216,7 @@
     },
     {
       "id": "320f0f1f3c3c",
-      "title": "┌ ┐ 仮面ライダーのムービーレーベル THE KAMENRIDER CHRONICLE ...",
+      "title": "THE KAMENRIDER CHRONICLE 新作発表",
       "date": "2027-01-16",
       "end_date": "",
       "start_time": "",
@@ -2260,7 +2227,7 @@
       "source_handle": "@sekai_official_",
       "venue": "CL",
       "members": [
-        "全員"
+        "世界"
       ],
       "details": "",
       "description": "┌ ┐\n仮面ライダーのムービーレーベル\nTHE KAMENRIDER CHRONICLE が\n新作発表に向け再び動き出す!\n1 月16 日(土)正午\n作品発表!\n└ ┘",
