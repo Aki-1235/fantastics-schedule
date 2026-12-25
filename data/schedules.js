@@ -1,6 +1,6 @@
 window.FANTASTICS_SCHEDULES = {
   "group": "FANTASTICS from EXILE TRIBE",
-  "last_updated": "2026-12-25T16:51:07+09:00",
+  "last_updated": "2026-12-25T17:18:41+09:00",
   "is_demo_data": false,
   "excluded_ids": [
     "005852b8af77",
@@ -1108,6 +1108,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "fbaac4627759",
+      "title": "J-WAVE 81.3 FM『offの日、どっちっち?』",
+      "date": "2026-12-18",
+      "end_date": "",
+      "start_time": "05:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "中島颯太"
+      ],
+      "details": "出演:中島颯太",
+      "description": "12/4(金)・12/18(金)5:00~\nJ-WAVE 81.3 FM『offの日、どっちっち?』\n出演:中島颯太",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "d06834bd9a15",
       "title": "FM岩手『夕刊ラジオ』",
       "date": "2026-12-18",
@@ -1183,6 +1202,26 @@ window.FANTASTICS_SCHEDULES = {
       "details": "",
       "description": "\\Lyric Video公開📱 /\n#八木勇征 1st EP「Puzzle」収録曲\n「未来」\n本日12/19(土)22:00\nLyric VideoをYouTubeにて公開🎶\nぜひご覧ください☔\nyoutu.be/92E2epcfyfI\n#YY_Puzzle",
       "url": "https://x.com/yuseiyagi_YY/status/2134272539316863389"
+    },
+    {
+      "id": "cb30be8960b8",
+      "title": "FM FUJI『OWV佐野文哉 Saturday Summit』",
+      "date": "2026-12-19",
+      "end_date": "",
+      "start_time": "23:00",
+      "end_time": "23:30",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "瀬口黎弥",
+        "堀夏喜"
+      ],
+      "details": "出演:瀬口黎弥、堀夏喜",
+      "description": "12/12(土)、12/19(土)23:00~23:30\nFM FUJI『OWV佐野文哉 Saturday Summit』\n出演:瀬口黎弥、堀夏喜",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
       "id": "b961efa4d60a",
@@ -1337,22 +1376,22 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://x.com/ETS__OFFICIAL/status/2136029441952190893"
     },
     {
-      "id": "0bf36e368918",
-      "title": "『FANTASTICS 年末ドリームビッグくじ』販売・抽選受付",
+      "id": "1007cb7ff386",
+      "title": "『FANTASTICS 年末ドリームビッグくじ』販売期間",
       "date": "2026-12-24",
       "end_date": "2026-12-29",
       "start_time": "20:30",
       "end_time": "17:30",
       "timezone": "JST",
-      "category": "LOTTERY",
+      "category": "GOODS",
       "source": "official",
       "source_handle": "FANTASTICS FC",
       "venue": "win2win / FANTASTICS FC会員限定販売サイト",
       "members": [
         "全員"
       ],
-      "details": "写真(抽選番号付き)1枚550円 / 12/29(火)17:00 YouTube生配信で抽選会",
-      "description": "FANTASTICSのオンライン企画『FANTASTICS 年末ドリームビッグくじ』。\n販売期間：2026/12/24(木)20:30〜12/29(火)17:30予定\n抽選会オンライン配信：2026/12/29(火)17:00〜(YouTube)\nFC限定SS賞〜A賞（PROMISE最前列購入権利・終演後記念撮影会など）あり。",
+      "details": "販売期間：2026/12/24(木)20:30〜12/29(火)17:30予定 ・写真(抽選番号付き)1枚550円(税込)",
+      "description": "FANTASTICSのオンライン企画『FANTASTICS 年末ドリームビッグくじ』販売期間。\n販売期間：2026/12/24(木)20:30〜12/29(火)17:30予定\n商品：写真(抽選番号付き)1枚 550円(税込)\nFC限定SS賞〜A賞（PROMISE最前列購入権利・終演後記念撮影会など）あり。",
       "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11358?ima=0000"
     },
     {
@@ -1644,23 +1683,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "3f9f3d3b31a9",
-      "title": "『FANTASTICS 年末ドリームビッグくじ』",
+      "id": "e9fef53492b1",
+      "title": "『FANTASTICS 年末ドリームビッグくじ』抽選会オンライン配信",
       "date": "2026-12-29",
       "end_date": "",
       "start_time": "17:00",
       "end_time": "",
       "timezone": "JST",
-      "category": "LOTTERY",
-      "source": "x",
-      "source_handle": "@fantastics_fext",
-      "venue": "",
+      "category": "WEB",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "YouTube（FANTASTICS公式チャンネル）",
       "members": [
         "全員"
       ],
-      "details": "&12/29(火)17:00~生配信の開催が決定",
-      "description": "/\nFANTASTICSのオンライン企画\n『FANTASTICS 年末ドリームビッグくじ』\n&12/29(火)17:00~生配信の開催が決定\n\\\n2026年、1年間の感謝の気持ちを込めた\nスペシャル企画を実施します🎊\n📸写真を1枚ご購入いただくごとに、\n抽選番号を1つ発行。\n12/29(火)17:00スタート予定の",
-      "url": "https://x.com/fantastics_fext/status/2136062040376762508/photo/1"
+      "details": "2026/12/29(火)17:00〜 YouTube生配信にて当選番号発表",
+      "description": "『FANTASTICS 年末ドリームビッグくじ』抽選会オンライン配信。\n日時：2026/12/29(火)17:00〜(YouTube配信)\n配信中に抽選会を行い、当選番号を発表いたします。",
+      "url": "https://www.youtube.com/c/FANTASTICSfromEXILETRIBE"
     },
     {
       "id": "cd6e24eddbab",
