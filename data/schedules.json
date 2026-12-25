@@ -1,6 +1,6 @@
 {
   "group": "FANTASTICS from EXILE TRIBE",
-  "last_updated": "2026-12-25T17:18:41+09:00",
+  "last_updated": "2026-12-25T17:51:57+09:00",
   "is_demo_data": false,
   "excluded_ids": [
     "005852b8af77",
@@ -9,6 +9,7 @@
     "488c6e21f35d",
     "58a51ee1b001",
     "c461c57245c3",
+    "c743516f514e",
     "dd8086237012",
     "de9659eb82f3",
     "deaadd8668fe"
@@ -1293,7 +1294,8 @@
       "source_handle": "@ETS__OFFICIAL",
       "venue": "EXILE TRIBE STATION",
       "members": [
-        "全員"
+        "堀夏喜",
+        "中島颯太"
       ],
       "details": "「HiGH&LOW THE 戦国」PHOTO発売",
       "description": "【#TRIBEPHOTO】\n/\n「HiGH&LOW THE 戦国」PHOTO発売\n\\\nステージ上とはひと味違った魅力が詰まったカットを、ぜひお手元でお楽しみください\n🛒EXILE TRIBE STATION ONLINE STORE\n:12/23(水)17:00\n【TRIBE PHOTO】\n🔗exiletribestation.jp/eventphoto\n▼詳細はこちら\n🔗exiletribestation.jp/news/2598\n@therampagefext\n@fantastics_fext\n@tjbb_\n@HiGH_LOW_PR\n#THERAMPAGE\n#FANTASTICS\n#THEJETBOYBANGERZ\n#EXILETRIBESTATION\n#ETS\n#トラステ",
@@ -1369,11 +1371,31 @@
       "source_handle": "@ETS__OFFICIAL",
       "venue": "EXILE TRIBE STATION",
       "members": [
-        "全員"
+        "八木勇征",
+        "中島颯太"
       ],
       "details": "",
       "description": "【#TRIBEPHOTO】\n/\n「FANTASTICS VOCALIST LIVE 2026 \"山羊と犬\"」\nPHOTO販売決定🐐🐶\n\\\nグッズに使用された写真のアザーカットや、LIVEの舞台裏で撮影された貴重なカットがラインナップ!!\n🛒EXILE TRIBE STATION ONLINE STORE\n:12/24(木)18:00\n【TRIBE PHOTO】",
       "url": "https://x.com/ETS__OFFICIAL/status/2136029441952190893"
+    },
+    {
+      "id": "05e7559ad24e",
+      "title": "美的『MAKE IT KEITO』連載インスタライブ",
+      "date": "2026-12-24",
+      "end_date": "",
+      "start_time": "19:30",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "WEB",
+      "source": "x",
+      "source_handle": "@bitekicom",
+      "venue": "Instagram Live (@bitekicom)",
+      "members": [
+        "木村慧人"
+      ],
+      "details": "12月24日(木) 19:30頃から予定 ・『美的』読者からの質問にもお答えします",
+      "description": "#FANTASTICS #木村慧人 さんのインスタライブが12月24日(木)19:30頃から決定！\n美的『MAKE IT KEITO』連載インスタライブ（@bitekicom）",
+      "url": "https://x.com/bitekicom"
     },
     {
       "id": "1007cb7ff386",
@@ -1775,25 +1797,6 @@
       ],
       "details": "出演:FANTASTICS、八木勇征 / ※世界は「踊ってみた企画」にも出演",
       "description": "12/31(木)23:45~29:00\nTBS『CDTVライブ!ライブ!年越しカウントダウンFes.2026→2027』\n出演:FANTASTICS、八木勇征\n※世界は「踊ってみた企画」にも出演",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "c743516f514e",
-      "title": "日本テレビ『DayDay.』",
-      "date": "2027-01-01",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "日本テレビ",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "▶レギュラー・連載情報\n【テレビ】\n毎週月~木曜日9:00~11:10\n毎週金曜日9:00~10:25\n日本テレビ『DayDay.』\n出演:佐藤大樹\n※不定期レギュラーとして出演\n※出演日は決まり次第、お知らせします。\n※生放送\n※一部地域ではご覧いただけない場合があります。",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {

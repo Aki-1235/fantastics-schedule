@@ -80,7 +80,7 @@ def detect_category(text: str) -> str:
         return "MAGAZINE"
     if any(k in t for k in ["DVD/BLU-RAY", "BLU-RAY", "LIVE DVD", "NEW SINGLE", "NEW ALBUM"]):
         return "RELEASE"
-    if any(k in t for k in ["STATIONHEAD", "リスニングパーティ", "YOUTUBE", "生配信", "ABEMA", "TVER", "AR WEB", "インタビュー", "記事", "前編", "後編", "ENCORE"]) or re.search(r"(?<![A-Z0-9])(?:CL|WEB)(?![A-Z0-9])", t):
+    if any(k in t for k in ["STATIONHEAD", "リスニングパーティ", "YOUTUBE", "生配信", "インスタライブ", "インライ", "INSTA LIVE", "TIKTOKライブ", "ABEMA", "TVER", "AR WEB", "インタビュー", "記事", "前編", "後編", "ENCORE"]) or re.search(r"(?<![A-Z0-9])(?:CL|WEB)(?![A-Z0-9])", t):
         return "WEB"
     if any(k in t for k in ["ドラマ", "木ドラ", "月9", "火ドラ", "水ドラ", "金ドラ", "土ドラ", "日9", "大河", "連続テレビ小説", "DRAMA"]):
         return "DRAMA"
